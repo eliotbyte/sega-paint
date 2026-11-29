@@ -918,11 +918,11 @@ function drawTempoDialog(d) {
   } });
 }
 
-// The tempo at a step as it plays (a beat's average, so a game's swing does not make it jump): the LCD's BPM.
+// The tempo at a step as it plays, the LCD's BPM: the song's, changed only by its tempo flags. Not measured from
+// the step times: a game's steps fall on whole video frames (7 and 8 frames in turn for 7.5), and the beat measured
+// from them jumped by several BPM all the time (user 2026-11-29: the tempo is fixed, changes are the flags).
 function bpmNow(st) {
-  const t = S.song.stepTimes, i0 = Math.floor(st) + (S.song.step0 || 0), b = i0 - ((Math.floor(st) % 4) + 4) % 4;
-  if (b < 0 || b + 4 >= t.length) return S.song.bpm;
-  return (RATE * 60) / (t[b + 4] - t[b]);
+  return S.song.bpm + tempoOffsetAt(Math.floor(st));
 }
 // Loop start (the green repeat) at step st, -1 = the song does not loop; works on any grid.
 function setLoopStep(st) {

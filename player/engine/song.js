@@ -157,6 +157,12 @@ function mixSamples(song, bank, tb, muted) {
   const avg = song.dacMix === 'avg';
   const slots = [null, null, null, null];
   let t = evs.length ? evs[0].T : 0, ei = 0, enabled = false, active = 0, loopMarked = song.loopStart < 0;
+  // song.dacStalls { t0, period, len: [...] } (Sonic 3's Z80, from the rip): once a video frame (period, from t0) the
+  // driver's update stops the sample stream for len[frame] samples: the DAC holds its byte, the sample does not move
+  const st = song.dacStalls;
+  let nextStall = Infinity;
+  const stallFrom = (x) => st.t0 + Math.max(0, Math.ceil((x - st.t0) / st.period)) * st.period;
+  if (st) nextStall = stallFrom(t);
   const start = (e) => {
     slots[e.voice] = { pos: e.smp.off, end: e.smp.off + e.smp.len, loop: e.smp.loop, step: e.step, stop: e.stop };
     // the DAC sounds through FM channel 6's stereo bits: centre them, as GEMS does (an FM note there may have left
@@ -165,7 +171,7 @@ function mixSamples(song, bank, tb, muted) {
     tb.push(e.T, 1, 0xb6, e.pan);
   };
   while (ei < evs.length || active) {
-    if (!active && ei < evs.length && evs[ei].T > t) t = evs[ei].T;
+    if (!active && ei < evs.length && evs[ei].T > t) { t = evs[ei].T; if (st) nextStall = stallFrom(t); }
     // after the jump back to the loop start the chip still has the DAC state of the song end: restate it there
     if (!loopMarked && t >= song.loopStart) { loopMarked = true; if (enabled) tb.push(song.loopStart, KIND_YM0, 0x2b, 0x80); }
     while (ei < evs.length && evs[ei].T <= t) start(evs[ei++]);
@@ -191,6 +197,11 @@ function mixSamples(song, bank, tb, muted) {
       if (t >= v.stop || t + 2 * dt >= songEnd) slots[k] = null;
     }
     t += dt;
+    if (t >= nextStall) {
+      const k = Math.round((nextStall - st.t0) / st.period);
+      t += st.len[Math.min(k, st.len.length - 1)] || 0;
+      nextStall = stallFrom(t + 1e-6);
+    }
     active = slots.filter(Boolean).length;
     // song.dacHold (Streets of Rage 2's Z80): the DAC stays on at the last byte when a sample ends, until the next one
     if (!active && enabled && !song.dacHold) { tb.push(t, KIND_YM0, 0x2b, 0x00); enabled = false; }
