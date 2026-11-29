@@ -1,0 +1,117 @@
+{
+  "game": "Ristar",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#1fbfa5"
+    },
+    "L9": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#ff70c8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Hi-hat 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Hi-hat 2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc 2",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Crash 2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc 4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Crash 3",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 4",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc 7",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 10",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Cymbal 2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Perc 11",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Hi-hat 6",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 6",
+      "sprite": "cymbal"
+    }
+  ]
+}

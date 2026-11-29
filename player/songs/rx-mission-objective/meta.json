@@ -1,0 +1,26 @@
+{
+  "game": "Ranger X",
+  "layers": {
+    "L0": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pad 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": []
+}

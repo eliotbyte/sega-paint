@@ -149,18 +149,20 @@ function mixSamples(song, bank, tb, muted) {
       if (!step) continue;
       const T = noteTime(song, n);
       if (T >= songEnd) continue;
-      evs.push({ T, stop: smp.oneShot ? Infinity : T + n.d, smp, step: step / 256, voice });
+      evs.push({ T, stop: smp.oneShot ? Infinity : T + n.d, smp, step: step / 256, voice, pan: PAN_BITS[n.pan] ?? 0xc0 });
     }
   });
   evs.sort((a, b) => a.T - b.T);
   const dt = 44100 / song.mixRate;
+  const avg = song.dacMix === 'avg';
   const slots = [null, null, null, null];
   let t = evs.length ? evs[0].T : 0, ei = 0, enabled = false, active = 0, loopMarked = song.loopStart < 0;
   const start = (e) => {
     slots[e.voice] = { pos: e.smp.off, end: e.smp.off + e.smp.len, loop: e.smp.loop, step: e.step, stop: e.stop };
     // the DAC sounds through FM channel 6's stereo bits: centre them, as GEMS does (an FM note there may have left
-    // them on one side; the FM part writes its own pan again at its next note)
-    tb.push(e.T, 1, 0xb6, 0xc0);
+    // them on one side; the FM part writes its own pan again at its next note), or the note's own side (n.pan:
+    // Ranger X pans its drums)
+    tb.push(e.T, 1, 0xb6, e.pan);
   };
   while (ei < evs.length || active) {
     if (!active && ei < evs.length && evs[ei].T > t) t = evs[ei].T;
@@ -172,13 +174,15 @@ function mixSamples(song, bank, tb, muted) {
     for (let k = 3; k >= 0; k--) if (slots[k]) { active++; sum += bank[slots[k].pos | 0]; if (lead < 0) lead = k; }
     if (!active) continue;
     if (!enabled) { tb.push(t, KIND_YM0, 0x2b, 0x80); enabled = true; }
-    let out = sum - 0x80 * (active - 1);
+    // song.dacMix 'avg' (Ristar's Z80): two voices, out = their mean, a silent one counting as 80; each voice plays
+    // at its own step
+    let out = avg ? (sum + 0x80 * (2 - Math.min(2, active))) >> 1 : sum - 0x80 * (active - 1);
     out = out < 0 ? 0 : out > 255 ? 255 : out;
     tb.push(t, KIND_YM0, 0x2a, out);
     for (let k = 0; k < 4; k++) {
       const v = slots[k];
       if (!v) continue;
-      v.pos += active > 1 && k !== lead ? 1 : v.step;
+      v.pos += !avg && active > 1 && k !== lead ? 1 : v.step;
       if (v.pos >= v.end) {
         if (v.loop >= 0) v.pos = v.loop + (v.pos - v.end);
         else slots[k] = null;
@@ -286,6 +290,22 @@ export function startTime(song) {
   if (song.start == null) return Math.max(0, stepTime(song, 0));
   return Math.max(0, Math.round(stepTime(performSong(song), playedSteps(song, song.start)[0])));
 }
+// A note held across the loop start (Ranger X's pads last 4 s): after the jump the chip should still be playing it.
+// The note sounding at the song end that is the same note (pitch, instrument, macro) is left keyed on there: the chip
+// carries it over the jump, and the held note's own writes after the loop start (its macro, its key-off) go on.
+function carriedOver(song, notes, songEnd) {
+  const L = song.loopStart;
+  if (!(L > 0)) return null;
+  let a = null, b = null;
+  for (let i = 0; i < notes.length; i++) {
+    const n = notes[i], T = noteTime(song, n);
+    const nextT = i + 1 < notes.length ? noteTime(song, notes[i + 1]) : Infinity;
+    const end = Math.min(T + n.d, nextT);
+    if (T < L && end > L) a = n;
+    if (T < songEnd && end >= songEnd) b = n;
+  }
+  return a && b && a !== b && a.p === b.p && a.i === b.i && a.m === b.m && (a.vol ?? 15) === (b.vol ?? 15) ? b : null;
+}
 export function buildTimeline(song, pcm, muted = new Set()) {
   const start = startTime(song);
   if (song.start != null) {
@@ -314,6 +334,7 @@ export function buildTimeline(song, pcm, muted = new Set()) {
     if (L.kind === 'fm') {
       const ch = L.ch, part = ch >= 3 ? 1 : 0, c3 = ch % 3, code = c3 | (ch >= 3 ? 4 : 0);
       const shadow = new Map();
+      const carry = carriedOver(song, notes, songEnd);
       let loopMarked = song.loopStart < 0, held = false;
       for (let ni = 0; ni < notes.length; ni++) {
         const n = notes[ni];
@@ -358,11 +379,12 @@ export function buildTimeline(song, pcm, muted = new Set()) {
             tb.push(T + e[0], part, reg, v);
           }
         }
-        if (!held) tb.push(end, KIND_YM0, 0x28, code);
+        if (!held && !(n === carry && end >= songEnd)) tb.push(end, KIND_YM0, 0x28, code);
       }
     } else if (L.kind === 'psg' || L.kind === 'noise') {
       const c = L.ch, lat = c << 5;
       let mode = -1; // noise mode last written on this layer
+      const carry = carriedOver(song, notes, songEnd);
       for (let ni = 0; ni < notes.length; ni++) {
         const n = notes[ni];
         const T = noteTime(song, n);
@@ -405,7 +427,7 @@ export function buildTimeline(song, pcm, muted = new Set()) {
           } else if (e[1] === 'v') tb.push(t, KIND_PSG, 0x90 | lat | att(e[2]), 0);
           else if (e[1] === 'n') tb.push(t, KIND_PSG, 0xe0 | (e[2] & 7), 0);
         }
-        if (!legato) tb.push(end, KIND_PSG, 0x9f | lat, 0);
+        if (!legato && !(n === carry && end >= songEnd)) tb.push(end, KIND_PSG, 0x9f | lat, 0);
       }
     } else if (L.kind === 'dac') {
       for (const n of notes) {

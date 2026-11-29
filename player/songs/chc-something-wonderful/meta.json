@@ -1,0 +1,74 @@
+{
+  "game": "Contra: Hard Corps",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums 1",
+      "role": "sample",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums 2",
+      "role": "sample",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Drums 3",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Sample 8",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 6",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 8",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 2",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 4",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 5",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 6",
+      "sprite": "coin"
+    },
+    {
+      "name": "Sample 9",
+      "sprite": "coin"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "game": "The Revenge of Shinobi",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Perc 4",
+      "role": "bass",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": []
+}

@@ -85,9 +85,10 @@ const AM_SHIFT = Uint8Array.from(eg_am_shift);
 const LFO_CYCLES = Uint8Array.from(lfo_cycles);
 
 export class YM2612 {
-  // clean: no discrete-DAC "ladder" distortion and no 9-bit rounding of the channel sum (like a YM3438 with a fine DAC);
-  // false: the Model 1 YM2612 as it is.
-  constructor() { this.muteMask = 0; this.clean = false; this.sumL = 0; this.sumR = 0; this.reset(); }
+  // clean: the YM3438 (Mega Drive 2): no discrete-DAC "ladder" distortion, but the same 9-bit channel output (a note
+  // fading out turns into a coarse, metallic step wave before it stops, as on the console); false: the Model 1 YM2612.
+  // fine (with clean): no 9-bit rounding of the channel sum either, notes fade out smoothly (as no console sounds).
+  constructor() { this.muteMask = 0; this.clean = false; this.fine = false; this.sumL = 0; this.sumR = 0; this.reset(); }
 
   reset() {
     this.cycles = 0; this.channel = 0; this.mol = 0; this.mor = 0;
@@ -213,7 +214,7 @@ export class YM2612 {
   // Runs n chip cycles (the original OPN2_Clock n times); the summed left / right output goes to sumL / sumR.
   // All stages of a cycle are inlined, in the order of Nuked OPN2's OPN2_Clock.
   run(n) {
-    const clean = this.clean;
+    const clean = this.clean, fine = clean && this.fine;
     const pg_inc = this.pg_inc, pg_phase = this.pg_phase, pg_reset = this.pg_reset;
     const eg_state = this.eg_state, eg_level = this.eg_level, eg_out = this.eg_out;
     const eg_kon = this.eg_kon, eg_kon_csm = this.eg_kon_csm, eg_kon_latch = this.eg_kon_latch;
@@ -228,7 +229,7 @@ export class YM2612 {
     const fnum = this.fnum, block = this.block, kcode = this.kcode;
     const fnum_3ch = this.fnum_3ch, block_3ch = this.block_3ch, kcode_3ch = this.kcode_3ch;
     const connect = this.connect, fb = this.fb, pan_l = this.pan_l, pan_r = this.pan_r, ams = this.ams, pms = this.pms;
-    const lim = clean ? 8192 : 256;
+    const lim = fine ? 8192 : 256;
     let sumL = 0, sumR = 0;
     // hot state in locals for the loop (written back at the end)
     let _eg_cycle = this.eg_cycle, _eg_cycle_stop = this.eg_cycle_stop, _eg_shift = this.eg_shift,
@@ -314,14 +315,14 @@ export class YM2612 {
         if (((cycles >> 2) === 1 && this.dacen) || test_dac) {
           const v = this.dacdata;
           out = (this.muteMask & 0x40) ? 0 : (v & 0xff) - (v & 0x100);
-          if (clean) out *= 32;
+          if (fine) out *= 32;
         } else {
           out = _ch_lock_mute ? 0 : _ch_lock;
         }
         if (clean) { // YM3438 mode: output on 3 of every 4 cycles, no offset
           if (((cycles & 3) !== 0) || test_dac) {
-            if (_ch_lock_l) sumL += out * 0.03125;
-            if (_ch_lock_r) sumR += out * 0.03125;
+            if (_ch_lock_l) sumL += fine ? out * 0.03125 : out;
+            if (_ch_lock_r) sumR += fine ? out * 0.03125 : out;
           }
         } else { // YM2612 mode (discrete DAC "ladder" effect)
           const out_en = ((cycles & 3) === 3) || test_dac;
@@ -340,7 +341,7 @@ export class YM2612 {
         let acc = ch_acc[chan];
         let add = test_dac;
         if (op18 === 0 && !test_dac) acc = 0;
-        if ((ALG[op18 * 8 + cn] & 0x20) && !test_dac) add += clean ? fm_out[s18] : fm_out[s18] >> 5;
+        if ((ALG[op18 * 8 + cn] & 0x20) && !test_dac) add += fine ? fm_out[s18] : fm_out[s18] >> 5;
         let sum = acc + add;
         if (sum > lim - 1) sum = lim - 1; else if (sum < -lim) sum = -lim;
         if (op18 === 0 || test_dac) ch_out[chan] = ch_acc[chan];
@@ -603,6 +604,7 @@ export class YM2612Chip {
   }
   reset() { this.core.reset(); this.qHead = 0; this.qLen = 0; }
   setClean(on) { this.core.clean = on; }
+  setFine(on) { this.core.fine = on; }
   // bit n = mute FM channel n (0..5), bit 6 = mute DAC
   setMuteMask(m) { this.core.muteMask = m; }
   writeReg(part, reg, val) {
@@ -638,6 +640,7 @@ export class YM2612Wasm {
   get qLen() { return this.x.q_len(); }
   reset() { this.x.reset(); }
   setClean(on) { this.x.set_clean(on ? 1 : 0); }
+  setFine(on) { this.x.set_fine(on ? 1 : 0); }
   setMuteMask(m) { this.x.set_mute(m); }
   writeReg(part, reg, val) { this.x.write_reg(part, reg, val); }
   render(out) { out[0] = this.x.render(); out[1] = this.x.out_r(); }

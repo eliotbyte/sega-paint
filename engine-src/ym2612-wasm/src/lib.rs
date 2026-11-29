@@ -54,7 +54,7 @@ const ALG: [u8; 32] = {
 };
 
 struct Chip {
-    clean: bool, mute_mask: i32,
+    clean: bool, fine: bool, mute_mask: i32,
     cycles: usize, channel: usize,
     write_data: i32, write_a: i32, write_d: i32, write_a_en: i32, write_d_en: i32,
     write_busy: i32, write_busy_cnt: i32, write_fm_address: i32, write_fm_data: i32,
@@ -90,7 +90,7 @@ struct Chip {
 
 const fn new_chip() -> Chip {
     Chip {
-        clean: false, mute_mask: 0, cycles: 0, channel: 0,
+        clean: false, fine: false, mute_mask: 0, cycles: 0, channel: 0,
         write_data: 0, write_a: 0, write_d: 0, write_a_en: 0, write_d_en: 0,
         write_busy: 0, write_busy_cnt: 0, write_fm_address: 0, write_fm_data: 0,
         write_fm_mode_a: 0, address: 0, data: 0,
@@ -130,10 +130,10 @@ fn add(c: usize, k: usize) -> usize { let x = c + k; if x >= 24 { x - 24 } else 
 
 impl Chip {
     fn reset(&mut self) {
-        let clean = self.clean;
+        let (clean, fine) = (self.clean, self.fine);
         let mute = self.mute_mask;
         *self = new_chip();
-        self.clean = clean;
+        self.clean = clean; self.fine = fine;
         self.mute_mask = mute;
     }
 
@@ -219,7 +219,8 @@ impl Chip {
 
     fn run(&mut self, n: u32) {
         let clean = self.clean;
-        let lim: i32 = if clean { 8192 } else { 256 };
+        let fine = clean && self.fine; // no 9-bit rounding of the channel sum (no console sounds so)
+        let lim: i32 = if fine { 8192 } else { 256 };
         let mut sum_l = 0.0f64;
         let mut sum_r = 0.0f64;
         for _ in 0..n {
@@ -296,14 +297,14 @@ impl Chip {
                 if ((cycles >> 2) == 1 && self.dacen != 0) || test_dac != 0 {
                     let v = self.dacdata;
                     out = if self.mute_mask & 0x40 != 0 { 0 } else { (v & 0xff) - (v & 0x100) };
-                    if clean { out *= 32; }
+                    if fine { out *= 32; }
                 } else {
                     out = if self.ch_lock_mute != 0 { 0 } else { self.ch_lock };
                 }
                 if clean {
                     if (cycles & 3) != 0 || test_dac != 0 {
-                        if self.ch_lock_l != 0 { sum_l += out as f64 * 0.03125; }
-                        if self.ch_lock_r != 0 { sum_r += out as f64 * 0.03125; }
+                        if self.ch_lock_l != 0 { sum_l += if fine { out as f64 * 0.03125 } else { out as f64 }; }
+                        if self.ch_lock_r != 0 { sum_r += if fine { out as f64 * 0.03125 } else { out as f64 }; }
                     }
                 } else {
                     let out_en = (cycles & 3) == 3 || test_dac != 0;
@@ -324,7 +325,7 @@ impl Chip {
                 if op18 == 0 && test_dac == 0 { acc = 0; }
                 if (ALG[op18 * 8 + cn] & 0x20) != 0 && test_dac == 0 {
                     let fo = self.fm_out[s18] as i32;
-                    add_ += if clean { fo } else { fo >> 5 };
+                    add_ += if fine { fo } else { fo >> 5 };
                 }
                 let mut sum = acc + add_;
                 if sum > lim - 1 { sum = lim - 1; } else if sum < -lim { sum = -lim; }
@@ -576,6 +577,8 @@ impl Chip {
 pub extern "C" fn reset() { unsafe { let c = &mut *core::ptr::addr_of_mut!(CHIP); c.reset(); } }
 #[no_mangle]
 pub extern "C" fn set_clean(on: i32) { unsafe { (*core::ptr::addr_of_mut!(CHIP)).clean = on != 0; } }
+#[no_mangle]
+pub extern "C" fn set_fine(on: i32) { unsafe { (*core::ptr::addr_of_mut!(CHIP)).fine = on != 0; } }
 #[no_mangle]
 pub extern "C" fn set_mute(mask: i32) { unsafe { (*core::ptr::addr_of_mut!(CHIP)).mute_mask = mask; } }
 #[no_mangle]

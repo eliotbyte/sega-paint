@@ -4,7 +4,7 @@ A Mario Paint–style music toy for the Sega Mega Drive / Genesis sound: sprite 
 
 **Play online:** https://eliotbyte.github.io/sega-paint/
 
-Version: beta 4.
+Version: beta 5.
 
 ## Run locally
 

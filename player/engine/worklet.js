@@ -6,8 +6,9 @@ class SegaPlayer extends AudioWorkletProcessor {
     super();
     this.main = new Renderer(sampleRate);
     this.preview = null;
-    this.clean = true;
-    this.main.setClean(true);
+    this.chip = 'model2';
+    this.analog = false;
+    this.main.setChip(this.chip);
     this.playing = false;
     this.tick = 0;
     this.pl = new Float32Array(128); this.pr = new Float32Array(128);
@@ -20,7 +21,7 @@ class SegaPlayer extends AudioWorkletProcessor {
       case 'wasm': {
         useWasm(m.module);
         const r = new Renderer(sampleRate);
-        r.loop = this.main.loop; r.passes = this.main.passes; r.fade = this.main.fade; r.gain = this.main.gain; r.setClean(this.clean);
+        r.loop = this.main.loop; r.passes = this.main.passes; r.fade = this.main.fade; r.gain = this.main.gain; r.setChip(this.chip); r.setAnalog(this.analog);
         this.main = r;
         break;
       }
@@ -33,13 +34,14 @@ class SegaPlayer extends AudioWorkletProcessor {
       case 'play': this.playing = true; break;
       case 'pause': this.playing = false; this.report(); break;
       case 'mute': this.main.setMute(m.ym, m.psg); break;
-      case 'clean': this.clean = m.on; this.main.setClean(m.on); this.main.seek(this.main.pos); if (this.preview) this.preview.setClean(m.on); break;
+      case 'chip': this.chip = m.name; this.main.setChip(m.name); this.main.seek(this.main.pos); if (this.preview) this.preview.setChip(m.name); break;
+      case 'analog': this.analog = m.on; this.main.setAnalog(m.on); if (this.preview) this.preview.setAnalog(m.on); break;
       case 'loop': Object.assign(this.main, { loop: m.on, passes: m.passes ?? Infinity, fade: m.fade || 0 }); if (m.reset) this.main.jumps = 0; break;
       case 'gain': this.main.gain = m.gain; if (this.preview) this.preview.gain = m.gain; break;
       case 'preview': {
         const r = new Renderer(sampleRate);
         r.loop = false; r.gain = this.main.gain;
-        r.setClean(this.clean);
+        r.setChip(this.chip); r.setAnalog(this.analog);
         r.setTimeline(m.tl, 0);
         this.preview = r;
         break;

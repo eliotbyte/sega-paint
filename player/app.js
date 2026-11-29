@@ -10,12 +10,13 @@ import { unpackSong } from './songpack.js';
 import { PATCH_EXT, isPatchFile, readPatchFile, regsToTfi, regsToDmp, guessSprite, guessNote, voiceToRegs, regsToVoice } from './patches.js';
 import { clone as fmClone, TYPES as FM_TYPES, BLANK as FM_BLANK, KNOBS as FM_KNOBS, OP_PARAMS as FM_OP_PARAMS, VOICE_PARAMS as FM_VOICE_PARAMS, ALG_GRAPH, SLOT_OF_OP, isCarrier, getParam as fmGetParam, setParam as fmSetParam, setKnob, nudgeKnob, knobLive as fmKnobLive, mutate as fmMutate, envelope as fmEnvelope } from './fmedit.js';
 import { BUDGETS as SMP_BUDGETS, SONG_BUDGET_KB, budgetsFor, STEPS as SMP_STEPS, decodeAudio, trimSilence, guessPitch, peaks as wavePeaks, bytesFor, render as renderSample, fitOptions } from './sampler.js';
+import { drawVis, VIS_MODES } from './vis.js';
 import { ui, initScreen, resizeScreen, beginFrame, endFrame, region, hot, pressed, fill, frame, round, boxTone, text, shadowText, bevel, dither, ants, strip, stripW, BIG, SMALL, button, field, focusField, blurField } from './gui.js';
 
-const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:sound';
+const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:chip', OLD_SOUND_KEY = 'segapaint:sound', OUTPUT_KEY = 'segapaint:output';
 const VGM_KEY = 'segapaint:vgm'; // the last export's author and DAC choice
 const FOLD_KEY = 'segapaint:fold'; // which left panels are folded
-const VERSION = 'BETA 4';
+const VERSION = 'BETA 5';
 // The art editor saves through tools/serve.py, so it is offered only when the app runs from it (not on the web copy).
 const LOCAL = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
 const SCALES = [2, 3, 4, 5, 6];
@@ -70,7 +71,9 @@ const S = {
   dirty: false, refs: [],
   sel: new Set(), clip: null, // selected notes of the active layer; copied notes
   theme: 'dark', volume: 1.6, silent: false, status: '',
-  sound: 'clean', // FM chip: clean (no DAC distortion, like a YM3438) or model1 (the first Mega Drive's YM2612)
+  sound: 'model2', // FM chip: model2 (the Mega Drive 2's YM3438), model1 (the first one's YM2612: gritty DAC) or clean
+  // (no grit and no 9-bit steps: notes fade out smoothly, as no console plays them); Renderer.setChip
+  analog: false, // the output: the chips' own (digital) or through a console's analog stage (warmer treble, more bass, hiss)
   flyout: false, menu: false, dlg: null, layerScroll: 0,
   fold: { layers: false, about: false, playlist: false, side: false }, aboutPage: 0, // the left column's panels folded to their title bars (side: the whole column hidden); the Description page shown
   pl: { scroll: 0, games: null }, // the Playlist panel: its scroll and the games unfolded (null: the game of the song open)
@@ -972,7 +975,8 @@ async function startAudio() {
   Object.assign(S, { ctx, node, analyser, latency: (ctx.outputLatency || 0) + (ctx.baseLatency || 0) });
   post({ type: 'gain', gain: outVolume() });
   sendLoop();
-  post({ type: 'clean', on: S.sound === 'clean' });
+  post({ type: 'chip', name: S.sound });
+  post({ type: 'analog', on: S.analog });
   if (S.song) { // a click on the boot splash can come before the song is loaded: setupSong sends it then
     sendTimeline(startTime(S.song));
     sendMute();
@@ -1575,7 +1579,9 @@ const graceText = (n, i) => `Grace ${noteName(n.g[i].p)} · ${Math.round((graceG
 // is erasing it (crumble), in the track's light and body colours; they hop up, fall back and are gone in half a second.
 // A fixed pool, a fillRect each: cheap. Only while playing: a pause, a seek or another song clears them.
 const SPARKS = [], SPARK_MAX = 120, SPARK_G = 420; // px/s²
-const SPARK_START = 2, CRUMBLE = 0.15; // sparks as a note starts; the share of erased line pixels that become specks
+const SPARK_START = 0, CRUMBLE = 0.15; // sparks as a note starts (none: the line crumbles later); the share of erased
+// line pixels that become specks, reached CRUMBLE_RAMP steps after the first CRUMBLE_AFTER steps of the note (none before)
+const CRUMBLE_AFTER = 1, CRUMBLE_RAMP = 2, CRUMBLE_FROM = 0.5; // the ramp starts at half of CRUMBLE
 let sparkAt = 0;
 function spark(L, s, y, n) {
   for (let k = 0; k < n && SPARKS.length < SPARK_MAX; k++) {
@@ -1584,7 +1590,8 @@ function spark(L, s, y, n) {
       vy: -(70 + Math.random() * 60), life, max: life, c: toneInk(L, false, Math.random() < 0.6 ? 0 : 1) });
   }
 }
-// The line erased since the last frame (x0 + n._ex .. px, screen px) sheds specks: CRUMBLE of its pixels, from its
+// The line erased since the last frame (x0 + n._ex .. px, screen px) sheds specks: none in the note's first step,
+// then from CRUMBLE_FROM of the full share up to CRUMBLE of its pixels (gathering speed), from its
 // height, hopping lower and shorter than the sparks. A note already playing when it comes into play (Play mid-note, a
 // seek) starts from where it is, not with all it has played.
 function crumble(L, n, x0, px, y) {
@@ -1593,9 +1600,10 @@ function crumble(L, n, x0, px, y) {
   const from = x0 + n._ex;
   n._ex = Math.max(n._ex, px - x0);
   for (let x = from; x < px && SPARKS.length < SPARK_MAX; x++) {
-    if (Math.random() > CRUMBLE) continue;
+    const s = n.s + (x - (xOf(n.s) + cellMid())) / S.colW, t = s - n.s; // steps into the note
+    if (t < CRUMBLE_AFTER || Math.random() > CRUMBLE * (CRUMBLE_FROM + (1 - CRUMBLE_FROM) * Math.min(1, (t - CRUMBLE_AFTER) / CRUMBLE_RAMP))) continue;
     const life = 0.25 + Math.random() * 0.25;
-    SPARKS.push({ s: n.s + (x - (xOf(n.s) + cellMid())) / S.colW, dx: 0, y: y - 1 + Math.floor(Math.random() * 3),
+    SPARKS.push({ s, dx: 0, y: y - 1 + Math.floor(Math.random() * 3),
       vx: (Math.random() - 0.5) * 30, vy: -(25 + Math.random() * 55), life, max: life,
       c: toneInk(L, false, Math.random() < 0.5 ? 0 : 1) });
   }
@@ -2055,10 +2063,11 @@ function repeatMove(x) {
 }
 
 function drawTimeShade(bottom) {
-  if (S.tool !== 'pen') return;
   const c = ui.T.shade;
-  const x0 = Math.max(GUTTER, xOf(startStep()));
+  // before the start flag: shaded with every tool (that part does not play); after the end: with the pen
+  const x0 = Math.min(SW, Math.max(GUTTER, xOf(startStep())));
   if (x0 > GUTTER) dither(GUTTER, viewTop, x0 - GUTTER, bottom - viewTop, c);
+  if (S.tool !== 'pen') return;
   const x1 = Math.max(GUTTER, xOf(lastPlayStep() + 1));
   if (x1 < SW) dither(x1, viewTop, SW - x1, bottom - viewTop, c);
 }
@@ -3344,12 +3353,17 @@ async function loadSongInfo(d, target, key) {
 
 function setSound(name) {
   S.sound = name;
-  post({ type: 'clean', on: name === 'clean' });
+  post({ type: 'chip', name });
   try { localStorage.setItem(SOUND_KEY, name); } catch (e) { /* ignore */ }
+}
+function setOutput(analog) {
+  S.analog = analog;
+  post({ type: 'analog', on: analog });
+  try { localStorage.setItem(OUTPUT_KEY, analog ? 'analog' : 'digital'); } catch (e) { /* ignore */ }
 }
 function drawSettingsDialog() {
   const T = ui.T;
-  const r = dialogBox(200, 14 + 108, 'SETTINGS');
+  const r = dialogBox(200, 14 + 136, 'SETTINGS');
   text('SCREEN SIZE', r.x + 8, r.y + 7, T.dim);
   let x = r.x + 8;
   for (const k of SCALES) {
@@ -3358,11 +3372,16 @@ function drawSettingsDialog() {
   if (ui.scale > ui.fit) text(`WINDOW TOO SMALL: x${ui.SC}`, r.x + 8, r.y + 31, T.red);
   text('SOUND', r.x + 8, r.y + 43, T.dim);
   x = r.x + 8;
-  x += button(x, r.y + 51, 'CLEAN', { id: 'soundClean', primary: S.sound === 'clean', tip: 'No DAC grit', click: () => setSound('clean') }) + 3;
-  button(x, r.y + 51, 'MODEL 1', { id: 'soundModel1', primary: S.sound === 'model1', tip: 'First Mega Drive, gritty DAC', click: () => setSound('model1') });
+  x += button(x, r.y + 51, 'MODEL 1', { id: 'soundModel1', primary: S.sound === 'model1', tip: 'First Mega Drive, gritty DAC', click: () => setSound('model1') }) + 3;
+  x += button(x, r.y + 51, 'MODEL 2', { id: 'soundModel2', primary: S.sound === 'model2', tip: 'Mega Drive 2: fading notes turn metallic', click: () => setSound('model2') }) + 3;
+  button(x, r.y + 51, 'CLEAN', { id: 'soundClean', primary: S.sound === 'clean', tip: 'No grit, notes fade out smoothly', click: () => setSound('clean') });
+  text('OUTPUT', r.x + 8, r.y + 71, T.dim);
+  x = r.x + 8;
+  x += button(x, r.y + 79, 'DIGITAL', { id: 'outDigital', primary: !S.analog, tip: 'The chips as they are', click: () => setOutput(false) }) + 3;
+  button(x, r.y + 79, 'ANALOG', { id: 'outAnalog', primary: S.analog, tip: 'Through a console amp: warmer, a little hiss', click: () => setOutput(true) });
   const wDone = textWidth('DONE') + 10;
-  text('VERSION', r.x + 8, r.y + 71, T.dim);
-  text(VERSION, r.x + 8 + textWidth('VERSION') + 6, r.y + 71, T.ink);
+  text('VERSION', r.x + 8, r.y + 99, T.dim);
+  text(VERSION, r.x + 8 + textWidth('VERSION') + 6, r.y + 99, T.ink);
   if (LOCAL) button(r.x + 8, r.y + r.h - 19, 'EDIT ART', { id: 'editArt', tip: 'Open the art editor', click: () => window.open('art.html', 'segapaint-art') });
   button(r.x + r.w - 8 - wDone, r.y + r.h - 19, 'DONE', { id: 'setDone', primary: true, click: () => closeDialog() });
 }
@@ -4413,7 +4432,7 @@ function popMenu(x, y, items, close) {
 const IDLE_AFTER = 3000, IDLE_FPS_MS = 100;
 let lastInput = 0, idleTimer = 0;
 function nextFrame() {
-  if (S.playing || S.drag || performance.now() - lastInput < IDLE_AFTER) { requestAnimationFrame(draw); return; }
+  if (S.playing || S.drag || S.vis || performance.now() - lastInput < IDLE_AFTER) { requestAnimationFrame(draw); return; }
   idleTimer = setTimeout(() => { idleTimer = 0; requestAnimationFrame(draw); }, IDLE_FPS_MS);
 }
 function wake() {
@@ -4444,6 +4463,8 @@ function draw() {
   // the staff first, so everything drawn later is on top of it
   SX = st.x + 1; SY = st.y + 1;
   if (SW !== st.w - 2 || SH !== st.h - 2 || S._lanes !== S.lanes.length) { SW = st.w - 2; SH = st.h - 2; S._lanes = S.lanes.length; staffGeom(); }
+  if (S.vis) lastPosStep = drawVisBox(st.x, st.y, st.w, st.h + 2 + ovH);
+  else {
   // the ruler (Sonic runs on it), the staff and the lanes are boxes of their own, 2 px apart
   const boxes = [[st.y, RULER + 1], [SY + RULER + 2, viewBot - RULER - 1]];
   if (S.lanes.length) boxes.push([SY + viewBot + 3, st.y + st.h - (SY + viewBot + 3)]);
@@ -4472,6 +4493,7 @@ function draw() {
   drawTempoTags();
   drawSonic(lastPosStep);
   drawOverview(sx, st.y + st.h + 2, sw, ovH, lastPosStep);
+  }
   if (showLayers) { // the left column: LAYERS, the song's Description (songs from the games), the Playlist in the rest
     if (sideT < 1) { // sliding: drawn moved left, cut at its right edge, and nothing on it takes the mouse
       g.save(); g.beginPath(); g.rect(0, 0, sx - 2, H); g.clip(); g.translate(sideW - LPW - 2, 0);
@@ -4574,12 +4596,60 @@ function drawLcd(x, y, w) {
   text(`1/${S.grid}`, x + 74, y + 12, hot('grid') ? T.white : T.lcdInk);
   region(x + 72, y + 2, 24, h - 4, { id: 'grid', cursor: 'pointer', tip: 'Grid: how fine notes go · click',
     click: () => cycleGrid(1), wheel: (e) => cycleGrid(e.deltaY < 0 ? 1 : -1) });
-  drawScope(x + 98, y + 3, w - 102, h - 6);
+  drawScope(x + 98, y + 3, w - 102, h - 6, S.vis || hot('scope') ? T.white : T.lcdInk);
+  region(x + 97, y + 2, w - 100, h - 4, { id: 'scope', cursor: 'pointer', tip: S.vis ? 'Visualizer · click: back to the notes' : 'Visualizer · click', click: toggleVis });
   round(x, y, w, h);
 }
 
+// ---------- the visualizer ----------
+// A click on the LCD's scope: the staff and the overview become one dark box where the music is drawn (vis.js).
+// Click on it: the next picture; the scope again or Esc: back to the notes.
+const VIS_KEY = 'segapaint:vis';
+S.visMode = (() => { try { return Math.max(0, VIS_MODES.indexOf(localStorage.getItem(VIS_KEY))); } catch { return 0; } })();
+function toggleVis() {
+  S.vis = !S.vis;
+  showStatus(S.vis ? `Visualizer · ${VIS_MODES[S.visMode]}` : '', S.vis ? 'Click it: next picture · click the scope or Esc: back to the notes' : '');
+}
+function nextVisMode() {
+  S.visMode = (S.visMode + 1) % VIS_MODES.length;
+  try { localStorage.setItem(VIS_KEY, VIS_MODES[S.visMode]); } catch { /* remembered only for now */ }
+  showStatus(`Visualizer · ${VIS_MODES[S.visMode]}`);
+}
+// Each track as the visualizer sees it: its colours, its icon now (running through its frames while it sounds),
+// the note sounding now and how long ago it began.
+function visVoices(pos, ps) {
+  return S.song.layers.map((L, i) => {
+    const ns = L.notes;
+    let lo = 0, hi = ns.length;
+    while (lo < hi) { const m = (lo + hi) >> 1; if (ns[m]._t <= pos) lo = m + 1; else hi = m; }
+    const n = ns[lo - 1];
+    const on = S.playing && n && pos < n._t + Math.max(n._d, RATE * 0.08) ? n : null;
+    const name = n ? spriteOf(L, n) : L.sel?.sprite || (ns[0] ? spriteOf(L, ns[0]) : 'star');
+    const nf = frameCount('notes', name) || 1;
+    let fr = 0;
+    if (on) { const k = Math.max(0, Math.floor((ps - on.s) / 2)); fr = nf > 2 ? 1 + (k % (nf - 1)) : k % 2 === 0 ? 1 : 0; }
+    const pitched = on && typeof on.p === 'number' && L.kind !== 'dac' && !isLane(L) && drumRow(L, on) == null;
+    return {
+      key: i, c: [toneInk(L, false, 0), toneInk(L, false, 1), toneInk(L, false, 2)],
+      sprite: noteSprite(name, L.tone, Math.min(fr, nf - 1), 'normal', ui.T),
+      pitch: pitched ? on.p : on ? null : (L.kind === 'dac' || isLane(L) ? null : 60),
+      vol: on ? (on.vol ?? 15) / 15 : 0, note: on, age: on ? (pos - on._t) / RATE : 0, off: layerOff(i),
+    };
+  });
+}
+function drawVisBox(x, y, w, h) {
+  const T = ui.T;
+  const pos = writtenTime(displayPos()), ps = timeToStep(S.song, pos);
+  frame(x, y, w, h);
+  drawVis(g, x + 1, y + 1, w - 2, h - 2, { analyser: S.analyser, voices: visVoices(pos, ps), mode: S.visMode });
+  fill(x, y, w, 1, T.edge); fill(x, y + h - 1, w, 1, T.edge); fill(x, y, 1, h, T.edge); fill(x + w - 1, y, 1, h, T.edge);
+  round(x, y, w, h);
+  region(x + 1, y + 1, w - 2, h - 2, { id: 'vis', cursor: 'pointer', tip: `${VIS_MODES[S.visMode]} · click: next picture · Esc: back to the notes`, click: nextVisMode });
+  return ps;
+}
+
 const scopeBuf = { a: null };
-function drawScope(x, y, w, h) {
+function drawScope(x, y, w, h, ink = ui.T.lcdInk) {
   const T = ui.T;
   for (let i = 0; i < w; i += 2) fill(x + i, y + (h >> 1), 1, 1, T.lcdDim);
   if (!S.analyser) return;
@@ -4591,7 +4661,7 @@ function drawScope(x, y, w, h) {
     const v = Math.max(-1, Math.min(1, scopeBuf.a[i * step] * 1.4));
     const yy = Math.round(mid - v * (mid - 1));
     const a = prev == null ? yy : prev;
-    fill(x + i, y + Math.min(a, yy), 1, Math.abs(a - yy) + 1, T.lcdInk);
+    fill(x + i, y + Math.min(a, yy), 1, Math.abs(a - yy) + 1, ink);
     prev = yy;
   }
 }
@@ -5012,7 +5082,8 @@ function drawOverview(x, y, w, h, posStep) {
   round(x, y, w, h);
   const seek = (m) => {
     const s = Math.max(0, (m.x - x - 1) / iw * total);
-    setScroll(s - visibleSteps() * 0.3);
+    // not further back than just before the start flag (a pickup: the empty bar before it is not worth looking at)
+    setScroll(Math.max(startStep() - 2, s - visibleSteps() * 0.3));
     S.followHold = true; // the view stays where it was put, even while playing
   };
   region(x, y, w, h, { id: 'overview', cursor: 'pointer', tip: 'Whole song · click to look there', down: seek, move: seek });
@@ -5095,7 +5166,7 @@ window.addEventListener('keydown', (e) => {
   else if (mod && code === 'KeyY') { e.preventDefault(); redo(); }
   else if (mod) return;
   else if ((k === 'Delete' || k === 'Backspace') && S.sel.size) { e.preventDefault(); deleteSelection(); }
-  else if (k === 'Escape') { if (S.ge) { closeGraces(); return; } S.sel.clear(); showStatus(''); }
+  else if (k === 'Escape') { if (S.vis) { toggleVis(); return; } if (S.ge) { closeGraces(); return; } S.sel.clear(); showStatus(''); }
   else if (k === 'Home') backToStart();
   else if (/^Digit\d$/.test(code)) {
     const i = (+code.slice(5) + 9) % 10;
@@ -5209,7 +5280,12 @@ function playSplash(ready) {
 async function init() {
   setTheme('dark'); // the only theme
   try { const k = +localStorage.getItem(SCALE_KEY); if (SCALES.includes(k)) ui.scale = k; } catch (e) { /* ignore */ }
-  try { if (localStorage.getItem(SOUND_KEY) === 'model1') S.sound = 'model1'; } catch (e) { /* ignore */ }
+  try {
+    // the chip as chosen; from before MODEL 2 (2026-11-29) only a chosen MODEL 1 carries over (CLEAN was the default)
+    const k = localStorage.getItem(SOUND_KEY) || (localStorage.getItem(OLD_SOUND_KEY) === 'model1' ? 'model1' : null);
+    if (['model1', 'model2', 'clean'].includes(k)) S.sound = k;
+  } catch (e) { /* ignore */ }
+  try { if (localStorage.getItem(OUTPUT_KEY) === 'analog') S.analog = true; } catch (e) { /* ignore */ }
   try { Object.assign(S.fold, JSON.parse(localStorage.getItem(FOLD_KEY)) || {}); } catch (e) { /* ignore */ }
   await loadArt('art/');
   let loaded;

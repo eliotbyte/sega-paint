@@ -9,6 +9,10 @@ const FM_SCALE = 1 / 4608;     // 6 channels * 256 * 3
 // PSG / FM balance as in Genesis Plus GX with its default settings: FM = 24-cycle sum x 11 (fm_preamp 100),
 // one PSG square = +-2800 x 1.5 (psg_preamp 150). In our units: 4200 / 11 / 4608.
 const PSG_SCALE = 4200 / 11 * FM_SCALE;
+// the analog output (Renderer.setAnalog): low-pass and bass shelf corners (Hz), bass shelf gain, hiss level (RMS) and
+// the hiss's two low-pass corners (Hz): the recording's silences, -69 dBFS, nearly all of it below 300 Hz
+const ANALOG_LP = 5000, ANALOG_BASS = 200, ANALOG_BASS_GAIN = 10 ** (2.5 / 20) - 1, ANALOG_HISS = 10 ** (-69 / 20);
+const HISS_LP = [200, 2000];
 
 // The compiled ym2612.wasm, once someone hands it over (the worklet gets it from the page); until then, and where
 // WebAssembly fails, the chip runs as JavaScript. Both sound the same.
@@ -37,7 +41,21 @@ export class Renderer {
     // DC blocker state
     this.dcL = 0; this.dcR = 0; this.xl = 0; this.xr = 0;
     this.dcK = Math.exp(-2 * Math.PI * 5 / outRate); // DC blocker pole: 5 Hz at any output rate
+    // the analog output (setAnalog): off for the checks against the rips, which compare the chips' own output
+    this.analog = false;
+    this.lpK = Math.exp(-2 * Math.PI * ANALOG_LP / outRate); this.bassK = Math.exp(-2 * Math.PI * ANALOG_BASS / outRate);
+    this.lpL = 0; this.lpR = 0; this.bL = 0; this.bR = 0;
+    this.seed = 22222; this.h1 = 0; this.h2 = 0;
+    // white noise (uniform, variance 1/3) through the two one-pole low-passes: its RMS, to scale it to ANALOG_HISS
+    const [a, b] = HISS_LP.map((fc) => Math.exp(-2 * Math.PI * fc / outRate)); this.ha = a; this.hb = b;
+    const sum = ((1 - a) * (1 - b) / (a - b)) ** 2 * (a * a / (1 - a * a) - 2 * a * b / (1 - a * b) + b * b / (1 - b * b));
+    this.hissGain = ANALOG_HISS / Math.sqrt(sum / 3);
   }
+
+  // A Mega Drive 2 with a MegaAmp, as a recording of one sounds against the chips' own output (Ranger X, two songs):
+  // the treble falls like a one-pole low-pass at ~5 kHz (-3 dB at 4 kHz, -11 at 16 kHz), below 200 Hz 2.5 dB more,
+  // and a faint hiss under it all.
+  setAnalog(on) { this.analog = !!on; }
 
   setTimeline(tl, startPos = 0) {
     this.tl = tl;
@@ -91,7 +109,9 @@ export class Renderer {
     while (this.ym.qLen) this.ym.render(out);
   }
 
-  setClean(on) { this.ym.setClean(on); }
+  // the FM chip: 'model1' (the first Mega Drive's YM2612: the DAC's ladder grit), 'model2' (the YM3438: no grit, 9-bit
+  // channels, so a fading note ends as a metallic step wave) or 'clean' (no grit, no 9-bit steps: notes fade out smoothly)
+  setChip(name) { this.ym.setClean(name !== 'model1'); this.ym.setFine(name === 'clean'); }
 
   setMute(ymMask, psgMask) { this.ym.setMuteMask(ymMask); this.psg.muteMask = psgMask; }
 
@@ -141,6 +161,18 @@ export class Renderer {
       // DC blocker (the YM2612 ladder effect adds offset)
       this.dcL = l - this.xl + this.dcK * this.dcL; this.xl = l; l = this.dcL;
       this.dcR = r - this.xr + this.dcK * this.dcR; this.xr = r; r = this.dcR;
+      if (this.analog) {
+        this.bL = l + this.bassK * (this.bL - l); this.bR = r + this.bassK * (this.bR - r);
+        l += ANALOG_BASS_GAIN * this.bL; r += ANALOG_BASS_GAIN * this.bR;
+        this.lpL = l + this.lpK * (this.lpL - l); this.lpR = r + this.lpK * (this.lpR - r);
+        // the hiss: white noise through two low-passes, the same on both sides like the console's mono amp. Math.imul:
+        // a plain product loses its low bits, and the noise would repeat every 419 samples (a whine)
+        this.seed = (Math.imul(this.seed, 1103515245) + 12345) >>> 0;
+        const w = this.seed / 2147483648 - 1;
+        this.h1 = w + this.ha * (this.h1 - w); this.h2 = this.h1 + this.hb * (this.h2 - this.h1);
+        const hiss = this.h2 * this.hissGain;
+        l = this.lpL + hiss; r = this.lpR + hiss;
+      }
       L[i] = l < -1 ? -1 : l > 1 ? 1 : l;
       R[i] = r < -1 ? -1 : r > 1 ? 1 : r;
     }

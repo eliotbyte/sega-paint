@@ -1,0 +1,84 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Crash 1 L1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L3",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L4",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L5",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L7",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L8",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Crash 1 L9",
+      "sprite": "cymbal"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "game": "Ecco the Dolphin",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Perc",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Tom 1",
+      "role": "perc",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Tom 2",
+      "role": "perc",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": []
+}

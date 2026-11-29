@@ -1,0 +1,112 @@
+{
+  "game": "Phantasy Star IV",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc 2 C#5",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Tom 2 C#5",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 2 D#5",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 2 E5",
+      "sprite": "snare"
+    },
+    {
+      "name": "Perc 2 E5",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick 2 E5",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L5",
+      "sprite": "drum"
+    },
+    {
+      "name": "Cymbal 2 L6",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Kick 2 L6",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L7",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L8",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L11",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L13",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2 L15",
+      "sprite": "drum"
+    }
+  ]
+}
