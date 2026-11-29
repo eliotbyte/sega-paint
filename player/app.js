@@ -13,7 +13,8 @@ import { BUDGETS as SMP_BUDGETS, SONG_BUDGET_KB, budgetsFor, STEPS as SMP_STEPS,
 import { drawVis, VIS_MODES } from './vis.js';
 import { ui, initScreen, resizeScreen, beginFrame, endFrame, region, hot, pressed, fill, frame, round, boxTone, text, shadowText, bevel, dither, ants, strip, stripW, BIG, SMALL, button, field, focusField, blurField } from './gui.js';
 
-const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:chip', OLD_SOUND_KEY = 'segapaint:sound', OUTPUT_KEY = 'segapaint:output';
+const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:chip', OLD_SOUND_KEY = 'segapaint:sound', OUTPUT_KEY = 'segapaint:output',
+  PRESET_KEY = 'segapaint:preset';
 const VGM_KEY = 'segapaint:vgm'; // the last export's author and DAC choice
 const FOLD_KEY = 'segapaint:fold'; // which left panels are folded
 const VERSION = 'BETA 5';
@@ -73,7 +74,8 @@ const S = {
   theme: 'dark', volume: 1.6, silent: false, status: '',
   sound: 'model2', // FM chip: model2 (the Mega Drive 2's YM3438), model1 (the first one's YM2612: gritty DAC) or clean
   // (no grit and no 9-bit steps: notes fade out smoothly, as no console plays them); Renderer.setChip
-  analog: false, // the output: the chips' own (digital) or through a console's analog stage (warmer treble, more bass, hiss)
+  analog: true, // the output: the chips' own (digital) or through a console's analog stage (warmer treble, more bass, hiss)
+  preset: 'sega', // the sound as Settings offers it: SOUND_PRESETS, or 'custom' (the chip and the output as chosen)
   flyout: false, menu: false, dlg: null, layerScroll: 0,
   fold: { layers: false, about: false, playlist: false, side: false }, aboutPage: 0, // the left column's panels folded to their title bars (side: the whole column hidden); the Description page shown
   pl: { scroll: 0, games: null }, // the Playlist panel: its scroll and the games unfolded (null: the game of the song open)
@@ -3351,6 +3353,23 @@ async function loadSongInfo(d, target, key) {
   }
 }
 
+// Settings, SOUND: two ready sounds for everyone (user 2026-11-29: MODEL 1 / 2 say nothing to most people), and
+// CUSTOM, which shows the chip and the output to choose
+const SOUND_PRESETS = {
+  sega: { label: 'ANALOG SEGA', tip: 'A Mega Drive 2 through its amp, as the console sounds', chip: 'model2', analog: true },
+  digital: { label: 'DIGITAL CLEAN', tip: 'The chips as they are, notes fade out smoothly', chip: 'clean', analog: false },
+};
+function setPreset(name) {
+  S.preset = name;
+  try { localStorage.setItem(PRESET_KEY, name); } catch (e) { /* ignore */ }
+  const p = SOUND_PRESETS[name];
+  if (!p) { // CUSTOM: the chip and the output stay as they are, to change (kept, as the next visit reads them)
+    try { localStorage.setItem(SOUND_KEY, S.sound); localStorage.setItem(OUTPUT_KEY, S.analog ? 'analog' : 'digital'); } catch (e) { /* ignore */ }
+    return;
+  }
+  S.sound = p.chip; S.analog = p.analog;
+  post({ type: 'chip', name: p.chip }); post({ type: 'analog', on: p.analog });
+}
 function setSound(name) {
   S.sound = name;
   post({ type: 'chip', name });
@@ -3363,7 +3382,8 @@ function setOutput(analog) {
 }
 function drawSettingsDialog() {
   const T = ui.T;
-  const r = dialogBox(200, 14 + 136, 'SETTINGS');
+  const custom = S.preset === 'custom';
+  const r = dialogBox(200, 14 + (custom ? 164 : 108), 'SETTINGS');
   text('SCREEN SIZE', r.x + 8, r.y + 7, T.dim);
   let x = r.x + 8;
   for (const k of SCALES) {
@@ -3372,16 +3392,26 @@ function drawSettingsDialog() {
   if (ui.scale > ui.fit) text(`WINDOW TOO SMALL: x${ui.SC}`, r.x + 8, r.y + 31, T.red);
   text('SOUND', r.x + 8, r.y + 43, T.dim);
   x = r.x + 8;
-  x += button(x, r.y + 51, 'MODEL 1', { id: 'soundModel1', primary: S.sound === 'model1', tip: 'First Mega Drive, gritty DAC', click: () => setSound('model1') }) + 3;
-  x += button(x, r.y + 51, 'MODEL 2', { id: 'soundModel2', primary: S.sound === 'model2', tip: 'Mega Drive 2: fading notes turn metallic', click: () => setSound('model2') }) + 3;
-  button(x, r.y + 51, 'CLEAN', { id: 'soundClean', primary: S.sound === 'clean', tip: 'No grit, notes fade out smoothly', click: () => setSound('clean') });
-  text('OUTPUT', r.x + 8, r.y + 71, T.dim);
-  x = r.x + 8;
-  x += button(x, r.y + 79, 'DIGITAL', { id: 'outDigital', primary: !S.analog, tip: 'The chips as they are', click: () => setOutput(false) }) + 3;
-  button(x, r.y + 79, 'ANALOG', { id: 'outAnalog', primary: S.analog, tip: 'Through a console amp: warmer, a little hiss', click: () => setOutput(true) });
+  for (const [k, p] of Object.entries(SOUND_PRESETS)) {
+    x += button(x, r.y + 51, p.label, { id: 'preset-' + k, primary: S.preset === k, tip: p.tip, click: () => setPreset(k) }) + 3;
+  }
+  button(x, r.y + 51, 'CUSTOM', { id: 'preset-custom', primary: custom, tip: 'Choose the chip and the output', click: () => setPreset('custom') });
+  let y = r.y + 71;
+  if (custom) {
+    text('CHIP', r.x + 8, y, T.dim);
+    x = r.x + 8;
+    x += button(x, y + 8, 'MODEL 1', { id: 'soundModel1', primary: S.sound === 'model1', tip: 'First Mega Drive, gritty DAC', click: () => setSound('model1') }) + 3;
+    x += button(x, y + 8, 'MODEL 2', { id: 'soundModel2', primary: S.sound === 'model2', tip: 'Mega Drive 2: fading notes turn metallic', click: () => setSound('model2') }) + 3;
+    button(x, y + 8, 'CLEAN', { id: 'soundClean', primary: S.sound === 'clean', tip: 'No grit, notes fade out smoothly', click: () => setSound('clean') });
+    text('OUTPUT', r.x + 8, y + 28, T.dim);
+    x = r.x + 8;
+    x += button(x, y + 36, 'DIGITAL', { id: 'outDigital', primary: !S.analog, tip: 'The chips as they are', click: () => setOutput(false) }) + 3;
+    button(x, y + 36, 'ANALOG', { id: 'outAnalog', primary: S.analog, tip: 'Through a console amp: warmer, a little hiss', click: () => setOutput(true) });
+    y += 56;
+  }
   const wDone = textWidth('DONE') + 10;
-  text('VERSION', r.x + 8, r.y + 99, T.dim);
-  text(VERSION, r.x + 8 + textWidth('VERSION') + 6, r.y + 99, T.ink);
+  text('VERSION', r.x + 8, y, T.dim);
+  text(VERSION, r.x + 8 + textWidth('VERSION') + 6, y, T.ink);
   if (LOCAL) button(r.x + 8, r.y + r.h - 19, 'EDIT ART', { id: 'editArt', tip: 'Open the art editor', click: () => window.open('art.html', 'segapaint-art') });
   button(r.x + r.w - 8 - wDone, r.y + r.h - 19, 'DONE', { id: 'setDone', primary: true, click: () => closeDialog() });
 }
@@ -5281,11 +5311,16 @@ async function init() {
   setTheme('dark'); // the only theme
   try { const k = +localStorage.getItem(SCALE_KEY); if (SCALES.includes(k)) ui.scale = k; } catch (e) { /* ignore */ }
   try {
-    // the chip as chosen; from before MODEL 2 (2026-11-29) only a chosen MODEL 1 carries over (CLEAN was the default)
-    const k = localStorage.getItem(SOUND_KEY) || (localStorage.getItem(OLD_SOUND_KEY) === 'model1' ? 'model1' : null);
-    if (['model1', 'model2', 'clean'].includes(k)) S.sound = k;
+    // a ready sound (ANALOG SEGA when none was chosen), or CUSTOM: the chip and the output as chosen (a chip from
+    // before MODEL 2, 2026-11-29: only MODEL 1 carries over, CLEAN was the default)
+    const pr = localStorage.getItem(PRESET_KEY);
+    if (pr === 'custom' || SOUND_PRESETS[pr]) S.preset = pr;
+    if (S.preset === 'custom') {
+      const k = localStorage.getItem(SOUND_KEY) || (localStorage.getItem(OLD_SOUND_KEY) === 'model1' ? 'model1' : null);
+      if (['model1', 'model2', 'clean'].includes(k)) S.sound = k;
+      S.analog = localStorage.getItem(OUTPUT_KEY) === 'analog';
+    } else ({ chip: S.sound, analog: S.analog } = SOUND_PRESETS[S.preset]);
   } catch (e) { /* ignore */ }
-  try { if (localStorage.getItem(OUTPUT_KEY) === 'analog') S.analog = true; } catch (e) { /* ignore */ }
   try { Object.assign(S.fold, JSON.parse(localStorage.getItem(FOLD_KEY)) || {}); } catch (e) { /* ignore */ }
   await loadArt('art/');
   let loaded;

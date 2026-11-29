@@ -5,7 +5,7 @@ import { THEMES, toolIcon, smallIcon, drawText, textWidth, fitText, TOOL_W, TOOL
 export const ui = {
   cv: null, g: null, W: 0, H: 0, SC: 1, dpr: 1, T: THEMES.dark,
   regions: [], hover: null, capture: null, mouse: { x: -1, y: -1, inside: false, buttons: 0 },
-  scale: 4, fit: 1, // chosen scale; the biggest one the window allows
+  scale: 3, fit: 1, // chosen scale (x3 until one is chosen in Settings); the biggest one the window allows
   focus: null, // { id, opts } of the text field being edited
   input: null, frame: 0, onResize: null, pressedId: null,
 };
