@@ -72,5 +72,25 @@
       "name": "Perc pitched 1",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Soltype",
+        "text": "Soltype is the middle stage music of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list hears it in stages 8, 9, 13 and 23. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Two years",
+        "text": "Development took about two years, says Wikipedia. Suganami planned 100 bosses, and 26 were left."
+      },
+      {
+        "title": "Half",
+        "text": "The Mega Drive market was falling apart, Masato Maegawa told shmuplations, and the game came out with \"only about 50% of our ideas\"."
+      }
+    ]
+  }
 }

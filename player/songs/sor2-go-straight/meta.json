@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/round-1.png",
+        "caption": "Round 1"
+      },
+      {
+        "title": "Go Straight",
+        "text": "Go Straight is the first stage music of Streets of Rage 2, a beat 'em up that Sega published for the Genesis in 1992. It plays in Round 1-1, at the start of a rescue mission that begins in Wood Oak City, where the heroes set out to free their friend Adam Hunter from the crime boss Mr. X."
+      },
+      {
+        "title": "Panning that keeps it moving",
+        "text": "A review of the soundtrack album on Square Enix Music Online, quoted on Wikipedia, praised how Go Straight uses \"panning in the left and right speakers\" to keep \"the melodic material briskly moving forward\". On a Genesis that panning is done by switching each FM channel between the left speaker, the right one, or both."
+      },
+      {
+        "title": "Programmed on an old computer",
+        "text": "Yuzo Koshiro wrote the music of Streets of Rage 2 on the NEC PC-8801, a Japanese home computer that was already outdated by 1992. He used his own music language, which he called \"Music Love\", a heavily modified version of the computer's Music Macro Language."
+      }
+    ]
+  }
 }

@@ -37,5 +37,25 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title Theme",
+        "text": "This is the title music of the Mega Drive game Alien Soldier (Treasure, 1995). The 2020 vinyl calls it \"Alien Soldier\". Norio Hanzawa composed it."
+      },
+      {
+        "title": "For Megadrivers",
+        "text": "The start screen says \"For Megadrivers Custom\". \"We were trying to be as explicit as possible that this was a game for the hardcore Megadrive player,\" said Masato Maegawa."
+      },
+      {
+        "title": "Super Hard",
+        "text": "The only difficulty levels are Super Easy and Super Hard. \"If you're a real Megadriver, you'll pick Super Hard!\" said Maegawa."
+      }
+    ]
+  }
 }

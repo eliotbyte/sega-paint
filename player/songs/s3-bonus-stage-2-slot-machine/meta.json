@@ -84,5 +84,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bonus Stage 2 (Slot Machine)",
+        "text": "This is the music of the slot machine bonus stage of Sonic 3 & Knuckles (Sega, 1994), composed by Jun Senoue."
+      },
+      {
+        "title": "2 or 3 songs",
+        "text": "\"Sonic 3 was my 2nd project at Sega in 1993,\" said Jun Senoue. \"I did only 2 or 3 songs for Sonic 3. Actually, the songs for bonus stage are mine.\""
+      },
+      {
+        "title": "Three Eggmans",
+        "text": "In the slot machine, three Eggman faces take 100 rings away, says Sonic Retro. The best prize is 120 rings."
+      }
+    ]
+  }
 }

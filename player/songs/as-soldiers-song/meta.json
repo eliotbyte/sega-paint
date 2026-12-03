@@ -96,5 +96,25 @@
       "name": "Boom pitched 7",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Soldiers Song",
+        "text": "Soldiers Song is the continue music of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Infinite",
+        "text": "Mean Machines Sega listed the continues as \"INFINITE\"."
+      },
+      {
+        "title": "All in",
+        "text": "\"I've thrown my life away on the Megadrive, and gambled it all on Alien Soldier,\" said Hideyuki Suganami."
+      }
+    ]
+  }
 }

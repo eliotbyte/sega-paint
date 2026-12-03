@@ -32,5 +32,29 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Battle",
+        "text": "The Battle plays on the title screen and the Select Player screen of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. The heroes to choose are Ax Battler, Tyris Flare and the dwarf Gilius Thunderhead. Album notes credit the music to \"Y.T\"."
+      },
+      {
+        "title": "Three revenges",
+        "text": "Each hero of Golden Axe has a reason to fight Death Adder, says Sega Retro: Ax Battler avenges his mother, Gilius his brother, and Tyris Flare her parents."
+      },
+      {
+        "title": "Level select",
+        "text": "Beep! MegaDrive printed a cheat for the Select Player screen in September 1990, says Sega Retro: a button combination with START opens a level select."
+      },
+      {
+        "title": "Nicknames",
+        "text": "The Mega Drive credits of Golden Axe name the sound staff only by nicknames: \"Sound: Nankyoku, Decky, Imocky\"."
+      }
+    ]
+  }
 }

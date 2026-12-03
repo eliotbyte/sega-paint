@@ -68,5 +68,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Hydrocity Zone Act 1",
+        "text": "This is the music of Act 1 of Hydrocity, the second zone of Sonic 3 & Knuckles (Sega, 1994). The Japanese manual calls it \"a zone of underground waterways with intricate routes.\" Its composer is not known."
+      },
+      {
+        "title": "Chemical Plant",
+        "text": "\"Thinking we would make a high-speed stage similar the previous games, we based this stage on Chemical Plant,\" said Takashi Iizuka of Hydrocity."
+      },
+      {
+        "title": "On the water",
+        "text": "Hydrocity is where Sonic first runs on water in the series, says Sonic Retro."
+      }
+    ]
+  }
 }

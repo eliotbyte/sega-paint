@@ -72,5 +72,21 @@
       "name": "Perc 11",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Solitary",
+        "text": "Solitary is the music of Round 7-1 of Shinobi III: Return of the Ninja Master (Sega, 1993). The last round, The Final Confrontation, takes place on a huge flying fortress, and it begins outside, among flame-blasting engines and steam vents."
+      },
+      {
+        "title": "Turrets and cannons",
+        "text": "On the outside of the fortress in Shinobi III, Joe rides an elevator platform past turrets and drones, then meets large cannons, says RQ87."
+      }
+    ]
+  }
 }

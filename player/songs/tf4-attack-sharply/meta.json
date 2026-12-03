@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Attack Sharply (Stage 2 Boss)",
+        "text": "Attack Sharply is the boss music of Stage 2 of Thunder Force IV (Technosoft, 1992), for Hell Arm. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Boss themes",
+        "text": "Takeshi Yoshida wrote the boss themes of stages 1 to 5, 8 and 10, say the rip's tags, and Toshiharu Yamanishi the rest."
+      }
+    ]
+  }
 }

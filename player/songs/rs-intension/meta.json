@@ -85,5 +85,25 @@
       "name": "Snare 3",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Intension",
+        "text": "Intension is the music of the first part of Round 4-1 of Ristar (Sega, 1995), on the music planet Sonata, where Ristar carries metronomes to songbirds. The game has a version of it for each metronome delivered. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Flutes and trumpets",
+        "text": "On Sonata, says Sega Retro, the poles to grab are flutes, the handholds are trumpets, and enemies shoot musical notes."
+      },
+      {
+        "title": "A nursery rhyme",
+        "text": "Wait one minute after the last metronome on Sonata, says Sega Retro, and \"Mary Had a Little Lamb\" plays."
+      }
+    ]
+  }
 }

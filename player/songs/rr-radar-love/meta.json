@@ -31,6 +31,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/rr/race.png",
+        "caption": "Race"
+      },
+      {
         "title": "Radar Love",
         "text": "Radar Love is Golden Earring's 1973 hit and the one song in Rock n' Roll Racing that's only on the Genesis. The Super NES version has five songs, so there was no Follin arrangement to convert, and the game's credits name only Software Creations and Sound Images. Who arranged Radar Love isn't documented. It's the fastest song in the game, about 195 beats a minute, with the longest loop, nearly three minutes."
       },

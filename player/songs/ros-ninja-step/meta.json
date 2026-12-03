@@ -46,5 +46,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ninja Step",
+        "text": "Ninja Step is the music of Round 4 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The fourth district on its list is Detroit, \"one big junkyard\" where conveyor belts carry cars into a furnace. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "A Terminator",
+        "text": "The junkyard of Detroit is guarded by an android that looks like the Terminator, says Sega Retro."
+      },
+      {
+        "title": "Before Streets of Rage",
+        "text": "Chris Greening of Video Game Music Online heard industrial techno in Ninja Step, a step toward the music Yuzo Koshiro later wrote for Streets of Rage."
+      }
+    ]
+  }
 }

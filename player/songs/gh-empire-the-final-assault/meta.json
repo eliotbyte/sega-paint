@@ -64,5 +64,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Empire - The Final Assault",
+        "text": "Empire - The Final Assault is the music of Stage 5 of Gunstar Heroes (Treasure, 1993), by the order of the game's music table. With all four gems found, the Gunstars cross a very long swarm of soldiers to the Empire's ship. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A favorite",
+        "text": "Anime Inferno called the theme of Stage 5 \"my favourite track of the game\". It \"does a beautiful job of swinging in all sorts of uplifting passages\", the reviewer wrote."
+      },
+      {
+        "title": "On the album",
+        "text": "The 1993 arranged album of Gunstar Heroes puts this tune second, as \"Empire~The Final Assault~\", almost five minutes long."
+      }
+    ]
+  }
 }

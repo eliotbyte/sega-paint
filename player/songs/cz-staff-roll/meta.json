@@ -67,6 +67,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Staff Roll",
         "text": "Staff Roll plays over the credits of Comix Zone, and its bass line comes from the Introduction. Before the credits, an epilogue says Sketch Turner's issue sold out on the first day and became the best-selling comic book ever, and Roadkill was given 100 pounds of mozzarella."
       },

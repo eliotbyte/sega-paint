@@ -63,6 +63,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Stage Clear",
         "text": "The Stage Clear jingle of Sonic the Hedgehog (Sega, 1991) plays when Sonic finishes an act. It lasts six seconds. Sega Retro's list of the game's music, which calls it \"Act clear\", credits it to Masato Nakamura."
       },

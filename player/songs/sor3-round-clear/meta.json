@@ -51,5 +51,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Round Clear",
+        "text": "Round Clear is the jingle of Streets of Rage 3 (Sega, 1994) for a cleared stage, by Yuzo Koshiro. It lasts about ten seconds and was left off the 1994 soundtrack CD."
+      },
+      {
+        "title": "Harder in the West",
+        "text": "The Western version of Streets of Rage 3 is much harder than the Japanese one. Its Normal is tougher than the Japanese Hard, says Wikipedia, and on Easy the game simply stops after Stage 5."
+      }
+    ]
+  }
 }

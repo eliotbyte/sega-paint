@@ -50,5 +50,25 @@
       "name": "Tom",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sunrise Blvd",
+        "text": "Sunrise Blvd. is the music of Round 2-1 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. In the district after Japan's forest, Tokyo, winged ninja dive at Joe in a rocky canyon. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "House music",
+        "text": "Yuzo Koshiro told Chris Greening that before this game he wrote mostly rock and fusion. \"The Revenge of Shinobi was based on House music,\" he said, calling these scores \"the origin of my dance music\"."
+      },
+      {
+        "title": "PC-88",
+        "text": "Yuzo Koshiro wrote the music on a PC-88 computer at home and converted it for the Mega Drive. \"The Megadrive's sound CPU and the PC-88's CPU are the same,\" he said in 2001."
+      }
+    ]
+  }
 }

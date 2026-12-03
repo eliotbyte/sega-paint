@@ -68,5 +68,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Lava Reef Zone Act 2",
+        "text": "This is the music of Act 2 of Lava Reef in Sonic 3 & Knuckles (Sega, 1994), and of Hidden Palace too: \"the only theme to be used in two separate zones\", says the fan encyclopedia Sonic Retro. Masayuki Nagao arranged it."
+      },
+      {
+        "title": "The face",
+        "text": "\"In both acts of this stage, the Death Egg's face appears,\" said Takashi Iizuka."
+      },
+      {
+        "title": "Hidden Palace",
+        "text": "In Hidden Palace Sonic fights Knuckles, and Eggman steals the Master Emerald, says Sonic Retro."
+      }
+    ]
+  }
 }

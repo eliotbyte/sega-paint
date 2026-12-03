@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Big Machines",
+        "text": "Big Machines is a tune of the Mega Drive The Adventures of Batman & Robin (Sega, 1995) that a fan's track list, matched to the rip by order and length, calls a second jetpack ride, in the last level. Jesper Kyd composed it."
+      },
+      {
+        "title": "Reviews",
+        "text": "Mean Machines Sega gave the game 87%, says Sega Retro. GamePro found the music \"repetitive\"."
+      }
+    ]
+  }
 }

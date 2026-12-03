@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/level-1.png",
+        "caption": "Level 1"
+      },
+      {
+        "title": "Gotham by Night",
+        "text": "Gotham by Night is the music of the first level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"Happy Birthday to Me!\", says a fan's track list, matched to the rip by order and length, The Joker celebrates his birthday by stealing diamonds. Jesper Kyd composed it."
+      },
+      {
+        "title": "The plan",
+        "text": "Mr. Freeze wants to freeze Gotham, says Sega Retro. To keep Batman and Robin busy, he frees the Joker, Two-Face and the Mad Hatter."
+      },
+      {
+        "title": "Flashlights",
+        "text": "In a night stage, enemies carry flashlights that light up the scene, says Hardcore Gamer, even after they are knocked out."
+      }
+    ]
+  }
 }

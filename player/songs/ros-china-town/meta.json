@@ -73,5 +73,25 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "China Town",
+        "text": "China Town is the music of Round 6 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The sixth district on its list is Chinatown, with kung fu gangs, a speeding train and a boss who changes shape into Spider-Man and Batman. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "A licensed hero",
+        "text": "Sega held the Spider-Man license at the time, for Spider-Man vs. The Kingpin, says Sega Retro. Version 1.01 of The Revenge of Shinobi made the boss the real, licensed Spider-Man."
+      },
+      {
+        "title": "Arranged",
+        "text": "The 1989 album The Super Shinobi & Works ends with an arrangement of China Town, four and a half minutes long. Chris Greening of Video Game Music Online called the tune one of Koshiro's classics."
+      }
+    ]
+  }
 }

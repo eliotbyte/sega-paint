@@ -37,5 +37,25 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Emerald",
+        "text": "This jingle plays when Sonic wins a Chaos Emerald in the Mega Drive Sonic 3D Blast (Sega, 1996). It comes from the first Sonic the Hedgehog, by Yukifumi Makino."
+      },
+      {
+        "title": "Muted",
+        "text": "One FM channel of the jingle is muted, says Sega Retro: the sound driver does not support it."
+      },
+      {
+        "title": "The colors",
+        "text": "The emeralds come in order: orange, green, red, blue, purple, grey and blue-green, says Sega Retro."
+      }
+    ]
+  }
 }

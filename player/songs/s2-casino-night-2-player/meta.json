@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Casino Night (2 Player)",
         "text": "Casino Night Zone is one of the three levels of the two-player race in Sonic the Hedgehog 2 (Sega, 1992), and this is the music for it, a separate arrangement."
       },

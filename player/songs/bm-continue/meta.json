@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/continue.png",
+        "caption": "Continue"
+      },
+      {
+        "title": "Continue",
+        "text": "This four-second jingle is the continue screen of the Mega Drive The Adventures of Batman & Robin (Sega, 1995). Jesper Kyd composed it."
+      },
+      {
+        "title": "Six credits",
+        "text": "The game starts with six credits, says Sega Retro, and Batman and Robin can play together."
+      }
+    ]
+  }
 }

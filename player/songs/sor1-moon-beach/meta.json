@@ -56,5 +56,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Moon Beach",
+        "text": "Moon Beach is the music of Round 3 of Streets of Rage (Sega, 1991), the Beachfront. Its boss is Abadede, a muscular brute who charges and punches from a distance, according to Sega Retro."
+      },
+      {
+        "title": "A Caribbean warmth",
+        "text": "VGMPF hears an almost Caribbean quality in the long tracks of Streets of Rage. Yuzo Koshiro said he was listening to Soul II Soul, Black Box, Maxi Priest and Caron Wheeler while he wrote the music."
+      }
+    ]
+  }
 }

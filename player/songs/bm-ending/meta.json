@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ending",
+        "text": "This is the ending music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995). Jesper Kyd composed it."
+      },
+      {
+        "title": "The credits",
+        "text": "The manual credits \"Music & SFX Composer: Jesper Kyd\" and \"Sound Programmer: Jens Albertsen\", says Sega Retro."
+      }
+    ]
+  }
 }

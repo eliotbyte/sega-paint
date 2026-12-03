@@ -62,6 +62,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/new-junk-city.png",
+        "caption": "New Junk City"
+      },
+      {
         "title": "New Junk City",
         "text": "New Junk City is the first level of Earthworm Jim, the 1994 Genesis game by Shiny Entertainment: a giant rubbish dump where Jim bounces on tires, hooks onto ziplines and fights crows. The cartridge credits the game's music and sound effects to one person, \"Mark Miller\". Its tune runs over four minutes in VGMPF's list."
       },

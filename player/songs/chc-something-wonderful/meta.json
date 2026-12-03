@@ -70,5 +70,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Something Wonderful",
+        "text": "Something Wonderful is the music of the Military Train and Overseas stages of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki."
+      },
+      {
+        "title": "A giant ninja",
+        "text": "The train holds a huge robot, the Yokozuna Giant Ninja. Big bosses like it cost time and memory, wrote the director, but he \"put a premium on presentation\"."
+      }
+    ]
+  }
 }

@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Good Ending",
+        "text": "The good ending music of Streets of Rage (Sega, 1991) is called My Little Baby on the 1991 soundtrack album, where it runs 1 minute 58 seconds."
+      },
+      {
+        "title": "Funkadelic",
+        "text": "Electronic Gaming Monthly called the music of Streets of Rage \"funkadelic\" and said it rivaled Sonic the Hedgehog, says Wikipedia. Mega magazine later placed the game sixth among its top Mega Drive games of all time."
+      },
+      {
+        "title": "Who helped with the sound",
+        "text": "The in-game credits of Streets of Rage say \"Sound Assisted: T.N\". VGMPF identifies him as Takayuki Nakamura, who said he programmed the sound."
+      }
+    ]
+  }
 }

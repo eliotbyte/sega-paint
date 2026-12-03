@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Boss Theme",
         "text": "Boss Theme (Woe is the World) is the music for the boss fights in Comix Zone, at about 140 beats a minute. According to Hardcore Gaming 101, each boss has a trick, and you can use the scenery around it to beat it faster."
       },

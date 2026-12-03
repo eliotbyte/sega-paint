@@ -70,5 +70,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Zephyr",
+        "text": "Zephyr is the music of the first half of the Dog Fight stage of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki."
+      },
+      {
+        "title": "Kichi Guy",
+        "text": "The team called itself Team Kichi Guy, says Sega Retro, a pun on a Japanese word for \"crazy\". Work began in June 1993."
+      }
+    ]
+  }
 }

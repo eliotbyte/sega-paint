@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/terraport.png",
+        "caption": "Terraport"
+      },
+      {
         "title": "Day 1: Terraport / Day 6: Bamboo Mill",
         "text": "Terraport is Day 1 of Vectorman (BlueSky Software, 1995), and its boss is the Sludge Barge. Its tune plays again on Day 6, Bamboo Mill."
       },

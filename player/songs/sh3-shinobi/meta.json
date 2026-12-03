@@ -68,5 +68,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shinobi",
+        "text": "Shinobi is the opening music of Shinobi III: Return of the Ninja Master (Sega, 1993), the Genesis sequel to The Revenge of Shinobi. Sega Retro credits its music and arrangement to Masayuki Nagao, one of the game's three sound staff."
+      },
+      {
+        "title": "Back from the mountains",
+        "text": "In Shinobi III the crime syndicate Neo Zeed, thought defeated two years before, returns under a man known only as the Shadow Master. The ninja Joe Musashi comes down from the mountaintops of Japan to stop it, says Sega Retro."
+      },
+      {
+        "title": "A different Sega logo",
+        "text": "Sega Retro notes a hidden detail of Shinobi III. After a soft reset, the game sometimes shows a different Sega logo sequence, best seen by letting the first demo play."
+      }
+    ]
+  }
 }

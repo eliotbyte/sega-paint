@@ -76,6 +76,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Aquatic Ruin Zone",
         "text": "Aquatic Ruin Zone is the third level of Sonic the Hedgehog 2 (Sega, 1992). VGMPF lists its tune at 1 minute 23 seconds."
       },

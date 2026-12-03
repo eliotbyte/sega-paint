@@ -71,5 +71,21 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 6-2 (Command Center)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for a command center, a name no source uses for any stage. By its name it belongs to the end of Stage 6. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Sega Channel",
+        "text": "Ranger X was on the Sega Channel in North America from June 1994, says Sega Retro."
+      }
+    ]
+  }
 }

@@ -51,5 +51,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Doomsday Zone",
+        "text": "This is the music of the Doomsday Zone, the last fight of Sonic 3 & Knuckles (Sega, 1994): Super Sonic against Eggman in space. Its composer is not known; Sonic Retro's notes hint at Masanori Hikichi."
+      },
+      {
+        "title": "Rings run out",
+        "text": "Super Sonic starts the Doomsday Zone with 50 rings and loses one every second. At 10 rings, the music speeds up, says Sonic Retro."
+      },
+      {
+        "title": "The manual",
+        "text": "The US manual of Sonic & Knuckles: \"Sonic unleashes incredible Emerald forces in this final shattering showdown with Robotnik!\""
+      }
+    ]
+  }
 }

@@ -22,5 +22,21 @@
       "color": "#5a7bff"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Orb",
+        "text": "This is the jingle of Castlevania: Bloodlines (Konami, 1994) for picking up an orb, by the rip's label. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "Reviews",
+        "text": "Bloodlines averages 80 over 49 reviews on Sega Retro. GameFan gave it 96 and Mean Machines Sega 90."
+      }
+    ]
+  }
 }

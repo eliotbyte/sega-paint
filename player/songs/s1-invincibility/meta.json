@@ -50,6 +50,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Invincibility",
         "text": "The invincibility tune of Sonic the Hedgehog (Sega, 1991) plays while Sonic is protected by a power-up canister. In the recording used here it is a loop of about eleven seconds."
       },

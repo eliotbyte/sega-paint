@@ -22,5 +22,21 @@
       "color": "#5a7bff"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Beyond Oasis Early Tune",
+        "text": "This tune is in the cartridge of Streets of Rage 3 (Sega, 1994), but the game never plays it. The name was given by a ripper, and no credits or album name it with certainty."
+      },
+      {
+        "title": "Garbage or gem?",
+        "text": "Not everyone thinks the unused music of Streets of Rage 3 was worth finding. One YouTube uploader called what he found in the ROM data \"more auditory garbage\"."
+      }
+    ]
+  }
 }

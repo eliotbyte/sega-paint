@@ -42,5 +42,29 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/hydra.png",
+        "caption": "Hydra"
+      },
+      {
+        "title": "Back to the Fire (Stage 1 - Hydra)",
+        "text": "Back to the Fire is the music of Hydra, a forest planet of Thunder Force III (Technosoft, 1990), listed as Stage 1 on the 2020 album. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "A favorite",
+        "text": "\"The theme from Hydra, Back to the Fire, is still my favorite,\" wrote a Sega-16 author looking back at Thunder Force III."
+      },
+      {
+        "title": "Pick a planet",
+        "text": "Thunder Force III lets the player choose which of five planets to attack first, says Sega Retro: Hydra, Gorgon, Seiren, Haides or Ellis. Three more stages follow them."
+      },
+      {
+        "title": "Vines",
+        "text": "On Hydra, thick vines cover part of the screen, says the Thunder Force Wiki, and halfway through, missiles fire from above and below."
+      }
+    ]
+  }
 }

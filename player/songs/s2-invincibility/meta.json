@@ -50,6 +50,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Invincibility",
         "text": "The invincibility tune of Sonic the Hedgehog 2 (Sega, 1992) plays while Sonic is protected by a power-up. VGMPF lists it at 32 seconds, and Sega Retro credits it to Masato Nakamura as number 17 in the game's table of music."
       }

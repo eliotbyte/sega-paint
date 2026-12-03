@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Special Stage",
         "text": "The special stage of Sonic the Hedgehog 2 (Sega, 1992) is a half-pipe in three dimensions, where Sonic collects rings for a Chaos Emerald. Sonic can get in by passing a checkpoint with at least 50 rings."
       },

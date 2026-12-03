@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Six Servants of the Devil (Stage Boss Theme)",
+        "text": "The Six Servants of the Devil is the music of the big stage bosses of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "The bosses",
+        "text": "The stage bosses of Bloodlines include the Armor Battler, the Golem, the Gargoyle and the Gear Steamer, says the Castlevania Wiki."
+      },
+      {
+        "title": "Throne room",
+        "text": "The boss of Stage 1 is fought in Dracula's old throne room, says the Castlevania Wiki."
+      }
+    ]
+  }
 }

@@ -68,5 +68,21 @@
       "name": "Boom b",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Extra Life",
+        "text": "This is the 1-up jingle of Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version: Howard Drossin composed it, and Masaru Setsumaru arranged it. Sonic 3 has its own, by Tomonori Sawada."
+      },
+      {
+        "title": "Fading back",
+        "text": "After the jingle the zone's music slowly fades back in, says Sonic Retro."
+      }
+    ]
+  }
 }

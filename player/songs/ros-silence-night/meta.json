@@ -37,5 +37,21 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Silence Night",
+        "text": "Silence Night is the music of the bad ending of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. It lasts under a minute. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Nothing left out",
+        "text": "Asked whether any tracks were left out of The Revenge of Shinobi, Yuzo Koshiro told Sega-16: \"No, none were omitted.\""
+      }
+    ]
+  }
 }

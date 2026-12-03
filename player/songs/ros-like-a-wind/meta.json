@@ -59,5 +59,25 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Like a Wind",
+        "text": "Like a Wind is the music of Round 3-1 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The third district on its list is a Neo Zeed military base, full of soldiers, flamethrowers and attack dogs. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Rambo",
+        "text": "The flamethrower soldiers of The Revenge of Shinobi first looked like Rambo, says Sega Retro. They were redrawn in version 1.01."
+      },
+      {
+        "title": "Helped with the driver",
+        "text": "\"I even helped write some of the drivers on Revenge of Shinobi,\" Yuzo Koshiro said in 2001. He gave the programmers the driver's source code and asked them for the commands he needed."
+      }
+    ]
+  }
 }

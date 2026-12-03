@@ -60,5 +60,21 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Big Boss",
+        "text": "Big Boss is the music of the final fight of Streets of Rage (Sega, 1991), against Mr. X, the head of the syndicate. He sits on his throne and sends his goons in, and he fights with a machine gun, says Sega Retro."
+      },
+      {
+        "title": "A city taken over",
+        "text": "The opening of Streets of Rage says the city \"was once a happy, peaceful place\" until a secret criminal organization took over, with \"control of the government and even the police force\". Sega Retro calls it a New York-inspired city."
+      }
+    ]
+  }
 }

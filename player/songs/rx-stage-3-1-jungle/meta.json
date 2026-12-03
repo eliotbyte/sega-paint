@@ -51,5 +51,25 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 3-1 (Jungle)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the jungle of Stage 3, where little sunlight gets through the trees, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Above the trees",
+        "text": "In the jungle Ranger X can fly above the trees to recharge, says Sega Retro, or stand on Eos to rest."
+      },
+      {
+        "title": "No design document",
+        "text": "Ranger X had no design document, the developers said in 1993. Features went in as memory allowed, and they tried not to copy other games."
+      }
+    ]
+  }
 }

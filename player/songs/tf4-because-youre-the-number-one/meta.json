@@ -47,5 +47,21 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Because You're the Number One (Name Entry Ace Ranking)",
+        "text": "Because You're the Number One is the name entry music of Thunder Force IV (Technosoft, 1992) for a top score. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Saxophone",
+        "text": "A review of the 2014 CD heard a relaxed tune with synth saxophone and jazz piano."
+      }
+    ]
+  }
 }

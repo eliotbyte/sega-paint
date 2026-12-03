@@ -56,5 +56,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Little Money Avenue",
+        "text": "Little Money Avenue is in Streets of Rage 2 (Sega, 1992), but the game never plays it. Sega Retro marks it as unused in the table of music, so it can only be heard in the sound test."
+      },
+      {
+        "title": "Saved by the album",
+        "text": "The 1993 soundtrack album of Streets of Rage 2 has Little Money Avenue as its last track. Before it comes Walking Bottom, another tune that never made it into the game and exists only in prototype versions, says Sega Retro."
+      }
+    ]
+  }
 }

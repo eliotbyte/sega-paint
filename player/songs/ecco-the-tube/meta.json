@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Tube",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called The Tube. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Food",
+        "text": "The Tube is a metal tube that sucks in jellyfish, says a GameFAQs walkthrough: the Vortex aliens use it to take food from Earth's ocean."
+      }
+    ]
+  }
 }

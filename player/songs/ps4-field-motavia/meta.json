@@ -52,5 +52,25 @@
       "name": "Cymbal 1 E5",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Field Motavia",
+        "text": "Field Motavia is the music of the overworld of Motavia in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. Motavia is turning back into desert as climate machines from a thousand years ago fail."
+      },
+      {
+        "title": "A western",
+        "text": "Retro XP hears a bit of a western in the field theme of Phantasy Star IV, a contrast with the science fiction of the rest of the music."
+      },
+      {
+        "title": "The only one",
+        "text": "Izuho Numata is the only known member of the Phantasy Star IV staff who had also worked on Phantasy Star III, says Sega Retro."
+      }
+    ]
+  }
 }

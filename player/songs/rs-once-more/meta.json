@@ -85,5 +85,21 @@
       "name": "Cymbal 1",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Once More...",
+        "text": "Once More... is the continue screen music of Ristar (Sega, 1995). Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Never stood a chance",
+        "text": "Ristar came out just before the Saturn. \"Ristar never stood a chance,\" wrote IGN's Levi Buchanan."
+      }
+    ]
+  }
 }

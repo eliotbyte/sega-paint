@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Main Title",
+        "text": "This is the title music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), made by Clockwork Tortoise after the cartoon Batman: The Animated Series. At over nine minutes, it is the longest tune of the game. Jesper Kyd composed it."
+      },
+      {
+        "title": "Raves",
+        "text": "\"I was going to a lot of raves at the time and so this was a perfect time for me to write that kind of score,\" Jesper Kyd told Den of Geek."
+      },
+      {
+        "title": "Upbeat",
+        "text": "\"The developers really wanted me to go into a more upbeat direction than Subterrania and Red Zone,\" said Jesper Kyd, who came from the Danish group Zyrinx."
+      }
+    ]
+  }
 }

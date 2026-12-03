@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Calling From Heaven (Stage 6)",
+        "text": "Calling From Heaven is the music of Stage 6 of Castlevania: Bloodlines (Konami, 1994), Castle Proserpina in England, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "A red moon",
+        "text": "Stage 6 starts on a bridge under a red moon, says the Castlevania Wiki, and the bridge blows up behind the heroes."
+      },
+      {
+        "title": "A favorite",
+        "text": "The GameSense retrospective named Calling From Heaven its favorite tune of the game."
+      }
+    ]
+  }
 }

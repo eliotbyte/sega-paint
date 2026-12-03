@@ -56,5 +56,21 @@
       "name": "Kick 1 B3",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Gumbious Temple",
+        "text": "This is the music of Gumbious Temple on Dezolis in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, The sound test calls it Temple Ngangbius. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "The Aero-Prism",
+        "text": "A priest of the temple tells Chaz to find the hidden planet Rykros before the Profound Darkness does, says the Phantasy Star Wiki. The Aero-Prism will show the way."
+      }
+    ]
+  }
 }

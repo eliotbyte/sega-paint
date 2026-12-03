@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Turtle Village 2",
+        "text": "Turtle Village 2 is the music of Stage 4 of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. On the Mega Drive it lasts about 40 seconds before it loops; the arcade version on the 2008 album is three minutes long."
+      },
+      {
+        "title": "Like Ghouls 'n Ghosts",
+        "text": "Chris Greening heard Turtle Village 2 as modernist, like the music of Ghouls 'n Ghosts."
+      },
+      {
+        "title": "A moving village",
+        "text": "The map of the Mega Drive version shows that Turtle Village moves, says StrategyWiki: the giant turtle carries the heroes south."
+      }
+    ]
+  }
 }

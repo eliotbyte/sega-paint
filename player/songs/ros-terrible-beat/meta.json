@@ -59,5 +59,25 @@
       "name": "Tom",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Terrible Beat",
+        "text": "Terrible Beat is the boss music of The Revenge of Shinobi (Sega, 1989). Every Round ends with a boss of its own, after two other scenes. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Famous faces",
+        "text": "The first version of The Revenge of Shinobi had bosses that looked like Godzilla, Spider-Man, the Terminator and Batman, says Sega Retro. Later versions changed them one by one, and Batman became Devilman."
+      },
+      {
+        "title": "Sketches",
+        "text": "The director, Noriyoshi Oba, admitted that his rough sketches were meant to be redesigned, but never were, says Wikipedia. So the bosses kept their famous looks."
+      }
+    ]
+  }
 }

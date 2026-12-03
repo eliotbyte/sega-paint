@@ -55,5 +55,21 @@
       "name": "Sample 8",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 5-1 (City at Night)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for Stage 5, a night mission in the capital city, says Sega Retro. Step into a spotlight, and a fast security robot comes. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Stereo",
+        "text": "The team hoped players would hear Ranger X in stereo, the developers said in 1993."
+      }
+    ]
+  }
 }

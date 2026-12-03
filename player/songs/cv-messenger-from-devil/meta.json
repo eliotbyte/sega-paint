@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Messenger From Devil (Area Boss Theme)",
+        "text": "Messenger From Devil is boss music of Castlevania: Bloodlines (Konami, 1994), by Michiru Yamane. The rip calls it the area boss theme, for mid-stage bosses, but no source says which fights."
+      },
+      {
+        "title": "A reader's demon",
+        "text": "In June 1993 the magazine Mega Drive Fan asked readers to design enemies and traps, says Sega Retro. A winning idea became the mid-boss Silhouette Demon."
+      }
+    ]
+  }
 }

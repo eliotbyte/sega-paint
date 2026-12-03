@@ -84,5 +84,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stairs Too High",
+        "text": "Stairs Too High is the music of Stage 3 of Gunstar Heroes (Treasure, 1993), the Flying Battleship. Captain Orange flees with the grey gem in it, and the Gunstars follow him on board. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A spelling",
+        "text": "The 1993 arranged album of Gunstar Heroes spells the title \"Stairs to High\". It is track 9 there, four and a half minutes long."
+      },
+      {
+        "title": "Nine months",
+        "text": "Gunstar Heroes took about nine to ten months to make, says Wikipedia. The 16-megabit game was compressed to fit under 8 megabits."
+      }
+    ]
+  }
 }

@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/intro.png",
+        "caption": "Intro"
+      },
+      {
+        "title": "Stage Intro",
+        "text": "Stage Intro is a four-second jingle of the Mega Drive game Skeleton Krew (Core Design, 1995), named for the start of a stage. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Six levels",
+        "text": "The levels are Monstrocity, Elevator Shaft, Sewer Duct, Mars, Venus and Kadaver's Base, says Sega Retro."
+      },
+      {
+        "title": "Spooky",
+        "text": "\"Mostly spooky ambient psychedelia, with a bit of rave for good measure,\" wrote the ripper, DJ Squarewave."
+      }
+    ]
+  }
 }

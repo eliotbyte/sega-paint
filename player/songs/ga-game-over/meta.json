@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/game-over.png",
+        "caption": "Game Over"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of the Mega Drive Golden Axe (Sega, 1989), only a few seconds long."
+      },
+      {
+        "title": "Two new modes",
+        "text": "The Mega Drive version of Golden Axe added Duel, twelve one-on-one fights, and a Beginner mode of three stages that ends with Death Adder Jr, says Sega Retro."
+      },
+      {
+        "title": "Reviews",
+        "text": "Computer & Video Games gave the Mega Drive Golden Axe 95%, and Zero 94%. Over 37 reviews it averages 81 on Sega Retro."
+      }
+    ]
+  }
 }

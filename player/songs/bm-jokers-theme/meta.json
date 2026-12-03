@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/level-1.png",
+        "caption": "Level 1"
+      },
+      {
+        "title": "Joker's Theme",
+        "text": "This is the boss music of the Joker in the first level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Not orchestral",
+        "text": "Hardcore Gamer heard Kyd's score as dark, \"aggressive and harsh\" electronic music, far from the orchestras of the Batman films and the cartoon."
+      }
+    ]
+  }
 }

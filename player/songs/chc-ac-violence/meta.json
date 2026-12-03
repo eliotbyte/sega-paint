@@ -70,5 +70,21 @@
       "name": "Sample 8",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "AC Violence",
+        "text": "AC Violence is the music of the Jungle stage of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki. The enemy's hideout is in the jungle, says StrategyWiki."
+      },
+      {
+        "title": "Reviews",
+        "text": "Mean Machines Sega gave Contra: Hard Corps 94%, GamesMaster 93% and C&VG 92%, says Sega Retro."
+      }
+    ]
+  }
 }

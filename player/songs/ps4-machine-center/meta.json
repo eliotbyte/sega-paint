@@ -56,5 +56,21 @@
       "name": "Kick 1 C#5",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Machine Center",
+        "text": "Machine Center is the music of the spaceport, the Machine Center and other bases of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "A tank",
+        "text": "The Machine Center keeps the Land Master tank, out of reach of Nurvus. Getting it is Demi's biggest help to the party, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

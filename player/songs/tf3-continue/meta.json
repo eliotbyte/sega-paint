@@ -47,5 +47,21 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Continue",
+        "text": "This is the continue screen music of Thunder Force III (Technosoft, 1990), about twenty seconds long. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Sound test",
+        "text": "Thunder Force III has a hidden sound test, says Sega-16: hold A and C and press Start."
+      }
+    ]
+  }
 }

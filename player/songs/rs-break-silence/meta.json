@@ -65,5 +65,25 @@
       "name": "Kick 4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Break Silence",
+        "text": "Break Silence is the music of Round 2-2 of Ristar (Sega, 1995), a run of flooded tunnels on Undertow. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Flute and trumpet",
+        "text": "The Greatest Game Music heard a solo flute melody in Break Silence, then a chaotic trumpet solo."
+      },
+      {
+        "title": "Pull the cork",
+        "text": "The boss of Undertow, the hammerhead shark Ohsat, loses a cork with each hit, says Sega Retro, until the water drains away."
+      }
+    ]
+  }
 }

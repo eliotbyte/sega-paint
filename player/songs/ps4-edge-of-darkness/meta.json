@@ -65,5 +65,21 @@
       "name": "Tom 1 L15",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Edge of Darkness",
+        "text": "Edge of Darkness is the music of The Edge, the last dungeon of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Mile",
+        "text": "A wave of black energy from The Edge kills everyone in the nearby village of Mile, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

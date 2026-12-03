@@ -72,5 +72,21 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage Clear",
+        "text": "This is the jingle of Gunstar Heroes (Treasure, 1993) for a cleared stage. It lasts about eight seconds. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Rejected names",
+        "text": "Gunstar Heroes was once called Blade Gunner and Lunatic Gunstar, says Wikipedia. Sega of America turned both down and suggested the word \"Heroes\"."
+      }
+    ]
+  }
 }

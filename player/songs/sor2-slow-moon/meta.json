@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Slow Moon",
+        "text": "Slow Moon is the music of Round 5 in Streets of Rage 2 (Sega, 1992). Unlike most stages, Round 5 has a single tune in Sega Retro's table of music."
+      },
+      {
+        "title": "Call and response",
+        "text": "A review on Square Enix Music Online, as Wikipedia reports it, praised Slow Moon for its funk and its call and response, where one part plays a phrase and another answers it."
+      }
+    ]
+  }
 }

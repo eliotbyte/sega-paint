@@ -76,5 +76,21 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Defeat Them All!",
+        "text": "Defeat Them All! is the boss music of Stage 4 of Gunstar Heroes (Treasure, 1993), the fight with Black himself. He rides the Black Beat Stepper, a mech that moves by the die and attacks by the square it lands on. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A fake gem",
+        "text": "When Black is beaten, says Sega Retro, he throws a fake gem as a last trick. The player must dodge it and shoot him to get the real one."
+      }
+    ]
+  }
 }

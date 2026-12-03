@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Extreme Boss",
+        "text": "Extreme Boss is boss music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), for a searchlight airship at the end of the second level, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Zyrinx",
+        "text": "Jesper Kyd was a member of Zyrinx, whose first game was Sub-Terrania. \"Zyrinx dissolved when their game publisher Scavenger went bankrupt,\" says Wikipedia."
+      }
+    ]
+  }
 }

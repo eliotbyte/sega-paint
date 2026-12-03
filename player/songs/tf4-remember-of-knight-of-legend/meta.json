@@ -52,5 +52,21 @@
       "color": "#ff70c8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Remember of ''Knight of Legend'' (Name Entry)",
+        "text": "Remember of \"Knight of Legend\" is the name entry music of Thunder Force IV (Technosoft, 1992) for a high score. No source says what Knight of Legend is. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Extra lives",
+        "text": "The game gives an extra ship at 10,000 and 100,000 points, says Sega Retro, then every 100,000."
+      }
+    ]
+  }
 }

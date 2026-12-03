@@ -60,5 +60,29 @@
       "name": "Perc 4",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Panic Puppet Zone Act 1",
+        "text": "This is the music of Act 1 of Panic Puppet Zone, the last regular zone of the Mega Drive Sonic 3D Blast (Sega, 1996). It is also the music of the opening film. Jun Senoue composed it."
+      },
+      {
+        "title": "Twinkle Park",
+        "text": "Jun Senoue reused it in Sonic Adventure as \"Twinkle Cart\", says Sega Retro."
+      },
+      {
+        "title": "Special Stage",
+        "text": "On the demo tape it was called \"Special Stage\", says Sega Retro."
+      },
+      {
+        "title": "Cans",
+        "text": "Robotnik \"hasn't even had time to place the Flickies into robots here\", says the manual, so they wait in cans."
+      }
+    ]
+  }
 }

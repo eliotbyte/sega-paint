@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Not Much Time",
+        "text": "Not Much Time is boss music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), for Two-Face's airship in the second level, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Shadow tricks",
+        "text": "The game shows off, says Sega Retro: fake transparency with the Mega Drive's shadow and highlight mode, rotating sprites and whole rotating backgrounds."
+      }
+    ]
+  }
 }

@@ -72,5 +72,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Hydrocity Zone Act 2",
+        "text": "This is the music of Act 2 of Hydrocity in Sonic 3 & Knuckles (Sega, 1994). Masayuki Nagao arranged it: \"No doubt that Hydrocity Zone Act 2 arrangement is mine,\" he wrote to Sonic Retro. Who composed it is not known."
+      },
+      {
+        "title": "The Water",
+        "text": "Cirocco Jones, who worked with Michael Jackson, once listed a track called \"The Water\" for \"levels 2 & 3\" on his website, says Sonic Retro. The title was removed in 2008."
+      },
+      {
+        "title": "Second acts",
+        "text": "Masayuki Nagao arranged the second act of each zone of Sonic 3, says Sonic Retro."
+      }
+    ]
+  }
 }

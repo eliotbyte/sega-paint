@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Day 10: Superstructure / Day 13: Dark Ruins",
         "text": "Superstructure is Day 10 of Vectorman (BlueSky Software, 1995). The same tune plays on Day 13, Dark Ruins."
       },

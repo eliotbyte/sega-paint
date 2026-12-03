@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dilapidated Town",
+        "text": "Dilapidated Town is the music of Round 2 of Streets of Rage (Sega, 1991), which Sega Retro calls the Inner City. Its boss is Souther, a fighter with claws on his gloves."
+      },
+      {
+        "title": "Spelled the game way",
+        "text": "The soundtrack rips of Streets of Rage list this tune as \"Dilapadated Town\", with the spelling of the original track title, says VGMPF. The 1991 album lists it at 3 minutes 19 seconds."
+      },
+      {
+        "title": "Breakbeats without samples",
+        "text": "DJs of the time built tracks from phrases sampled off old jazz records. Yuzo Koshiro wrote that a Genesis cartridge had no room for many samples, so he programmed similar drum and bass phrases note by note, which also meant he never had to worry about copyright."
+      }
+    ]
+  }
 }

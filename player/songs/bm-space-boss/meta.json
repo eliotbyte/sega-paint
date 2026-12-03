@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Space Boss",
+        "text": "Space Boss is boss music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), for the Mad Hatter himself, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Inside a hat",
+        "text": "The Mad Hatter is fought on a red and white checkerboard inside a giant hat, says Hardcore Gamer, with cards bearing his face in the way."
+      }
+    ]
+  }
 }

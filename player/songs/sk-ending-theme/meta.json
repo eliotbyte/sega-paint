@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ending Theme",
+        "text": "Ending Theme is named for the ending of the Mega Drive game Skeleton Krew (Core Design, 1995). The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Alive or not",
+        "text": "After the last fight the game asks whether to take Kadaver alive, says Super Adventures in Gaming. Taking him alive gives a bad end."
+      },
+      {
+        "title": "Tomb Raider",
+        "text": "Nathan McCree later wrote the music of the first Tomb Raider, says Wikipedia, \"in four weeks\"."
+      }
+    ]
+  }
 }

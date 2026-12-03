@@ -41,5 +41,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Marble Garden Zone Act 1",
+        "text": "This is the music of Act 1 of Marble Garden, the third zone of Sonic 3 & Knuckles (Sega, 1994). Miyoko Takaoka of the studio Cube composed and arranged it, she said on Twitter in 2014."
+      },
+      {
+        "title": "Rings",
+        "text": "Act 1 of Marble Garden has the most rings of any act of Sonic 3, 636 in all, says Sonic Retro."
+      },
+      {
+        "title": "Eight tunes",
+        "text": "Miyoko Takaoka and Masanori Hikichi of Cube wrote eight tunes together for the game, says Sonic Retro."
+      }
+    ]
+  }
 }

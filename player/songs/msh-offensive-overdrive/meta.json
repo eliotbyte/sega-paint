@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Offensive Overdrive",
+        "text": "Offensive Overdrive is a tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Real instruments",
+        "text": "Toshiaki Sakoda played his tunes on real instruments first, says Wikipedia, then wrote them out on an MSX computer and moved them to a PC-9800."
+      }
+    ]
+  }
 }

@@ -149,5 +149,21 @@
       "name": "Tom 1 L15",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "A Happy Settlement",
+        "text": "A Happy Settlement plays in Phantasy Star IV (Sega, 1993) when the story reaches a good end to a problem, says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "A happy end",
+        "text": "\"We aimed for a traditional 'happy end,'\" Rieko Kodama said of Phantasy Star IV in 1993. Toru Yoshida wanted \"to bring a conclusion to the saga and put everything in order\"."
+      }
+    ]
+  }
 }

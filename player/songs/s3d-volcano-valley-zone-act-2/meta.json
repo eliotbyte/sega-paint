@@ -92,5 +92,21 @@
       "name": "Perc 2 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Volcano Valley Zone Act 2",
+        "text": "This is the music of Act 2 of Volcano Valley Zone in the Mega Drive Sonic 3D Blast (Sega, 1996), by the game's sound test. Sega Retro's credits table swaps the two acts. Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "Don't touch the lava",
+        "text": "The boss sits among pipes in a control room, says Sega Retro, while a big flame follows Sonic."
+      }
+    ]
+  }
 }

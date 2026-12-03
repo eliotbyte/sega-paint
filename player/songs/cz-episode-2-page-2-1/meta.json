@@ -54,6 +54,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Episode 2, Page 2-1",
         "text": "Episode 2, Page 2-1 starts the second page of the Himalayan episode of Comix Zone, at the temple in the mountains. Sketch Turner walks into the training courtyard and asks, \"Hey, where's the welcoming party?\" A fighter answers, \"Right here!\""
       },

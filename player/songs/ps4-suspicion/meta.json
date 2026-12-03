@@ -53,5 +53,21 @@
       "name": "Cymbal 1 E5",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Suspicion",
+        "text": "Suspicion plays in Phantasy Star IV (Sega, 1993) when the story turns mysterious or tense, says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Birth Valley",
+        "text": "Early in Phantasy Star IV, Professor Holt and his team vanish in Birth Valley. Alys makes the academy's principal talk, and he reveals the sorcerer Zio is behind it, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

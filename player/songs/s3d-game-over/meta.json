@@ -88,5 +88,21 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of the Mega Drive Sonic 3D Blast (Sega, 1996), taken from Sonic 3, says Sega Retro."
+      },
+      {
+        "title": "The driver",
+        "text": "The sound driver signs itself in the cartridge: \"Sound Driver for Sonic Series\", coded by Y. Kashima and M. Sets., dated September 1, 1996."
+      }
+    ]
+  }
 }

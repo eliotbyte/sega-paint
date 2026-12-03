@@ -56,5 +56,25 @@
       "name": "Kick 1 A#4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rune",
+        "text": "This tune plays in Phantasy Star IV (Sega, 1993) when the party meets Rune Walsh, says the Phantasy Star Wiki, a fan wiki, The sound test calls it Thray, Rune's Japanese name. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Lutz",
+        "text": "Rune is the fifth Lutz, says the Phantasy Star Wiki: the heir of the great wizard of the first Phantasy Star, called Noah in English."
+      },
+      {
+        "title": "An old friend",
+        "text": "The party first meets Rune in the ruins of Molcum. He had known Alys long before, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

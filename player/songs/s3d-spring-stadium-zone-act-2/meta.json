@@ -72,5 +72,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Spring Stadium Zone Act 2",
+        "text": "This is the music of Act 2 of Spring Stadium Zone in the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it."
+      },
+      {
+        "title": "Spikes",
+        "text": "In Act 2, tall spikes pop out of holes as Sonic comes near, says Sega Retro."
+      },
+      {
+        "title": "Long arms",
+        "text": "The zone's boss swings two long spiked arms, says Sega Retro, and takes eight hits."
+      }
+    ]
+  }
 }

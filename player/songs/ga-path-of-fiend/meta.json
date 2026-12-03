@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Path of Fiend",
+        "text": "Path of Fiend is the music of Stage 3 of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. StrategyWiki calls Stage 3 the Mainland Coast and puts Fiend's Path at Stage 4, so the sources do not agree."
+      },
+      {
+        "title": "Road of the dead",
+        "text": "The Japanese title of Path of Fiend is Mouja no Michi, \"road of the dead\". Chris Greening heard the arcade version as cinematic, in the spirit of Conan."
+      },
+      {
+        "title": "A giant eagle",
+        "text": "After Fiend's Path, says StrategyWiki, the map shows that the path was in fact a giant eagle, flying the heroes to Death Adder's castle."
+      }
+    ]
+  }
 }

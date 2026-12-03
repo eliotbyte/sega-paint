@@ -76,5 +76,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Boss",
+        "text": "Boss is the music of the boss fights of the Mega Drive Sonic 3D Blast (Sega, 1996) against anyone but Robotnik himself, say the rip notes. The sound test calls it Boss 1. Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "Five to eight",
+        "text": "Each zone has a boss act, says Sega Retro, and the bosses take five to eight hits."
+      },
+      {
+        "title": "Sonic 4",
+        "text": "Two unused boss themes survive in prototypes, say the rip notes. Senoue later reused one in Sonic the Hedgehog 4: Episode I, says Wikipedia."
+      }
+    ]
+  }
 }

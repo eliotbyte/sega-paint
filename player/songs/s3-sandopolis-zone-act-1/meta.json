@@ -46,5 +46,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sandopolis Zone Act 1",
+        "text": "This is the music of Act 1 of Sandopolis, the desert zone of Sonic 3 & Knuckles (Sega, 1994). Its composer is not known. The US manual: \"No desert has shiftier sands than this treacherous terrain.\""
+      },
+      {
+        "title": "A new kind",
+        "text": "\"Here's the desert stage, something that hadn't appeared in the series until this point, so we were able to make it relatively free of earlier influences,\" said Takashi Iizuka."
+      },
+      {
+        "title": "Another Sandopolis",
+        "text": "Howard Drossin's 1996 album Virtual Sonic has a song called \"Sandopolis Zone\", says Sonic Retro, but it is a completely different song."
+      }
+    ]
+  }
 }

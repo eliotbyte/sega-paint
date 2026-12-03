@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Theme of Musha Aleste",
+        "text": "The Theme of Musha Aleste is the first tune in the sound test of M.U.S.H.A. (Compile, 1990), called Musha Aleste in Japan. No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Warrior",
+        "text": "Musha means warrior, says Sega Retro. The game is a vertical shooter with a flying robot armor in a future that recalls feudal Japan."
+      },
+      {
+        "title": "Aleste 2",
+        "text": "\"We were developing ALESTE 2 for the Mega Drive,\" said programmer Yuichi Toyama. Sega did not take it, \"so we pivoted and took it to another publisher, and the result was MUSHA.\""
+      }
+    ]
+  }
 }

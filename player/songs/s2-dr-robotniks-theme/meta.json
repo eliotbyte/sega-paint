@@ -58,6 +58,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Dr. Robotnik's Theme",
         "text": "The boss theme of Sonic the Hedgehog 2 (Sega, 1992) plays when Sonic fights Dr. Robotnik at the end of a zone. In Sega's own list it is just called \"Boss\", and VGMPF lists it at 1 minute 22 seconds."
       },

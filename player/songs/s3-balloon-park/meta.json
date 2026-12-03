@@ -55,5 +55,21 @@
       "name": "Cymbal",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Balloon Park",
+        "text": "This is the music of Balloon Park, a course of the Competition mode of Sonic 3 & Knuckles (Sega, 1994). Asked if he wrote it, Jun Senoue answered: \"What I can say is... all the music was composed by Sega.\""
+      },
+      {
+        "title": "A cheat",
+        "text": "A trick lets players finish Balloon Park in under 10 seconds, says Sonic Retro. Sonic 3 & Knuckles fixed it."
+      }
+    ]
+  }
 }

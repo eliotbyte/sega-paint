@@ -92,5 +92,25 @@
       "name": "Crash",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "!!!...Shade...",
+        "text": "!!!...Shade... is the music of the start of level 2 of the Mega Drive game Alien Soldier (Treasure, 1995), stages 10 to 12, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Sewers",
+        "text": "Level 2 goes through sewers, says Bogleech, with a shark, a satellite and a giant lobster fought from a boat."
+      },
+      {
+        "title": "Five tunes",
+        "text": "Level 2 has five tunes on the CD, more than any other level."
+      }
+    ]
+  }
 }

@@ -47,5 +47,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Spinning Machine",
+        "text": "Spinning Machine is the music of the player select screen of Streets of Rage 3 (Sega, 1994). Yuzo Koshiro composed it. The fighters to choose from are Axel, Blaze, Skate and the new Dr. Zan, a cyborg who turns every weapon he picks up into a ball of energy."
+      },
+      {
+        "title": "Hidden fighters",
+        "text": "Streets of Rage 3 has hidden fighters too, says Wikipedia. Shiva and Roo, a boxing kangaroo called Victy in Japan, can be unlocked, and none of the hidden fighters can hold a weapon."
+      }
+    ]
+  }
 }

@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "For the Love of...",
+        "text": "For the Love of... is a tune in the sound test of M.U.S.H.A. (Compile, 1990). Hardcore Gaming 101 calls the ending music a stirring power ballad, but no source names the tune. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Rocking out",
+        "text": "Hardcore Gaming 101 said only Thunder Force IV matches M.U.S.H.A. for sheer rocking out."
+      },
+      {
+        "title": "Rearranged",
+        "text": "Pixelated Audio closed its episode with Toshiaki Sakoda with this tune and an arrangement of it by Sakoda himself."
+      }
+    ]
+  }
 }

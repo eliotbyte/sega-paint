@@ -64,5 +64,25 @@
       "name": "Crash",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Knuckles' Theme",
+        "text": "This is Knuckles' theme in Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version. Howard Drossin's album Virtual Sonic credits it to him; Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Dreds",
+        "text": "Knuckles was designed by Takashi Yuda and named by Pamela Kelly, says Wikipedia. He was planned as \"Dreds\"."
+      },
+      {
+        "title": "Green first",
+        "text": "Knuckles was first green, says Sonic Retro. He was made red after a focus group with children."
+      }
+    ]
+  }
 }

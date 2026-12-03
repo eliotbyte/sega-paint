@@ -101,5 +101,25 @@
       "name": "Snare 6",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Pray!! Pray!! Play!!",
+        "text": "Pray!! Pray!! Play!! is the second opening theme of Ristar (Sega, 1995), and the music of the title screen. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Passwords",
+        "text": "Ristar takes passwords on its options screen, says Sega Retro: ILOVEU opens a stage select, MUSEUM a boss rush, DOFEEL a time attack."
+      },
+      {
+        "title": "Feel",
+        "text": "Ristar was once called Feel, says Sega Retro, and looked like a round yellow and black rabbit not unlike Sonic."
+      }
+    ]
+  }
 }

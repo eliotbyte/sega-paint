@@ -55,6 +55,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Page 2-1 (Feed My Disease)",
         "text": "Episode 1, Page 2-1 starts the second page of Comix Zone, which takes Sketch Turner down into the sewers. \"Yuck, it's wet in here!\" he says. Hardcore Gaming 101 finds the mutants in New York's sewers a little like the Teenage Mutant Ninja Turtles. Roadkill recorded the song as \"Feed My Disease,\" the second track on their CD."
       },

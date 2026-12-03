@@ -63,5 +63,25 @@
       "name": "Sample 5",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ending Theme",
+        "text": "This is the ending music of Ranger X (Sega, 1993), after the Biotech Monster falls. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Four endings",
+        "text": "Ranger X has an ending for each difficulty, says a walkthrough. RetroNews found the Easy ending disappointing."
+      },
+      {
+        "title": "The driver",
+        "text": "The credits name the maker of the sound driver: \"Sound Driver (Z-80 Side): Shibuya-Dougen\"."
+      }
+    ]
+  }
 }

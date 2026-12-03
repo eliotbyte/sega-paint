@@ -68,6 +68,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Staff Roll",
         "text": "The staff roll of Sonic the Hedgehog (Sega, 1991) is the longest piece of music after Scrap Brain Zone, 2 minutes in VGMPF's list. It uses the same pitched noise for its drums as Marble Zone, where the Genesis's noise generator follows the third tone channel."
       },

@@ -60,5 +60,21 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Violent Breathing",
+        "text": "Violent Breathing is the music of Round 7 of Streets of Rage (Sega, 1991), a ride on a freight elevator. It is the only round in the game without a boss at the end, says Wikipedia."
+      },
+      {
+        "title": "The tune it replaced",
+        "text": "The 1991 soundtrack album of Streets of Rage has a track called Up & Up that is not in the game. According to Sega Retro, it would have been the Round 7 music before Violent Breathing took its place."
+      }
+    ]
+  }
 }

@@ -95,5 +95,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Dawn",
+        "text": "The Dawn is the ending music of Contra: Hard Corps (Konami, 1994) for the path through the Alien's Lair, according to a Japanese fan wiki. The game has six endings, one of them a hidden joke."
+      },
+      {
+        "title": "Not remembered",
+        "text": "Michiru Yamane is credited on Contra: Hard Corps, says Wikipedia, but she has no memory of composing for it. She thinks she may have helped while the team was busy."
+      }
+    ]
+  }
 }

@@ -60,5 +60,21 @@
       "name": "Snare 5",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of Ristar (Sega, 1995), called \"Fuu..\" in the sound test. Sega Retro's credits table names Tomoko Sasaki; the 2010 album names Naofumi Hataya."
+      },
+      {
+        "title": "Reviews",
+        "text": "Ristar averages 80 over 41 reviews on Sega Retro, from 50 by Next Generation to 93 by GameFan."
+      }
+    ]
+  }
 }

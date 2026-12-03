@@ -65,5 +65,21 @@
       "name": "Hi-hat 2",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Formation Lap",
+        "text": "Formation Lap is the short tune that starts a bonus stage of Ristar (Sega, 1995). Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Star Handles",
+        "text": "Bonus stages are reached through special Star Handles hidden in the areas, says Sega Retro."
+      }
+    ]
+  }
 }

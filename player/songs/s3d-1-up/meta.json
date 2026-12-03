@@ -68,5 +68,21 @@
       "name": "Boom b",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "1-Up",
+        "text": "This is the extra life jingle of the Mega Drive Sonic 3D Blast (Sega, 1996), taken from Sonic & Knuckles. Howard Drossin composed it, and Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Medals",
+        "text": "Ten Sonic medals give a continue, says Wikipedia."
+      }
+    ]
+  }
 }

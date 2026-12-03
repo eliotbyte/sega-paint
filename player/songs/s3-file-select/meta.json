@@ -72,5 +72,25 @@
       "name": "Perc 3 c",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/data-select.png",
+        "caption": "Data Select"
+      },
+      {
+        "title": "File Select",
+        "text": "This is the music of the save file screen of Sonic 3 & Knuckles (Sega, 1994), called Data Select. Masaru Setsumaru programmed it into the game, but in 2011 he could not remember who composed it, says the fan encyclopedia Sonic Retro."
+      },
+      {
+        "title": "Saving",
+        "text": "Sonic 3 was the first Sonic game with save files. GameSpot's Frank Provo called it \"the most significant addition\", says Wikipedia."
+      },
+      {
+        "title": "Many returns",
+        "text": "The Data Select theme came back in Sonic Jam, Sonic Pocket Adventure, Sonic Generations and more, says Sonic Retro."
+      }
+    ]
+  }
 }

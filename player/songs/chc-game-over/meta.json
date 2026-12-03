@@ -54,5 +54,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of Contra: Hard Corps (Konami, 1994), a few seconds long."
+      },
+      {
+        "title": "Albums",
+        "text": "The music came out in 2015 with Hard Corps: Uprising, on Contra Chronicle Vol. 1, and on vinyl from Ship to Shore, recorded from real Mega Drive hardware."
+      }
+    ]
+  }
 }

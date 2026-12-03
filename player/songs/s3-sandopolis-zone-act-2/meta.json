@@ -41,5 +41,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sandopolis Zone Act 2",
+        "text": "This is the music of Act 2 of Sandopolis in Sonic 3 & Knuckles (Sega, 1994), inside a pyramid where the torches slowly go dark. Its composer is not known."
+      },
+      {
+        "title": "Ghosts",
+        "text": "The darker the pyramid, the stronger its ghosts. \"The ghosts appearing in the second half are the first enemies who weren't made by Eggman,\" said Takashi Iizuka."
+      }
+    ]
+  }
 }

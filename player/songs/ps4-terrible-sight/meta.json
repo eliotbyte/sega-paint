@@ -55,5 +55,21 @@
       "name": "Cymbal 1 A#4",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Terrible Sight",
+        "text": "Terrible Sight plays in the tragic scenes of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki,: petrified Zema, ruined Molcum, Reshel struck by zombies. It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Stone",
+        "text": "Zio turned the town of Zema to stone, says the Phantasy Star Wiki. The cure is a medicine called alshline, found in the village of Tonoe."
+      }
+    ]
+  }
 }

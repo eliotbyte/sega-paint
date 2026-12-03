@@ -46,5 +46,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bonus Stage 1 (Pinball Machine)",
+        "text": "This is the music of a bonus stage of Sonic 3 & Knuckles (Sega, 1994): a pinball machine of bumpers, flippers and glowing spheres, with a laser rising from below. Sonic Retro thinks Miyoko Takaoka of Cube wrote it."
+      },
+      {
+        "title": "35 rings",
+        "text": "Bonus stages open at a Star Post, says Sonic Retro. This one needs between 35 and 49 rings."
+      }
+    ]
+  }
 }

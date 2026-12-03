@@ -47,5 +47,21 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shooting Stars (Easy Ending)",
+        "text": "Shooting Stars is the ending music of Thunder Force IV (Technosoft, 1992) on Easy. Each of the four difficulty levels has its own ending tune. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Bonus tunes",
+        "text": "Beat the game on any difficulty, says StrategyWiki, and new tunes appear in the sound test."
+      }
+    ]
+  }
 }

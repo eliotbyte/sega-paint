@@ -50,6 +50,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Chemical Plant Zone",
         "text": "Chemical Plant Zone is the second level of Sonic the Hedgehog 2 (Sega, 1992). VGMPF lists its tune at just over two minutes."
       },

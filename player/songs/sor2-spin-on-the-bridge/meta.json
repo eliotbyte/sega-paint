@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Spin on the Bridge",
+        "text": "Spin on the Bridge is the music of Round 2-1 in Streets of Rage 2 (Sega, 1992), the start of the second stage. Designer Ayano Koshiro told shmuplations in 2015 that the second stage was the one \"with the motorcycles\", the bikers who ride across the bridge."
+      },
+      {
+        "title": "Hip hop on crack",
+        "text": "A review on Square Enix Music Online, as Wikipedia quotes it, described Spin on the Bridge as \"hip hop on crack\" with \"absolutely wicked breakbeats\". On the 1993 album it runs 4 minutes 35 seconds, the second longest track after the Super Mix."
+      },
+      {
+        "title": "A Street Fighter II in the office",
+        "text": "Ayano Koshiro designed the fighters of Streets of Rage 2, and she and her brother, composer Yuzo Koshiro, were fans of Street Fighter II. They liked it so much, she said, that they bought an arcade cabinet and had it installed in the office of their company, Ancient."
+      }
+    ]
+  }
 }

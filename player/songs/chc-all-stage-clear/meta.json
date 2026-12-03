@@ -59,5 +59,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "All Stage Clear",
+        "text": "This short jingle plays in Contra: Hard Corps (Konami, 1994) after the last stage of each path, according to a Japanese fan wiki."
+      },
+      {
+        "title": "Chaotic",
+        "text": "\"The music is good and helps to provide a chaotic atmosphere for this difficult game,\" wrote Mel Viel of Sega-16."
+      }
+    ]
+  }
 }

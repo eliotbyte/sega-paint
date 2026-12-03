@@ -63,5 +63,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shadows",
+        "text": "Shadows is a boss tune of Shinobi III: Return of the Ninja Master (Sega, 1993). RQ87 hears it in the boss fights of Rounds 2, 4 and 5. Sega Retro says three people wrote it, Hirofumi Murasaki the intro, Masayuki Nagao the verses and Morihiko Akiyama the melody of the chorus."
+      },
+      {
+        "title": "A flying computer",
+        "text": "The boss of Round 2 of Shinobi III is a flying supercomputer. It drops bombs, fires a green laser, hides behind a blue shield and can even swap Joe's left and right for a while, says RQ87."
+      },
+      {
+        "title": "A fire-breathing dinosaur",
+        "text": "The boss of Round 5 of Shinobi III is a giant robot dinosaur that breathes fire, says RQ87. In its second phase it opens up to show a computer inside a dome."
+      }
+    ]
+  }
 }

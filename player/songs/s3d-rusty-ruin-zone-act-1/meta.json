@@ -88,5 +88,25 @@
       "name": "Perc 2 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rusty Ruin Zone Act 1",
+        "text": "This is the music of Act 1 of Rusty Ruin Zone, the second zone of the Mega Drive Sonic 3D Blast (Sega, 1996). Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "Atlantis",
+        "text": "\"The ruins of the fabled continent of Atlantis were brought up from the depths when Flicky Island was created,\" says the American manual."
+      },
+      {
+        "title": "Whirl",
+        "text": "Rows of fans spin Sonic into a Whirl Attack, says Sega Retro, like Espio's move in Chaotix."
+      }
+    ]
+  }
 }

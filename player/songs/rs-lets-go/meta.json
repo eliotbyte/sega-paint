@@ -76,5 +76,21 @@
       "name": "Tom 5",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Let's Go!!",
+        "text": "Let's Go!! is the first jingle of Ristar (Sega, 1995) for a cleared round, by Naofumi Hataya."
+      },
+      {
+        "title": "Married",
+        "text": "Naofumi Hataya was Tomoko Sasaki's senior at Sega, says Sega Retro, and the two are married."
+      }
+    ]
+  }
 }

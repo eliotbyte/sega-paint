@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Opening Theme",
+        "text": "This is the first tune of the sound test of the Mega Drive Ecco the Dolphin (Sega, 1992), called the Opening Theme in the rip. No source says for sure where it plays. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Dolphin",
+        "text": "Ecco began with Hank Searls's novels Overboard and Sounding, says Sega Retro. Its working title was simply \"Dolphin\"."
+      },
+      {
+        "title": "Two years",
+        "text": "\"It took me almost two years of pleading to get them to sign up to the original Ecco,\" its creator Ed Annunziata told Sega-16."
+      }
+    ]
+  }
 }

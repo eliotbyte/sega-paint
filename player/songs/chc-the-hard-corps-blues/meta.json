@@ -67,5 +67,25 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Hard Corps Blues",
+        "text": "The Hard Corps Blues is the ending music of Contra: Hard Corps (Konami, 1994) for the path through the Space Station, according to a Japanese fan wiki."
+      },
+      {
+        "title": "Sad",
+        "text": "The director said the ending of the Space Station path has \"a somewhat sad atmosphere\"."
+      },
+      {
+        "title": "Join him?",
+        "text": "At the end of the longest path, Colonel Bahamut asks the players to join him, says Sega Retro. Refuse, and a good ending follows."
+      }
+    ]
+  }
 }

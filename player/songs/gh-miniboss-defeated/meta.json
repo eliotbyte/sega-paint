@@ -62,5 +62,21 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Miniboss Defeated!",
+        "text": "This four-second jingle of Gunstar Heroes (Treasure, 1993) is known as Miniboss Defeated!, but no source confirms where it plays. Norio Hanzawa composed the music of the game."
+      },
+      {
+        "title": "First or second?",
+        "text": "McDonald's Treasure Land Adventure was the first game Treasure developed, says Sega Retro. Gunstar Heroes came out first, so it is often called Treasure's first game."
+      }
+    ]
+  }
 }

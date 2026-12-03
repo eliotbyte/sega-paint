@@ -68,5 +68,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "He Runs",
+        "text": "He Runs is the music of Round 1-2 of Shinobi III: Return of the Ninja Master (Sega, 1993). The first round is called Zeed's Resurrection, and its second half moves from the forest into caves guarded by large samurai who block shots and send a wave along the ground."
+      },
+      {
+        "title": "New moves",
+        "text": "The first round of Shinobi III teaches Joe Musashi's new moves, the fan shrine RQ87 points out. He can hang from lines overhead, jump off walls, slash on the run and somersault."
+      },
+      {
+        "title": "A secret melody",
+        "text": "Sega Retro describes a cheat in Shinobi III. On the options screen, play He Runs, Japonesque, Shinobi Walk, Sakura and Getufu in that order. If Getufu does not play, the code worked, and Joe takes no damage in the next game, though he can still die by falling."
+      }
+    ]
+  }
 }

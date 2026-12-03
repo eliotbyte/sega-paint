@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Tunnelway",
+        "text": "Tunnelway is a short tune of Streets of Rage 3 (Sega, 1994). The 2017 vinyl album has a track called Underground in the same place, credited to Motohiro Kawashima, and a Japanese fan wiki puts that track in the second part of Stage 4, under the city."
+      },
+      {
+        "title": "Ninjas at the end",
+        "text": "Stage 4 of Streets of Rage 3 ends with a trio of ninja mercenaries, says Sega Retro, before the boss Yamato."
+      }
+    ]
+  }
 }

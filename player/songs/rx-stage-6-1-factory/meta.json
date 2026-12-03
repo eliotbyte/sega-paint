@@ -63,5 +63,21 @@
       "name": "Sample 5",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 6-1 (Factory)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the factory of Stage 6, with shielded robots and laser gates, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Spiders",
+        "text": "In the factory, grates block the light and slow the recharging, says Sega Retro, and robot spiders cling to them."
+      }
+    ]
+  }
 }

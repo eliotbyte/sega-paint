@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dice-Dance-Days",
+        "text": "Dice-Dance-Days is the music of Stage 4 of Gunstar Heroes (Treasure, 1993), Black's Dice Palace, by the order of the game's music table. The stage is a board game: throw the die and see what the square brings. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Squares",
+        "text": "On a \"FIGHT!\" square of the Dice Palace waits a mini-boss or a timed challenge, says Sega Retro. \"TAKE AN ITEM\" opens an item room, and \"THE WAY BACK\" sends the player back to the start."
+      },
+      {
+        "title": "Left out",
+        "text": "The Game Gear version of Gunstar Heroes, made by M2 in 1995, has no Black's Dice Palace at all."
+      }
+    ]
+  }
 }

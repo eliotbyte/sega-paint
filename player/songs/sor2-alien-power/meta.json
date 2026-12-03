@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Alien Power",
+        "text": "Alien Power is the music of Round 3-3 in Streets of Rage 2 (Sega, 1992), the end of the third stage. The 1993 soundtrack album lists it at 3 minutes 16 seconds."
+      },
+      {
+        "title": "Strange and a bit creepy",
+        "text": "A review on Square Enix Music Online, quoted on Wikipedia, heard Alien Power as trip hop with \"a bit of ethnic drum percussion\", which made it sound \"strange and a bit creepy\"."
+      },
+      {
+        "title": "Aliens and Contra",
+        "text": "Designer Ayano Koshiro told shmuplations that one stage of Streets of Rage 2 has an alien theme, and that the biggest influence on the order of the stages was Konami's Contra series. Each stage in Contra, she said, makes you go \"whoaa!!\" and hints at a backstory without words."
+      }
+    ]
+  }
 }

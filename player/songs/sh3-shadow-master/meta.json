@@ -58,5 +58,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shadow Master",
+        "text": "Shadow Master is the music of the final boss of Shinobi III: Return of the Ninja Master (Sega, 1993), the leader of Neo Zeed. Sega Retro credits it to Hirofumi Murasaki."
+      },
+      {
+        "title": "Two phases",
+        "text": "The Shadow Master of Shinobi III first throws shuriken three at a time, low, middle and high, then fights from inside a column of energy with green fireballs and a rising uppercut, says RQ87. When he dies, the fortress explodes."
+      }
+    ]
+  }
 }

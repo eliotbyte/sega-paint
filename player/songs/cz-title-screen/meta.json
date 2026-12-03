@@ -67,6 +67,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Title Screen",
         "text": "The Title Screen music of Comix Zone is short, about 18 seconds. Its bass riff comes back in Options (Into the Zone), the song that follows it on the soundtrack, and both run at about 124 beats a minute."
       },

@@ -88,5 +88,25 @@
       "name": "Perc 4 b",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/angel-island.png",
+        "caption": "Angel Island"
+      },
+      {
+        "title": "Angel Island Zone Act 1",
+        "text": "This is the music of Act 1 of Angel Island, the first zone of Sonic 3 & Knuckles (Sega, 1994). No one is credited for it. Sonic Retro thinks Yoshiaki Kashima may have written it, since it is already in a prototype of November 1993."
+      },
+      {
+        "title": "On fire",
+        "text": "\"This stage starts off with a certain impact, as the flamethrower machines set fire to the island and change the color considerably,\" said Takashi Iizuka in the Sonic Jam Official Guide."
+      },
+      {
+        "title": "In-house",
+        "text": "\"With Sonic 1 and 2, we were working with Nakamura-san,\" said Takashi Iizuka. This time the music was made in-house, so many tunes were written: \"We picked out from that selection the music that fit each zone best.\""
+      }
+    ]
+  }
 }

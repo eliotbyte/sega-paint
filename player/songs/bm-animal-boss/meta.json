@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Animal Boss",
+        "text": "Animal Boss is boss music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), for the Cheshire Cat in the third level, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "A grin",
+        "text": "In the Mad Hatter's level, the Cheshire Cat's grin fills the screen, says Hardcore Gamer, in a hard fight full of nightmare images."
+      }
+    ]
+  }
 }

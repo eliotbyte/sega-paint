@@ -70,6 +70,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Buttville: The Queen's Lair",
         "text": "The Queen's Lair is the end of Earthworm Jim (Shiny Entertainment, 1994), where Jim fights the final boss, Queen Pulsating, Bloated, Festering, Sweaty, Pus-filled, Malformed, Slug-for-a-Butt. VGMPF credits the music to Keith Arem and Mical Pedriana together."
       },

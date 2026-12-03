@@ -68,6 +68,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Final Boss",
         "text": "The final boss theme of Sonic the Hedgehog 2 (Sega, 1992) is the longest battle music in the game, 2 minutes 3 seconds in VGMPF's list. Sega Retro credits it to Masato Nakamura."
       },

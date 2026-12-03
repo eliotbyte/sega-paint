@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The End of the Battle -To Out World-",
+        "text": "The End of the Battle is known as the ending music of Gunstar Heroes (Treasure, 1993). On the 1993 arranged album its subtitle reads \"to our world\". Norio Hanzawa composed it."
+      },
+      {
+        "title": "All the themes",
+        "text": "Anime Inferno heard the ending of Gunstar Heroes build up through \"what I affectionately refer to as Green's Redemption theme\", then a \"hyper-kinetic ending theme\" that \"joyfully reprises many of the individual levels' themes\"."
+      },
+      {
+        "title": "Sales",
+        "text": "Gunstar Heroes sold about 70,000 copies in Japan and about 200,000 abroad, says Wikipedia."
+      }
+    ]
+  }
 }

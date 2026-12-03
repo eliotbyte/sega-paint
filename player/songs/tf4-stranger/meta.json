@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stranger (Stage 5 Boss)",
+        "text": "Stranger is the boss music of Stage 5 of Thunder Force IV (Technosoft, 1992). Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Steer clear",
+        "text": "\"The following boss battle can't kill you unless you touch the boss, so just steer clear,\" says StrategyWiki. It leaves, and comes back in Stage 10."
+      }
+    ]
+  }
 }

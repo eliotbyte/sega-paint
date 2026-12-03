@@ -41,5 +41,21 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Skyway",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Skyway, a level of the future. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "In the sky",
+        "text": "In the future of Ecco: The Tides of Time, the oceans are linked by waterways in the sky, says Sega Retro, and dolphins fly with sacs of helium and the power of the mind."
+      }
+    ]
+  }
 }

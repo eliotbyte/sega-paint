@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Opening Theme",
         "text": "The title screen of Sonic the Hedgehog 2, Sega's 1992 game for the Genesis, plays a short tune of about eight seconds. Like all the music in the game, it was written by Masato Nakamura, the bassist of the Japanese pop band Dreams Come True."
       },

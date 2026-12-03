@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Mystic Cave Zone",
         "text": "Mystic Cave Zone is the sixth level of Sonic the Hedgehog 2 (Sega, 1992), a dark cave. VGMPF lists its tune at two minutes."
       },

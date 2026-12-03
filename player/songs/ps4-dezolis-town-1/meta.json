@@ -52,5 +52,25 @@
       "name": "Cymbal 1 D#5",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dezolis Town 1",
+        "text": "Dezolis Town 1 is the music of the Palman towns of Dezolis in Phantasy Star IV (Sega, 1993), such as Meese and Reshel, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Armor",
+        "text": "Reshel was reduced to ruins by the plague, says the Phantasy Star Wiki. Once rebuilt, it sells the strongest armor in the game."
+      },
+      {
+        "title": "Kyra",
+        "text": "The esper Kyra went to Meese to help the sick and got lost in a forest of carnivorous trees, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

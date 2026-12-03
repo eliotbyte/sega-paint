@@ -69,5 +69,21 @@
       "name": "Snare 4",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ready... Go!!",
+        "text": "Ready... Go!! is the music of the bonus stages of Ristar (Sega, 1995): one minute and one try to reach a treasure chest. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Secrets",
+        "text": "Collect enough treasures, says Sega Retro, and the end of the game reveals secret passwords. Finish a bonus stage fast for a free continue."
+      }
+    ]
+  }
 }

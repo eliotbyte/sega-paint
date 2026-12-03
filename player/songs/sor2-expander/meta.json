@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Expander",
+        "text": "Expander is the music of Round 7-2 in Streets of Rage 2 (Sega, 1992). It is one of a few tracks in the game not written by Yuzo Koshiro but by Motohiro Kawashima, who joined Koshiro's company Ancient in 1992."
+      },
+      {
+        "title": "The track that turned it around",
+        "text": "Motohiro Kawashima told Red Bull Music Academy in 2017 that Yuzo Koshiro shot down his first attempts for Streets of Rage 2 and had to fix a lot of things. \"I was able to turn things around with a song called Expander\", he said, remembering Koshiro's reaction: \"This is awesome!\""
+      },
+      {
+        "title": "Underground Resistance",
+        "text": "Motohiro Kawashima named the Detroit techno group Underground Resistance, whom he saw live in Tokyo, as the biggest influence on his music for Streets of Rage. He liked how \"solid\" a sound they got out of their synthesizers."
+      }
+    ]
+  }
 }

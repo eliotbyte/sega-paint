@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Two Tides",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Two Tides, the fourth level of the game. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Second best",
+        "text": "The blog Gamer Reverie named Two Tides its second favorite track of the series."
+      },
+      {
+        "title": "Remixed",
+        "text": "On OC ReMix, \"Another Seascape\" by halc (2010) joins Two Tides with \"Heart of the Giant\" from the Sega CD version, and MkVaff made \"Two Tides (Sin City Mix)\" in 2024."
+      }
+    ]
+  }
 }

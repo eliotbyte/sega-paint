@@ -101,5 +101,21 @@
       "name": "Perc 12",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Beyond Space",
+        "text": "Beyond Space is the second jingle of Ristar (Sega, 1995) for a cleared round. Sega Retro's credits table names Naofumi Hataya; the 2010 album names Tomoko Sasaki."
+      },
+      {
+        "title": "Seven planets",
+        "text": "Greedy rules the seven planets of the Valdi system, says Sega Retro, and Ristar cleans them up one by one."
+      }
+    ]
+  }
 }

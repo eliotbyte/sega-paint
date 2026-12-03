@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Inn",
+        "text": "This is the inn music of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. A night at an inn heals the party and revives the fallen."
+      },
+      {
+        "title": "Prices",
+        "text": "An inn costs 10 meseta per person in Mile, says the Phantasy Star Wiki, and 50 in the city of Aiedo."
+      }
+    ]
+  }
 }

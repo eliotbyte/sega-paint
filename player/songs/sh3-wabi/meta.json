@@ -37,5 +37,21 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Wabi",
+        "text": "Wabi plays in Shinobi III: Return of the Ninja Master (Sega, 1993) when Joe loses his last life, a moment the game's table of music calls \"Last One Miss\"."
+      },
+      {
+        "title": "Only a push",
+        "text": "In Shinobi III, Joe loses a life when his life gauge runs out. Touching an enemy only knocks him back, says Sega Retro; it is the weapons that hurt."
+      }
+    ]
+  }
 }

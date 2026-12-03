@@ -53,5 +53,21 @@
       "name": "Hi-hat L12",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Now on Sale",
+        "text": "Now on Sale is the shop music of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Meseta",
+        "text": "Money in Phantasy Star IV is meseta, won in battles. In the first towns, says the Phantasy Star Wiki, a Monomate costs 20 meseta and a Dagger 40."
+      }
+    ]
+  }
 }

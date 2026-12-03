@@ -37,5 +37,21 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Fault Zone",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Fault Zone, the third level of the game. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Three difficulties",
+        "text": "Ecco chooses the difficulty by swimming, says Sega Retro: in the Opening Cavern one path leads to Easy, one to Hard, and one to a Normal that adjusts itself."
+      }
+    ]
+  }
 }

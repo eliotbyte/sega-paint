@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Street of Rage",
+        "text": "The Street of Rage is the title music of Streets of Rage, the beat 'em up that Sega released for the Genesis in 1991. Composer Yuzo Koshiro wrote that its rhythm came straight from the \"ground beat\", his favorite pattern of the time."
+      },
+      {
+        "title": "The ground beat",
+        "text": "Yuzo Koshiro named Soul II Soul's \"Keep On Movin'\" and Enigma's \"Sadeness\" as the most famous examples of the ground beat, a swinging breakbeat rhythm. In the liner notes of the 2012 soundtrack box set he wrote that it had \"a massive influence\" on his work."
+      },
+      {
+        "title": "An answer to Final Fight",
+        "text": "Sega made Streets of Rage from scratch as its own answer to Capcom's Final Fight, says Sega Retro. Unlike the Super Famicom version of Final Fight, it had three playable characters and two players at once."
+      }
+    ]
+  }
 }

@@ -76,5 +76,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This six-second jingle is known as the Game Over music of Gunstar Heroes (Treasure, 1993). Norio Hanzawa composed the music of the game."
+      },
+      {
+        "title": "Ten seconds",
+        "text": "In 1994 Gunstar Heroes came to the arcades on Sega's Mega-Play board, says Wikipedia, where a player had ten seconds to decide whether to continue."
+      },
+      {
+        "title": "Two colors of vinyl",
+        "text": "The 2017 Data Discs vinyl of Gunstar Heroes came on two records, blue and red, for the game's two heroes."
+      }
+    ]
+  }
 }

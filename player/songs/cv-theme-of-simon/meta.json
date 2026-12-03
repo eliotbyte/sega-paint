@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Theme of Simon (Classic Tune 4)",
+        "text": "The Theme of Simon plays in the last corridors of Stage 6 of Castlevania: Bloodlines (Konami, 1994), after the fight with Elizabeth Bartley, says the Castlevania Wiki, a fan wiki, It comes from Super Castlevania IV of 1991."
+      },
+      {
+        "title": "Death's cards",
+        "text": "Death fights first in the castle, says the Castlevania Wiki, drawing cards that call back earlier bosses."
+      }
+    ]
+  }
 }

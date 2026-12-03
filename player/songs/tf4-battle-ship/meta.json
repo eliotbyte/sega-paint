@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Battle Ship (Stage 5)",
+        "text": "Battle Ship is the music of Stage 5 of Thunder Force IV (Technosoft, 1992), where the player returns to the battlecruiser first met in Strite. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Five engines",
+        "text": "All five engines of the battlecruiser must be destroyed, says StrategyWiki, while friendly ships help for a while."
+      },
+      {
+        "title": "Thunder Sword",
+        "text": "Stage 5 gives the Thunder Sword, says Sega Retro: the two Claws charge up when the ship is not firing, then let out a piercing beam."
+      }
+    ]
+  }
 }

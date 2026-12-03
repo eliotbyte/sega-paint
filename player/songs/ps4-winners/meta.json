@@ -45,5 +45,25 @@
       "name": "Perc 1 D5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Winners!",
+        "text": "Winners! is the victory jingle of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Joined",
+        "text": "On the 2023 vinyl of Phantasy Star IV, Winners! and the battle theme Meet Them Head-On! are one track, as they follow each other in the game."
+      },
+      {
+        "title": "Rika pink",
+        "text": "The 2023 double vinyl of Phantasy Star IV came on two \"Rika pink\" records, with notes by Jeremy Parish, says Sega Retro."
+      }
+    ]
+  }
 }

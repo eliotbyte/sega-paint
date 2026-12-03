@@ -80,5 +80,21 @@
       "name": "Crash 1 L9",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rykros Field",
+        "text": "Rykros Field is the music of the planet Rykros in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. The sound test calls it Ryucross Field."
+      },
+      {
+        "title": "A hidden planet",
+        "text": "Rykros stays hidden for most of its thousand-year orbit, says the Phantasy Star Wiki. The Aero-Prism reveals it."
+      }
+    ]
+  }
 }

@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Tan Tan Ta Ta Ta Tan (Configuration)",
+        "text": "Tan Tan Ta Ta Ta Tan is the music of the configuration screen of Thunder Force IV (Technosoft, 1992), opened by holding buttons while pressing START on the title screen. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "99 lives",
+        "text": "Set the number of ships to zero in the options, says StrategyWiki, and the game gives 99 lives."
+      }
+    ]
+  }
 }

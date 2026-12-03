@@ -72,5 +72,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Volcano Valley Zone Act 1",
+        "text": "This is the music of Act 1 of Volcano Valley Zone, the fifth zone of the Mega Drive Sonic 3D Blast (Sega, 1996), by the game's sound test. Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "Lava",
+        "text": "\"Quite a change from the cool slopes of Diamond Dust! Leap the lava beds and go with the flow!\" says the American manual."
+      },
+      {
+        "title": "Last chance",
+        "text": "Volcano Valley is the last zone with Tails and Knuckles, says Sega Retro, so the last chance to win Chaos Emeralds."
+      }
+    ]
+  }
 }

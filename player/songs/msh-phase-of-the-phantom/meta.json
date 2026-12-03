@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Phase of the Phantom",
+        "text": "Phase of the Phantom is a short tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Doppler",
+        "text": "The sound effects change pitch as things come closer or move away, says Wikipedia, to fake the Doppler effect."
+      }
+    ]
+  }
 }

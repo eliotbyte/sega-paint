@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Truth (Stage 4 - Haides)",
+        "text": "Truth is the music of Haides, a mountain planet of Thunder Force III (Technosoft, 1990) whose floor rises and falls, listed as Stage 4 on the 2020 album. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Not round",
+        "text": "Haides is the only planet on the stage select screen that is not a sphere, says the Thunder Force Wiki."
+      },
+      {
+        "title": "Cut in the arcade",
+        "text": "Thunder Force AC, the arcade version, and Thunder Spirits on the Super NES have no Haides or Ellis, says the Thunder Force Wiki: new stages took their place."
+      }
+    ]
+  }
 }

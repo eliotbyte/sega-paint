@@ -78,5 +78,25 @@
       "name": "Sample 16",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "R.A.V.E.",
+        "text": "R.A.V.E. is boss music of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki: the bosses of the second and third stages, and the Space Station."
+      },
+      {
+        "title": "The bosses",
+        "text": "\"The bosses are huge, intimidating, and fun to play against,\" wrote Mel Viel of Sega-16."
+      },
+      {
+        "title": "More hits",
+        "text": "With two players, the bosses of Contra: Hard Corps take more hits, says Sega Retro."
+      }
+    ]
+  }
 }

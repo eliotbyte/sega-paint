@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rancor (Stage 7 Boss)",
+        "text": "Rancor is the boss music of Stage 7 of Thunder Force IV (Technosoft, 1992), for Dust Eag. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "The mouth",
+        "text": "Dust Eag rises from the lava firing homing missiles, says StrategyWiki. Keep hitting its mouth."
+      }
+    ]
+  }
 }

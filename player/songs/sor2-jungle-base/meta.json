@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Jungle Base",
+        "text": "Jungle Base is the music of Round 6-2 in Streets of Rage 2 (Sega, 1992), the second half of the sixth stage. Wikipedia calls it a hard-hitting dance song."
+      },
+      {
+        "title": "Two Rolands on one chip",
+        "text": "Yuzo Koshiro tried to reproduce the beats of Roland's TR-808 and TR-909 drum machines and the TB-303 bass synthesizer in Streets of Rage 2, says Wikipedia. He had no analog synth to work with, only the FM sound chip of the Genesis."
+      }
+    ]
+  }
 }

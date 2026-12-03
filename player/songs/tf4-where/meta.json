@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Where! (Stage 4B)",
+        "text": "Where!? is the music of the second half of Stage 4 of Thunder Force IV (Technosoft, 1992), Daser. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "The change",
+        "text": "\"After you hear the music change, it's not too far until the boss,\" says StrategyWiki."
+      }
+    ]
+  }
 }

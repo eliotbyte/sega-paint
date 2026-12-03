@@ -83,5 +83,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "What a Painful World",
+        "text": "What a Painful World is the music of the bad ending of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki. It comes if the players accept Colonel Bahamut's offer to join him, says Sega Retro."
+      },
+      {
+        "title": "Not as strong",
+        "text": "Not everyone liked the music. Matt Paprocki of Digital Press wrote: \"Music isn't as strong as it is in the previous entry, Contra III.\""
+      }
+    ]
+  }
 }

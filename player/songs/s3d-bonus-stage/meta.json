@@ -66,5 +66,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bonus Stage",
+        "text": "This is the music of the special stages of the Mega Drive Sonic 3D Blast (Sega, 1996), reached by bringing 50 rings to Tails or Knuckles. Jun Senoue composed it."
+      },
+      {
+        "title": "Miles and Knuckles",
+        "text": "The demo tape had two bonus tunes, says Sega Retro. The game kept \"Bonus Stage (Miles)\", faster. Knuckles' tune was dropped for space and later used in Sonic Adventure."
+      },
+      {
+        "title": "Seven emeralds",
+        "text": "Fourteen special stages give seven Chaos Emeralds, says Sega Retro, then only extra lives."
+      }
+    ]
+  }
 }

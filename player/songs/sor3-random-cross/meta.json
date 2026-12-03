@@ -37,5 +37,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Random Cross",
+        "text": "Random Cross plays at the end of Stage 3 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "An Axel that is not Axel",
+        "text": "The boss of Stage 3 of Streets of Rage 3 is a robot that looks like Axel. Sega Retro says it \"can reproduce all of his attacks and can move at astounding speed\"."
+      },
+      {
+        "title": "A fitting title",
+        "text": "Don Kotowski of Video Game Music Online called Random Cross and Crazy Train \"suitably titled tracks\", because both are full of the random phrases of Yuzo Koshiro's automatic composition tool."
+      }
+    ]
+  }
 }

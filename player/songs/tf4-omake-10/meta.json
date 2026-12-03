@@ -47,5 +47,25 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Omake 10",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. It is the last of ten. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Impressive",
+        "text": "\"Some of the most impressive sounds ever put through the MD here, I'd say,\" wrote the person who ripped the music."
+      },
+      {
+        "title": "Sega",
+        "text": "Sega bought the rights to Thunder Force in 2016, says Wikipedia."
+      }
+    ]
+  }
 }

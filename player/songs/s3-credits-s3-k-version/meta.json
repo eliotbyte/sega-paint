@@ -100,5 +100,21 @@
       "name": "Perc 2 b",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Credits (S3&K Version)",
+        "text": "This is the credits music of Sonic & Knuckles in Sonic 3 & Knuckles (Sega, 1994): a medley of Mushroom Hill, Lava Reef, Flying Battery, Sandopolis, the Death Egg and Sky Sanctuary, ending in a long All Clear fanfare."
+      },
+      {
+        "title": "Sega Technical Institute",
+        "text": "Development of Sonic 3 began in January 1993 at Sega Technical Institute in California, says Wikipedia. It was first planned in 3D."
+      }
+    ]
+  }
 }

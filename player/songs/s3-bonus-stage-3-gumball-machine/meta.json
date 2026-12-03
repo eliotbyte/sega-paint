@@ -84,5 +84,21 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bonus Stage 3 (Gumball Machine)",
+        "text": "This is the music of the gumball machine bonus stage of Sonic 3 & Knuckles (Sega, 1994), for players who reach a Star Post with 50 rings or more. Jun Senoue composed it; Sonic 3D credits him for it."
+      },
+      {
+        "title": "Super",
+        "text": "In Sonic 3 alone, Sonic can turn Super in this stage by jumping at the right moment as it loads, says Sonic Retro."
+      }
+    ]
+  }
 }

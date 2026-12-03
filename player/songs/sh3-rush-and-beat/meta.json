@@ -76,5 +76,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rush and Beat",
+        "text": "Rush and Beat is the music of Round 5-2 of Shinobi III: Return of the Ninja Master (Sega, 1993). The round is called Electric Demon, and its second half is a Neo Zeed factory where Joe needs bombs from item boxes to break through the floors."
+      },
+      {
+        "title": "Red eyes in the dark",
+        "text": "In the factory of Round 5 of Shinobi III, the boss room announces itself with stomping and a pair of red eyes, says RQ87."
+      }
+    ]
+  }
 }

@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Omake 9",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Sega Ages",
+        "text": "For the Switch version, M2 rebuilt the FM sound with code left by the late Akiyoshi Saito, says Japanese Wikipedia."
+      }
+    ]
+  }
 }

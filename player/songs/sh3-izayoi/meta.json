@@ -53,5 +53,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Izayoi",
+        "text": "Izayoi is the music of Round 6-2 of Shinobi III: Return of the Ninja Master (Sega, 1993), a house of traps with spikes that shoot up from the floor, ninjas who dive at Joe and walls of spikes that close in. Sega Retro credits it to Hirofumi Murasaki."
+      },
+      {
+        "title": "Behind the first door",
+        "text": "RQ87 tells where to find a hidden ninjutsu item in the trap house of Shinobi III. It is behind the first door, and Joe has to duck and throw a shuriken to get it."
+      }
+    ]
+  }
 }

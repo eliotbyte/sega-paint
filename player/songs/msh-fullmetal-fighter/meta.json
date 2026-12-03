@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Fullmetal Fighter",
+        "text": "Fullmetal Fighter is a tune in the sound test of M.U.S.H.A. (Compile, 1990). Wikipedia calls it the music of the first stage. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Ellinor",
+        "text": "The Japanese subtitle of the game is Fullmetal Fighter Ellinor, says Sega Retro. Ellinor, Terri in America, is the last pilot left alive."
+      },
+      {
+        "title": "A pagoda",
+        "text": "The first boss is a gigantic pagoda on tank treads, armed with turrets, says Hardcore Gaming 101."
+      }
+    ]
+  }
 }

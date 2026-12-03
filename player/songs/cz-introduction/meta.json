@@ -80,6 +80,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/intro.png",
+        "caption": "Intro"
+      },
+      {
         "title": "Introduction",
         "text": "Introduction plays while Comix Zone tells its story. It's New York City, present day, and lightning strikes the comic book that Sketch Turner is drawing. His villain, Mortus, climbs out of the page. \"Look at me, Sketch, I'm just a drawing!\" Mortus says. He can't kill Sketch in the real world, so he throws him into the comic. \"Have a nice trip!\""
       },

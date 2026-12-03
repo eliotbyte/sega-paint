@@ -76,5 +76,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Diamond Dust Zone Act 1",
+        "text": "This is the music of Act 1 of Diamond Dust Zone, the snow zone of the Mega Drive Sonic 3D Blast (Sega, 1996). Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "Snowboard",
+        "text": "\"Did you bring your Sonic snowboard?\" asks the American manual."
+      },
+      {
+        "title": "Frozen Flickies",
+        "text": "Some snowmen hold Flickies frozen in ice, says Sega Retro, and some snowmen are bombs."
+      }
+    ]
+  }
 }

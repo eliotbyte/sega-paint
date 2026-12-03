@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ready Funk",
+        "text": "Ready Funk is used twice in Streets of Rage 2 (Sega, 1992), in Round 2-2 and in Round 3-2, according to the table of music on Sega Retro, where it has two entries of its own, one for each round."
+      },
+      {
+        "title": "Six months of work",
+        "text": "Ayano Koshiro, the lead designer of Streets of Rage 2, said the team had about half a year to make the game and started right around the time the first Streets of Rage was finished. The planning, she remembered, \"took less than a week\"."
+      }
+    ]
+  }
 }

@@ -52,5 +52,21 @@
       "name": "Cymbal 1 L5",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Jijy no Rag",
+        "text": "Jijy no Rag plays in the comic scenes of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Hahn pays",
+        "text": "A running gag: the scholar Hahn is too timid to go alone and keeps hiring Alys and Chaz, says the Phantasy Star Wiki, and Alys charges him more each time."
+      }
+    ]
+  }
 }

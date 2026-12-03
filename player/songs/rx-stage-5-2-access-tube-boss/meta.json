@@ -63,5 +63,21 @@
       "name": "Sample 5",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 5-2 (Access Tube - Boss)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the boss of Stage 5, a chase through a tunnel shown in 3D, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Fireballs",
+        "text": "The fleeing machine of Stage 5 joins a bigger one, says Sega Retro, and fires fireballs that turn at right angles."
+      }
+    ]
+  }
 }

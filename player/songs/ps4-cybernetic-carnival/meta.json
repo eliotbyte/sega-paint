@@ -54,5 +54,21 @@
       "name": "Perc 1 C#5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Cybernetic Carnival",
+        "text": "Cybernetic Carnival is the music of battles fought from a vehicle in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Old vehicles",
+        "text": "The Land Rover, Ice Digger and Hydrofoil of the first Phantasy Star return in Phantasy Star IV, says Sega Retro, with weapons of their own. They are repaired after every battle."
+      }
+    ]
+  }
 }

@@ -72,6 +72,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Page 2-2 (10,000 Knives)",
         "text": "Episode 2, Page 2-2 plays on the way to Kung-Fung, the master who trains Mortus's fighters in Comix Zone. \"Nice fingernails, dude,\" Sketch Turner tells him. Kung-Fung's voice is Howard Drossin's, and Drossin's band Roadkill recorded the song as \"10,000 Knives.\""
       },

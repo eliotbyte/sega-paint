@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Death Egg Zone",
         "text": "Death Egg Zone is the last level of Sonic the Hedgehog 2 (Sega, 1992). The Death Egg is Dr. Robotnik's space station, which needs the Chaos Emeralds to run, according to Wikipedia. VGMPF lists the tune at 1 minute 52 seconds."
       },

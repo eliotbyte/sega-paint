@@ -108,5 +108,21 @@
       "name": "Kick 2 L15",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Behind the Circuit",
+        "text": "Behind the Circuit is the music of the machine places of Phantasy Star IV (Sega, 1993), such as Nurvus and the Climate Control Center, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Demi",
+        "text": "The android Demi went to Nurvus to shut it down and was captured by Zio, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

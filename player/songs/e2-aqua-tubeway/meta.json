@@ -51,5 +51,21 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Aqua Tubeway",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Aqua Tubeway, a level that only the Hard difficulty has, says Sega Retro. Many players never reach it. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Pulsar",
+        "text": "Ecco: The Tides of Time gives Ecco a new attack, the Pulsar, says Sega Retro: a sonar blast he can aim in many directions."
+      }
+    ]
+  }
 }

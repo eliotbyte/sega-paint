@@ -68,5 +68,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sakura",
+        "text": "Sakura is the ending music of Shinobi III: Return of the Ninja Master (Sega, 1993), which plays after the Shadow Master is beaten and his flying fortress explodes."
+      },
+      {
+        "title": "Loved by the critics",
+        "text": "Sega Retro counts 56 reviews of Shinobi III, with an average of 83 percent. GameFan gave it 96 and GamePro 95, and Game Developer's Ron Alpert later called its soundtrack \"wonderful\"."
+      }
+    ]
+  }
 }

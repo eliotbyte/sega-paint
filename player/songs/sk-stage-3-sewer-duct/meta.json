@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 3 - Sewer Duct",
+        "text": "This tune is named for the third level of the Mega Drive game Skeleton Krew (Core Design, 1995), Sewer Duct, a duct lined with pulsing walls. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "A highlight",
+        "text": "VGJUNK singled out the stage three theme as a highlight of the music."
+      },
+      {
+        "title": "Bombs",
+        "text": "Some enemies sit too low for bullets, says Super Adventures in Gaming, so bombs are needed. The level has no boss."
+      }
+    ]
+  }
 }

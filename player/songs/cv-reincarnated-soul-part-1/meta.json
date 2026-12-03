@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Reincarnated Soul, Part 1 (Introduction)",
+        "text": "This is the opening part of Reincarnated Soul, the Stage 1 music of Castlevania: Bloodlines (Konami, 1994), split from it in the rip. The album has one Reincarnated Soul; no source says where this part plays alone. Michiru Yamane composed it."
+      },
+      {
+        "title": "Like Vampire Killer",
+        "text": "VGM Daily heard Reincarnated Soul built like the classic Vampire Killer: an entrance jingle, then the main melody."
+      },
+      {
+        "title": "Bach",
+        "text": "Michiru Yamane told VGMO that she loved Bach's Inventions and Sinfonias because \"he made all the beautiful pieces with full of architectural beauty by using only two or three simultaneous notes.\""
+      }
+    ]
+  }
 }

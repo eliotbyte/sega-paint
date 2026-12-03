@@ -64,5 +64,25 @@
       "name": "Perc 1 D#5 rev",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Staff Roll",
+        "text": "This is the staff roll music of Phantasy Star IV (Sega, 1993), composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Bright",
+        "text": "\"I wanted the players to have bright feelings as the saga came to an end,\" Izuho Numata told Kotaku."
+      },
+      {
+        "title": "Reviews",
+        "text": "Mean Machines Sega gave Phantasy Star IV 88%, but its music 59%: \"Most of the music is aural wallpaper.\" Still, \"sometimes the music goes all techno, lifting the game.\""
+      }
+    ]
+  }
 }

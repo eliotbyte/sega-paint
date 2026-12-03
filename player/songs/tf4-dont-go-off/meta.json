@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/course-select.png",
+        "caption": "Course Select"
+      },
+      {
+        "title": "Don't Go Off (Course Select)",
+        "text": "Don't Go Off is the music of the course select of Thunder Force IV (Technosoft, 1992), where the player picks the order of the first four stages. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Any order",
+        "text": "\"The first part of the game consists of four different landscape levels and its up to you to decide the order in which to play them,\" said MegaTech."
+      },
+      {
+        "title": "Jazz fusion",
+        "text": "A review of the 2014 soundtrack CD heard a jazz fusion tune in it."
+      }
+    ]
+  }
 }

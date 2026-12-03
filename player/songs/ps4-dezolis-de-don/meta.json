@@ -54,5 +54,21 @@
       "name": "Kick 1 E5",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dezolis de Don",
+        "text": "This short jingle plays in Phantasy Star IV (Sega, 1993) after the party buys penguin feed in Zosa and a penguin promptly steals it, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "De Pon",
+        "text": "The sound test spells this jingle \"Dezoris de Pon\", and the 2023 vinyl \"Dezoris de don\"."
+      }
+    ]
+  }
 }

@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Final Moment (Stage 8 - Orn Core)",
+        "text": "This is the music of ORN Core, the last stage of Thunder Force III (Technosoft, 1990). The albums call it Final Point; Final Moment is the name the rip gave it. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "CHA OS",
+        "text": "The goal of the Styx is to destroy the ORN Emperor, says Sega Retro: a bio-computer called \"CHA OS\"."
+      },
+      {
+        "title": "The boss tune",
+        "text": "The final boss has a tune of its own, \"Be Menaced by Orn\" by Tomomi Ohtani. Leon Staton of Video Game Music Online rated it among the best final boss themes of any shooter."
+      }
+    ]
+  }
 }

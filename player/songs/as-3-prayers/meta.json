@@ -96,5 +96,25 @@
       "name": "Tom 2",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "3-Prayers",
+        "text": "3-Prayers is the music of level 3 of the Mega Drive game Alien Soldier (Treasure, 1995), stages 18 and 19, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Upside down",
+        "text": "Before the boss of stage 18, the player walks upside down and shoots flies, say speedrun notes."
+      },
+      {
+        "title": "Melon Bread",
+        "text": "Bogleech calls the enemy Melon Bread \"apparently a refugee from Gunstar Heroes\"."
+      }
+    ]
+  }
 }

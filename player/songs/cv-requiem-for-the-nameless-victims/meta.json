@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Requiem for the Nameless Victims (Staff Roll)",
+        "text": "Requiem for the Nameless Victims is the staff roll music of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Readers thanked",
+        "text": "The credits thank the readers of Mega Drive Fan who won the magazine's design contest, says Sega Retro."
+      },
+      {
+        "title": "Overlooked",
+        "text": "Game Informer's Tim Turi called Bloodlines \"one of the most overlooked treasures in the franchise\", says Wikipedia."
+      }
+    ]
+  }
 }

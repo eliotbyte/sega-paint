@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Great Sea Power (Stage 6)",
+        "text": "Great Sea Power is the music of Stage 6 of Thunder Force IV (Technosoft, 1992), the water planet Volbados. Here the second half of the game begins, against a new enemy, FAUST. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Amoebas",
+        "text": "Volbados has giant amoebas, robot fish and stingrays, says StrategyWiki, and \"the mini-boss is tougher than the real boss\"."
+      }
+    ]
+  }
 }

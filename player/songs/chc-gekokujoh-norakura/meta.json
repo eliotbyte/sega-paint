@@ -62,5 +62,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Gekokujoh Norakura",
+        "text": "Gekokujoh Norakura plays in the second half of the Dog Fight stage of Contra: Hard Corps (Konami, 1994) and in the first half of the Missile stage, according to a Japanese fan wiki."
+      },
+      {
+        "title": "A return match",
+        "text": "On the way to the Missile stage, the robot Takedder comes back with new forms and moves, the director wrote: \"a greater sense of progression to the stage than simply having a boss at the end\"."
+      }
+    ]
+  }
 }

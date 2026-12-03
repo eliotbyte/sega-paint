@@ -41,5 +41,21 @@
       "name": "Cymbal 1 A#4",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dezolis Field 1",
+        "text": "Dezolis Field 1 is the music of the overworld of the ice planet Dezolis in Phantasy Star IV (Sega, 1993), while the Garuberk Tower still stands, says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "A blizzard",
+        "text": "The Garuberk Tower rose east of the town of Reshel and covered Dezolis in a blizzard, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

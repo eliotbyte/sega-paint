@@ -76,5 +76,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Theme of Smash Daisaku",
+        "text": "This tune of Gunstar Heroes (Treasure, 1993) is known as the Theme of Smash Daisaku, and by the order of the game's music table it plays in the fight at the end of Stage 5. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Three fights",
+        "text": "Smash Daisaku keeps coming back in Gunstar Heroes, says Sega Retro: on a train in Stage 2, on a helicopter in Stage 3, and one last time at the end of Stage 5."
+      },
+      {
+        "title": "A hostage",
+        "text": "At the end of Stage 5, Yellow has been kidnapped. To save her, the Gunstars must give the four gems to General Grey, says Sega Retro."
+      }
+    ]
+  }
 }

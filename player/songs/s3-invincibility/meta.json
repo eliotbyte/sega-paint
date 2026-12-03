@@ -60,5 +60,25 @@
       "name": "Cymbal",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Invincibility",
+        "text": "This is the invincibility music of Sonic 3 & Knuckles (Sega, 1994), also played for Super Sonic, in its Sonic & Knuckles version by Howard Drossin, arranged by Masaru Setsumaru."
+      },
+      {
+        "title": "Each half",
+        "text": "Sonic 3 and Sonic & Knuckles each had their own invincibility theme, says Sonic Retro. Locked together, they play the Sonic & Knuckles one."
+      },
+      {
+        "title": "Hired",
+        "text": "Howard Drossin was the in-house composer of Sega Technical Institute, says Sonic Retro. His music went mostly into Sonic & Knuckles; Sonic 3 gave him only a \"Special Thanks\"."
+      }
+    ]
+  }
 }

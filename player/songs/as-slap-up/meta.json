@@ -80,5 +80,25 @@
       "name": "Crash",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/weapons.png",
+        "caption": "Weapons"
+      },
+      {
+        "title": "Slap-Up",
+        "text": "Slap-Up is the music of the selection screen of the Mega Drive game Alien Soldier (Treasure, 1995), where four weapons are picked before play, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Six forces",
+        "text": "Mean Machines Sega listed six weapons: Buster, Flame, Homing, Sword, Ranger and Lancer Force."
+      },
+      {
+        "title": "Phoenix",
+        "text": "At full health, Epsilon's dash becomes the Phoenix Force, says Wikipedia, an attack that goes right through enemies."
+      }
+    ]
+  }
 }

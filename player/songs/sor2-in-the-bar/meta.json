@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "In the Bar",
+        "text": "In the Bar plays in Round 1-2 of Streets of Rage 2 (Sega, 1992), the second half of the first stage. On the 1993 soundtrack album it is one of the shortest tracks, at 1 minute 26 seconds."
+      },
+      {
+        "title": "Blues with a walking bass",
+        "text": "A review on Square Enix Music Online, quoted on Wikipedia, called In the Bar a \"dreamy\" piece with \"a briskly walking bassline\" and \"a semi-improvisational feel that adds a jazz mystique\"."
+      },
+      {
+        "title": "A slower take",
+        "text": "The sound test of Streets of Rage 2 has a second, slower version of In the Bar that the game never uses, says Sega Retro. Unlike the unused Go Straight, it was left off the soundtrack album."
+      }
+    ]
+  }
 }

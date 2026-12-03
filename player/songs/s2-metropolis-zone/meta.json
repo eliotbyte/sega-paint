@@ -76,6 +76,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Metropolis Zone",
         "text": "Metropolis Zone is the eighth level of Sonic the Hedgehog 2 (Sega, 1992). Its graphics were made by the artist Tom Payne, who had first drawn them for a level called Genocide City. That level was renamed Cyber City and then built into Metropolis, according to Wikipedia and Sega Retro."
       },

@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/continue.png",
+        "caption": "Continue"
+      },
+      {
+        "title": "Count Down (Continue)",
+        "text": "Count Down is the continue music of Thunder Force IV (Technosoft, 1992). Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "One hit",
+        "text": "The Rynex dies in one hit, says Sega Retro, and loses its Claws and its current weapon."
+      }
+    ]
+  }
 }

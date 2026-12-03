@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "What (Stage 1B)",
+        "text": "What!? is the music of the second half of Stage 1 of Thunder Force IV (Technosoft, 1992), Strite, which goes underwater. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Sucked down",
+        "text": "A huge battlecruiser flies at the player underwater, says StrategyWiki. Then the ship surfaces and must climb, or be sucked back down."
+      }
+    ]
+  }
 }

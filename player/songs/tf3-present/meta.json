@@ -47,5 +47,25 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Present (Staff Roll)",
+        "text": "Present is the staff roll music of Thunder Force III (Technosoft, 1990), by Toshiharu Yamanishi. In the arcade version, Thunder Force AC, it is the ending music instead."
+      },
+      {
+        "title": "The credits",
+        "text": "\"Music Compose: Toshiharu Yamanishi, Tomomi Ohtani,\" read the credits. \"Sound Effects: Naosuke Arai.\" The voice is credited to \"kaoru\"."
+      },
+      {
+        "title": "The best",
+        "text": "EGM called Thunder Force III \"the best shooter on the Genesis\" in 1997, says Wikipedia. Over 43 reviews it averages 88 on Sega Retro."
+      }
+    ]
+  }
 }

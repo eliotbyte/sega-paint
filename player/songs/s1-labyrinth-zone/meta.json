@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Labyrinth Zone",
         "text": "Labyrinth Zone is the water level of Sonic the Hedgehog (Sega, 1991). Its background art was made by Rieko Kodama, who is credited in the game as \"Phenix Rie\"."
       },

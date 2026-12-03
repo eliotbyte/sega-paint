@@ -41,5 +41,21 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 4-1 (Tower)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for Stage 4, the climb up a huge tower at night, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Too hot",
+        "text": "The jet pack of Ranger X overheats. RetroNews found Stage 4 very hard, because \"the jet-pack's cooling stations are eliminated\" on higher difficulties."
+      }
+    ]
+  }
 }

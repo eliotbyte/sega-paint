@@ -27,5 +27,29 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Welcome to the Machine",
+        "text": "This is the music of Welcome to the Machine, the last long level of the Mega Drive Ecco the Dolphin (Sega, 1992), and of the fight with the Vortex Queen after it, says Scott Demers of Everything Is Noise. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Pink Floyd",
+        "text": "Ed Annunziata played Pink Floyd to the music team to show the feeling he wanted, says Wikipedia. The level is named after a song from Wish You Were Here."
+      },
+      {
+        "title": "His favorite",
+        "text": "Ed Annunziata called Welcome to the Machine his favorite level, \"way over the top challenging\", says Wikipedia."
+      },
+      {
+        "title": "Three hours",
+        "text": "\"This stage took me 3 hours to beat the first time,\" wrote one GameFAQs walkthrough author of the long scrolling level."
+      }
+    ]
+  }
 }

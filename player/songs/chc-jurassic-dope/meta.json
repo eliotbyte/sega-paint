@@ -66,5 +66,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Jurassic Dope",
+        "text": "Jurassic Dope plays in the hidden Battle Colosseum of Contra: Hard Corps (Konami, 1994) and in the first half of its ending, according to a Japanese fan wiki."
+      },
+      {
+        "title": "An act of madness",
+        "text": "The hidden stage came late, \"really an act of madness\", wrote the director. \"Our boss was startled when he saw the hidden stage\" during bug checks."
+      }
+    ]
+  }
 }

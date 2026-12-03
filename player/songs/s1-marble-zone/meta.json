@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/marble.png",
+        "caption": "Marble"
+      },
+      {
         "title": "Marble Zone",
         "text": "Marble Zone is the second level of Sonic the Hedgehog (Sega, 1991). The music is by Masato Nakamura of Dreams Come True. Its drums come from the Genesis's noise generator, which is tuned to follow the third tone channel so that the noise gets a pitch. Only this tune and the staff roll use that trick."
       },

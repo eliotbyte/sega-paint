@@ -76,5 +76,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Panic Puppet Zone Act 2",
+        "text": "This is the music of Act 2 of Panic Puppet Zone in the Mega Drive Sonic 3D Blast (Sega, 1996). Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "No Flickies",
+        "text": "This act has no Flickies at all, says Sega Retro. Sonic climbs into the nose of a giant Robotnik statue to reach the boss."
+      },
+      {
+        "title": "Two endings",
+        "text": "Without all seven Chaos Emeralds, the game ends after this zone with the bad ending, says Sega Retro."
+      }
+    ]
+  }
 }

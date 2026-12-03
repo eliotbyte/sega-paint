@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "All Clear",
+        "text": "This is the jingle of Castlevania: Bloodlines (Konami, 1994) for finishing the game, by the rip's label. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "The master",
+        "text": "Finish Expert mode and the game tells you: \"Congratulations! You are the master of Vampire Killer\", says Sega Retro."
+      }
+    ]
+  }
 }

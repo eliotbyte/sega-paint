@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Grubby Dark Blue (Stage 3 - Seiren)",
+        "text": "The Grubby Dark Blue is the music of Seiren, a water planet of Thunder Force III (Technosoft, 1990), listed as Stage 3 on the 2020 album. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Sirens",
+        "text": "Seiren is named after the Sirens who lured sailors onto the rocks, says the Thunder Force Wiki. Its air pockets push the ship slowly upward."
+      },
+      {
+        "title": "King Fish",
+        "text": "The boss of Seiren is King Fish, says Sega Retro, and its weak spot is the eye."
+      }
+    ]
+  }
 }

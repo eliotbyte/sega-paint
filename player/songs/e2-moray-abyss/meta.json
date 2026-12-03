@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Moray Abyss",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Moray Abyss, the level where Ecco clears out giant moray eels and finds the first two globes, says Wikipedia. At about five minutes, it is the longest tune of the rip. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Reviews",
+        "text": "Ecco: The Tides of Time averages 78 over 40 Mega Drive reviews on Sega Retro. Gamer of Greece gave it 95, and Mean Machines Sega 91."
+      }
+    ]
+  }
 }

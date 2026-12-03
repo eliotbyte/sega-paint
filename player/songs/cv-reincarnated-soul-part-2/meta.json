@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Reincarnated Soul, Part 2 (Stage 1)",
+        "text": "Reincarnated Soul is the music of Stage 1 of Castlevania: Bloodlines (Konami, 1994), the ruins of Castle Dracula in Romania, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "A remake",
+        "text": "Stage 1 copies the first level of the original Castlevania almost exactly, says the Castlevania Wiki."
+      },
+      {
+        "title": "Studied",
+        "text": "Michiru Yamane studied the classic Castlevania tunes, she told VGMO, to \"find out the secret of their charm\", and mixed them with the classical music she had learned."
+      }
+    ]
+  }
 }

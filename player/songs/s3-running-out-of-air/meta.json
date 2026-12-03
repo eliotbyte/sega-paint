@@ -37,5 +37,25 @@
       "name": "Perc",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Running out of Air!",
+        "text": "This is the drowning countdown of Sonic 3 & Knuckles (Sega, 1994). It is the tune of the first Sonic the Hedgehog, by Yukifumi Makino, with new drums."
+      },
+      {
+        "title": "Dry",
+        "text": "Sonic & Knuckles alone never plays it, says Sonic Retro: it has no water to drown in."
+      },
+      {
+        "title": "Air",
+        "text": "The US manual of Sonic 3 for Hydrocity: \"Keep Sonic's lungs filled with air as you explore the under-water regions of the island.\""
+      }
+    ]
+  }
 }

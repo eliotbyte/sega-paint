@@ -72,5 +72,29 @@
       "name": "Snare 7",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Icecap Zone Act 1",
+        "text": "This is the music of Act 1 of IceCap, the fifth zone of Sonic 3 & Knuckles (Sega, 1994). Sonic Retro credits Bruce Connole and Brad Buxer, Michael Jackson's musical director. It is based on \"Hard Times\" by the 1980s band The Jetzons."
+      },
+      {
+        "title": "A mishap",
+        "text": "\"I wrote the hook to Hard Times. Bruce has credit on it, it was just a mishap with the copyright,\" Brad Buxer said."
+      },
+      {
+        "title": "Snowboarding",
+        "text": "Act 1 starts with Sonic snowboarding down a mountain. \"While developing, we went snowboarding a lot at a nearby resort. People kept getting injured though,\" said Yuji Naka."
+      },
+      {
+        "title": "The best",
+        "text": "GamesIndustry.biz called the IceCap music \"undoubtedly the best song of the game\", says Wikipedia."
+      }
+    ]
+  }
 }

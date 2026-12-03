@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Lightning Strikes Again (Opening Theme)",
+        "text": "Lightning Strikes Again is the opening theme of Thunder Force IV (Technosoft, 1992), a side-scrolling shooter for the Mega Drive. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Lightening",
+        "text": "In America the game was called Lightening Force: Quest for the Darkstar, says Sega Retro, spelled that way in the cartridge's header too."
+      },
+      {
+        "title": "Best sounding",
+        "text": "MegaTech gave it 94% in 1992 and called it \"a definite front runner for the best sounding Megadrive game around\"."
+      }
+    ]
+  }
 }

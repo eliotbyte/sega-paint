@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage Clear",
+        "text": "This is the stage clear jingle of Castlevania: Bloodlines (Konami, 1994), by the rip's label. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "All the work",
+        "text": "Michiru Yamane told Game Developer the Mega Drive was her favorite sound chip, because \"for that system I got to do all the work\": composing, and putting the music into the program."
+      }
+    ]
+  }
 }

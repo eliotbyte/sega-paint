@@ -42,5 +42,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dance Club",
+        "text": "Dance Club is a short tune by Yuzo Koshiro in Streets of Rage 3 (Sega, 1994). The 2017 vinyl album calls it Disco, and a Japanese fan wiki puts that track at the end of Stage 2, where the night walk downtown leads to the Atlas Disco."
+      },
+      {
+        "title": "Left off the CD",
+        "text": "Dance Club is one of the tunes of Streets of Rage 3 that the 1994 soundtrack CD left out. It first came out on the 2017 vinyl, under the name Disco."
+      }
+    ]
+  }
 }

@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Sinking Old Sanctuary (Stage 2)",
+        "text": "The Sinking Old Sanctuary is the music of Stage 2 of Castlevania: Bloodlines (Konami, 1994), the Atlantis Shrine in Greece, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Rising water",
+        "text": "In the shrine the water rises and falls, says castlevaniadungeon.net, and the second half is a ride on rafts through the broken city."
+      },
+      {
+        "title": "Reused",
+        "text": "The tune came back in Castlevania: Legacy of Darkness and Circle of the Moon, says the Castlevania Wiki."
+      }
+    ]
+  }
 }

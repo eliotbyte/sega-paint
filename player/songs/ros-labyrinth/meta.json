@@ -55,5 +55,21 @@
       "name": "Tom",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Labyrinth",
+        "text": "Labyrinth is the music of Round 8 of The Revenge of Shinobi (Sega, 1989), the last one, Sega Retro's music table says. It is the maze of the Neo Zeed Marine Stronghold, where Naoko is held. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Short",
+        "text": "Labyrinth lasts only 37 seconds on the 1989 album The Super Shinobi & Works, one of the shortest stage tunes there."
+      }
+    ]
+  }
 }

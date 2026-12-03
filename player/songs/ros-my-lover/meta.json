@@ -50,5 +50,25 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "My Lover",
+        "text": "My Lover is the music of the good ending of The Revenge of Shinobi (Sega, 1989), where Joe saves Naoko, Sega Retro's music table says. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Credits in Japan only",
+        "text": "The same cartridge plays in every region, says Sega Retro. A Japanese console shows the full good ending with the credits; American and European consoles cut the credits."
+      },
+      {
+        "title": "Orchestras",
+        "text": "A suite of the music, arranged by Yuzo Koshiro, was played by an orchestra in Leipzig in 2006, and later at PLAY! concerts in Stockholm and Singapore in 2007, says Sega Retro."
+      }
+    ]
+  }
 }

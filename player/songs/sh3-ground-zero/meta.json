@@ -68,5 +68,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ground Zero",
+        "text": "Ground Zero is the staff roll music of Shinobi III: Return of the Ninja Master (Sega, 1993). The in-game credits name three people for music and sound, Masayuki Nagao, Hirofumi Murasaki and Morihiko Akiyama."
+      },
+      {
+        "title": "Not Koshiro",
+        "text": "Some websites credit the music of Shinobi III to Yuzo Koshiro, who wrote the music of The Revenge of Shinobi. The fan shrine RQ87 points out that he did not work on this one."
+      },
+      {
+        "title": "Tuned for Europe",
+        "text": "Shinobi III was partly adjusted for European TVs, which run at 50 frames a second, so that the music plays at the right speed. Sega Retro notes that forcing that version into 60-frame mode makes the music too fast."
+      }
+    ]
+  }
 }

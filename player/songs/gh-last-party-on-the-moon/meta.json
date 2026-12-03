@@ -76,5 +76,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Last Party on the Moon",
+        "text": "Last Party on the Moon is known as the music of the final stage of Gunstar Heroes (Treasure, 1993), the Moon Base. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A gauntlet",
+        "text": "The last stage of Gunstar Heroes is a run of short sections and boss fights, says Sega Retro: the Duck Battalion, Pink, Orange, Black, Green, and at last General Grey."
+      },
+      {
+        "title": "On the big screen",
+        "text": "In the last stage, every member of the Empire watches the Gunstars on a giant screen before joining the fight, says Sega Retro."
+      }
+    ]
+  }
 }

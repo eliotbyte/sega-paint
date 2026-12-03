@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/level-1.png",
+        "caption": "Level 1"
+      },
+      {
+        "title": "Stage 1 - Monstrocity",
+        "text": "This tune is named for the first level of the Mega Drive game Skeleton Krew (Core Design, 1995), Monstrocity: the roof of a cryogenics plant. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "2062",
+        "text": "In 2062, says Wikipedia, the geneticist Moribund Kadaver takes over a cryogenics plant and makes mutants that spread across the solar system. The mercenaries of Skeleton Krew are hired to stop him."
+      },
+      {
+        "title": "Two engines",
+        "text": "The boss of the level is a gunship, says Super Adventures in Gaming, beaten by shooting out each of its two engines."
+      }
+    ]
+  }
 }

@@ -41,5 +41,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Marble Garden Zone Act 2",
+        "text": "This is the music of Act 2 of Marble Garden in Sonic 3 & Knuckles (Sega, 1994), composed by Miyoko Takaoka of Cube."
+      },
+      {
+        "title": "The shaking ground",
+        "text": "\"We wanted to do another stage where the ground shakes ever since Sonic 1,\" said Yuji Naka. In Act 2, Eggman drills until the zone is leveled."
+      },
+      {
+        "title": "Sunset",
+        "text": "At the end of Marble Garden, Sonic and Tails fly on toward Carnival Night as the sun sets, says Sonic Retro."
+      }
+    ]
+  }
 }

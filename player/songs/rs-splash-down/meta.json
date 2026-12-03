@@ -65,5 +65,21 @@
       "name": "Kick 4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Splash Down!!",
+        "text": "Splash Down!! is the music of Round 2-1 of Ristar (Sega, 1995), the water planet Undertow. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "No air needed",
+        "text": "Ristar never needs to breathe underwater, says Sega Retro, and swims in all eight directions."
+      }
+    ]
+  }
 }

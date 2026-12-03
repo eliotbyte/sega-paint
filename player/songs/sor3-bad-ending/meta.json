@@ -22,5 +22,21 @@
       "color": "#5a7bff"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bad Ending",
+        "text": "This is the music of the bad ending of Streets of Rage 3 (Sega, 1994), by Yuzo Koshiro. The game has four endings, depending on the difficulty and on how quickly certain stages are cleared, says Wikipedia."
+      },
+      {
+        "title": "Without credits",
+        "text": "The Japanese bad ending of Streets of Rage 3 shows a photo of a devastated city and then the credits. The Western one shows only scrolling text on black, without the credits, says Wikipedia."
+      }
+    ]
+  }
 }

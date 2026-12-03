@@ -64,5 +64,25 @@
       "name": "Boom pitched 7",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sidelimits",
+        "text": "Sidelimits is the first part of the opening of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Cut short",
+        "text": "\"NAMI had prepared a huge backstory and world for Alien Soldier, too, but we ran out of time and the majority of it had to be cut from the game,\" Treasure's Masato Maegawa told shmuplations."
+      },
+      {
+        "title": "2015",
+        "text": "In 2015, Epsilon-Eagle, leader of the group Scarlet, is badly hurt and thrown into space-time, says Wikipedia. The story is told once, in the opening, and never again."
+      }
+    ]
+  }
 }

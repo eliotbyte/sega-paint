@@ -66,6 +66,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Ending Theme",
         "text": "Ending Theme plays after Sketch Turner defeats Mortus in Comix Zone, and it's the same music as Episode 3, Page 2-3, note for note. The game has two endings. If General Alissa Cyan dies, it calls this \"hardly an outcome worth celebrating\" and asks whether Sketch will play again \"in the hope of a better ending.\""
       },

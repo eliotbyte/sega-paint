@@ -56,5 +56,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Back to the Industry",
+        "text": "Back to the Industry plays in Round 7-1 of Streets of Rage 2 (Sega, 1992), the first half of the seventh stage. At 1 minute 11 seconds it is the shortest track on the 1993 soundtrack album."
+      },
+      {
+        "title": "Censored for the West",
+        "text": "The Japanese version of Streets of Rage 2 shows Mr. X smoking a cigar, says Wikipedia, and it was edited out of the European and American versions. Ayano Koshiro remembered Sega asking for the cut."
+      }
+    ]
+  }
 }

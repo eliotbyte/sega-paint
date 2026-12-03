@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sea of Darkness",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after the level Sea of Darkness. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "3D glasses",
+        "text": "At one point the Mega Drive Ecco II was to work with special 3D glasses, says Sega Retro, citing Sega Magazine and Mean Machines Sega of 1994."
+      }
+    ]
+  }
 }

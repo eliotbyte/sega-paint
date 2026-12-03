@@ -112,5 +112,25 @@
       "name": "Cymbal 2",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Lurk!!!",
+        "text": "Lurk!!! is the music of a mid-boss of level 2 of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list puts it at the boss of stage 16. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Spider and cicada",
+        "text": "The bosses of level 2 include a giant spider and a giant cicada, ridden up a chute, says Bogleech."
+      },
+      {
+        "title": "Repetitive",
+        "text": "Cubed3 found the soundtrack \"very adrenaline-pumping\", but said it \"can get highly repetitive\"."
+      }
+    ]
+  }
 }

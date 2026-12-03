@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sand Hell (Stage 4A)",
+        "text": "Sand Hell is the music of the first half of Stage 4 of Thunder Force IV (Technosoft, 1992), Daser: \"a desert sandstorm\", says Sega Retro. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Dust",
+        "text": "\"Wild desert storms spiral and swirl, blowing sheets of dust and sand thousands of miles into the sky,\" wrote MegaTech, with enemies hiding under the dunes."
+      }
+    ]
+  }
 }

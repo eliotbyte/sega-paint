@@ -52,5 +52,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Beatnik on the Ship",
+        "text": "Beatnik on the Ship is the music of Round 5 of Streets of Rage (Sega, 1991), a fight aboard a ship. Sega Retro mentions the Haku-Oh enemies there, Shaolin kung fu fighters who jump out from behind the scenery."
+      },
+      {
+        "title": "The best shipyard",
+        "text": "Brian Costelloe of Mega Zone called the music of Streets of Rage the \"most hyped\" ever, says Wikipedia, and its shipyard graphics the best on the consoles."
+      }
+    ]
+  }
 }

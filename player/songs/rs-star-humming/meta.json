@@ -113,5 +113,21 @@
       "name": "Crash 6",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Star Humming",
+        "text": "Star Humming is the first ending theme of Ristar (Sega, 1995). Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Genres",
+        "text": "The Greatest Game Music called Ristar's score \"the most fully realised and original genre mix of any Genesis platformer score\"."
+      }
+    ]
+  }
 }

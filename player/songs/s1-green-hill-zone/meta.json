@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/green-hill.png",
+        "caption": "Green Hill"
+      },
+      {
         "title": "Green Hill Zone",
         "text": "Green Hill Zone is the first level of Sonic the Hedgehog (Sega, 1991) and the tune that most players remember from it. Composer Masato Nakamura told Sega in an interview that it was the first piece he wrote for the game: \"The first one was the music for the Green Hill zone. After that, I did the opening theme.\""
       },

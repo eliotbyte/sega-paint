@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Intro",
+        "text": "This is the music of the story demo that opens Gunstar Heroes (Treasure, 1993), before the title screen. Like every tune of the game, it was composed by Norio Hanzawa, credited in the game as N.Hanzawa."
+      },
+      {
+        "title": "Two stories",
+        "text": "The intro of Gunstar Heroes tells a different story in each region, says Sega Retro. In the West, Colonel Red kidnaps Green and wants the Golden Silver. In Japan, General Grey and Dr. Brown face four Gunstars: Red, Blue, Green and Yellow."
+      },
+      {
+        "title": "Not the game's names",
+        "text": "Most titles of the Gunstar Heroes music come from its Game Gear version and its 1993 arranged album. The Mega Drive game itself only numbers its tracks: this one is \"Story Demo\"."
+      }
+    ]
+  }
 }

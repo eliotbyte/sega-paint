@@ -56,5 +56,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Good Ending",
+        "text": "The ending music of Streets of Rage 2 (Sega, 1992) is listed as \"Good End\" both in the game's table of music and on the 1993 soundtrack album, where it runs 1 minute 51 seconds."
+      },
+      {
+        "title": "The best music on the Megadrive",
+        "text": "When MegaTech magazine reviewed Streets of Rage 2 in January 1993, it gave the sound 98% and said it was \"the best music you've ever heard on the Megadrive\". GameFan gave the game its award for Best Game Music."
+      }
+    ]
+  }
 }

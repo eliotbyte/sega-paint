@@ -67,5 +67,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sky Sanctuary Zone",
+        "text": "This is the music of Sky Sanctuary in Sonic 3 & Knuckles (Sega, 1994), ruins in the sky where Sonic fights Mecha Sonic. Masaru Setsumaru said in 2023 that someone outside Sega composed it, and that he arranged it."
+      },
+      {
+        "title": "Holy ground",
+        "text": "Sky Sanctuary is \"the holy territory that is forbidden to all but Knuckles,\" said Takashi Iizuka."
+      },
+      {
+        "title": "Castle in the sky",
+        "text": "The zone's internal name was \"Castle in the Sky\", says Sonic Retro, maybe after Miyazaki's 1986 film."
+      }
+    ]
+  }
 }

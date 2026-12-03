@@ -68,5 +68,25 @@
       "name": "Boom pitched 4",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Flashback",
+        "text": "Flashback is the second part of the opening of the Mega Drive game Alien Soldier (Treasure, 1995). The 1995 soundtrack CD joins it to Sidelimits in one track. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Two halves",
+        "text": "The villain Xi-Tiger hunts Epsilon, says Wikipedia, and Epsilon's good and evil halves split apart to chase him."
+      },
+      {
+        "title": "The rest of the story",
+        "text": "\"I want to complete the story I began,\" Hideyuki Suganami told shmuplations. No sequel came."
+      }
+    ]
+  }
 }

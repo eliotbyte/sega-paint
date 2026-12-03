@@ -64,5 +64,25 @@
       "name": "Hi-hat L12",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Tonoe de Pon",
+        "text": "Tonoe de Pon is the music of the Motavian village of Tonoe in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Gryz",
+        "text": "In Tonoe the party meets Gryz, a Motavian who survived the fall of Molcum, says the Phantasy Star Wiki."
+      },
+      {
+        "title": "Measurements",
+        "text": "In Tonoe, Alys hits the village elder when he reveals her \"measurements\", says the Phantasy Star Wiki, and Rune has to calm her."
+      }
+    ]
+  }
 }

@@ -74,5 +74,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Simon 1994RD",
+        "text": "Simon 1994RD plays in the hidden Battle Colosseum of Contra: Hard Corps (Konami, 1994), for the first opponent, according to a Japanese fan wiki. That opponent is a parody of Simon Belmont of Castlevania, says Sega Retro, and this is a remix of the Castlevania theme Vampire Killer."
+      },
+      {
+        "title": "Vampire Killer",
+        "text": "Vampire Killer was written for the first Castlevania of 1986. Sega Retro even calls the sound driver of Contra: Hard Corps \"Konami/Vampire Killer\"."
+      }
+    ]
+  }
 }

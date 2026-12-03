@@ -59,5 +59,21 @@
       "name": "Sample 5",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Boss Theme",
+        "text": "This is boss music of Ranger X (Sega, 1993), but no source says which bosses it plays for. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Huge bosses",
+        "text": "Kevin Cline of Sega-16 called the bosses of Ranger X \"huge half-screen encounters against highly unique and devastating creatures\"."
+      }
+    ]
+  }
 }

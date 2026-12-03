@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Never Return Alive",
+        "text": "Never Return Alive is the boss music of Streets of Rage 2 (Sega, 1992). The game's table of music has it twice, once for the bosses and once more for the fight with Abadede, the wrestler."
+      },
+      {
+        "title": "One of the best boss themes",
+        "text": "Wikipedia says that the boss theme of Streets of Rage 2 is considered one of the best of the 16-bit era. A review on Square Enix Music Online called it an \"insane piece\" where the \"saw wave drills into your mind\"."
+      },
+      {
+        "title": "DJ in the clubs",
+        "text": "The music of Streets of Rage 2 was so well received, says Wikipedia, that its composer Yuzo Koshiro was invited to nightclubs to DJ the tracks."
+      }
+    ]
+  }
 }

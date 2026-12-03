@@ -68,6 +68,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Scrap Brain Zone",
         "text": "Scrap Brain Zone is the last of the six main levels of Sonic the Hedgehog (Sega, 1991), and it has the longest tune in the game. VGMPF's track list gives it 2 minutes 34 seconds. No other zone tune is longer than 1 minute 41 seconds."
       },

@@ -51,5 +51,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Happy Paradise",
+        "text": "Happy Paradise is the music of Stage 4 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Yuzo Koshiro composed it. Sega Retro calls the stage the Underground Entrance, a secret supply route of the Syndicate where small automatic wagons pass through."
+      },
+      {
+        "title": "A PC-98 instead of a PC-88",
+        "text": "Yuzo Koshiro wrote the music of the first two Streets of Rage games on an NEC PC-88 computer. For Streets of Rage 3 he moved to a PC-98, where he upgraded his music editor and built the automatic composition tool into it."
+      }
+    ]
+  }
 }

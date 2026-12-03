@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rolling Chaser",
+        "text": "Rolling Chaser is the music of Stage 2 of Gunstar Heroes (Treasure, 1993), the Underground Mine. The players ride a mine cart after Green, and a double jump flips them up to the ceiling. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Wobbly",
+        "text": "One OC ReMix remixer heard the music of the mine stage of Gunstar Heroes move like an amoeba, and kept its \"wobbling feel\" in the remix \"Rolling Gun Changer\"."
+      },
+      {
+        "title": "A Treasure driver",
+        "text": "The music of Gunstar Heroes runs on SMPS 68000, Sega's sound driver, in a version Treasure changed for itself, says Sega Retro."
+      }
+    ]
+  }
 }

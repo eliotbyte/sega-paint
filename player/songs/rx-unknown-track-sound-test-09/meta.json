@@ -63,5 +63,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Unknown Track (Sound Test 09)",
+        "text": "This tune of Ranger X (Sega, 1993) has no name in the rip, only its number in the sound test, 09. No source says where it plays. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Repetitive?",
+        "text": "RetroNews found the music \"heavy on percussion\", and said it \"can feel repetitive\"."
+      }
+    ]
+  }
 }

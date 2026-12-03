@@ -60,5 +60,21 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Keep the Groovin'",
+        "text": "Keep the Groovin' is the music of Round 4 of Streets of Rage (Sega, 1991), which takes place on a bridge. Its boss is Bongo, a big-bellied fighter who breathes fire, says Sega Retro."
+      },
+      {
+        "title": "Proud of the congas",
+        "text": "Yuzo Koshiro wrote that he was \"quite proud of the conga sound\" in Streets of Rage. It is pure FM synthesis, made through detailed programming, while the kick and snare were PCM samples of a real Roland TR-909."
+      }
+    ]
+  }
 }

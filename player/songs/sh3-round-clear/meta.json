@@ -63,5 +63,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Round Clear",
+        "text": "This jingle plays when a round of Shinobi III: Return of the Ninja Master (Sega, 1993) is cleared, says Sega Retro's table of music."
+      },
+      {
+        "title": "Four kinds of ninjutsu",
+        "text": "Joe Musashi has four ninjutsu in Shinobi III, the arts of Thunder, Fire Dragon, Floating and Pulverizing. The last turns him into a living bomb at the cost of a life, and clearing a round without any ninjutsu earns a bonus, says Sega Retro."
+      }
+    ]
+  }
 }

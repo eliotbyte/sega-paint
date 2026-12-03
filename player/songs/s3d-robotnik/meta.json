@@ -55,5 +55,21 @@
       "name": "Cymbal",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Robotnik",
+        "text": "Robotnik is the music of the fights of the Mega Drive Sonic 3D Blast (Sega, 1996) against Robotnik himself, say the rip notes. The sound test calls it Boss 2. Jun Senoue composed it, and Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Minor key",
+        "text": "The demo tape had a boss tune in a minor key, says Sega Retro. Jon Burton of Traveller's Tales did not like it, and it was dropped."
+      }
+    ]
+  }
 }

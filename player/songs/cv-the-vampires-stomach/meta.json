@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Vampire's Stomach (Final Boss Theme)",
+        "text": "The Vampire's Stomach is the music of the last fight of Castlevania: Bloodlines (Konami, 1994), against Dracula, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Three forms",
+        "text": "Dracula fights in three forms in Bloodlines, says castlevaniadungeon.net, after Death and Elizabeth Bartley."
+      },
+      {
+        "title": "Autobiography",
+        "text": "Michiru Yamane arranged this tune again for her own career album, Akumajo Dracula x Michiru Yamane Autobiography Music, says the Castlevania Wiki."
+      }
+    ]
+  }
 }

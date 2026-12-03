@@ -76,5 +76,29 @@
       "name": "Cymbal 2",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Carnival Night Zone Act 1",
+        "text": "This is the music of Act 1 of Carnival Night, the fourth zone of Sonic 3 & Knuckles (Sega, 1994). No one is credited for it. Sonic Retro found drum sounds from Michael Jackson's songs in it, and links the tune to his team."
+      },
+      {
+        "title": "Jam",
+        "text": "Sonic Retro found a beatbox from \"Why You Wanna Trip on Me\" and sounds from \"Jam\" and \"In the Closet\" in this tune. Asked about it, Howard Drossin said: \"I did not do all of the music for the game.\""
+      },
+      {
+        "title": "Two versions",
+        "text": "The 1997 PC collection and Sonic Origins of 2022 play a different Carnival Night tune, from a prototype of November 1993, says Sonic Retro."
+      },
+      {
+        "title": "Night carnivals",
+        "text": "Carnival Night came from the traveling carnivals the team saw in America. They \"were unusually scary!\" said Yuji Naka."
+      }
+    ]
+  }
 }

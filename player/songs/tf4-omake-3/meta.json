@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Omake 3",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Vinyl",
+        "text": "A triple vinyl of 2019 was recorded in 24 bits from a Japanese Mega Drive, says Sega Retro, and credits every tune to the \"Technosoft Sound Team\"."
+      }
+    ]
+  }
 }

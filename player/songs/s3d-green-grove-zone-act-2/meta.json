@@ -64,5 +64,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/green-grove.png",
+        "caption": "Green Grove"
+      },
+      {
+        "title": "Green Grove Zone Act 2",
+        "text": "This is the music of Act 2 of Green Grove Zone in the Mega Drive Sonic 3D Blast (Sega, 1996). At over four minutes it is the longest tune of the game. Jun Senoue composed it."
+      },
+      {
+        "title": "It is that long",
+        "text": "The ripper first missed a part of it, and joked that \"it really IS that long\"."
+      },
+      {
+        "title": "Remixes",
+        "text": "Every zone has its own remix for the second act. Mean Machines Sega counted that as a plus, says Wikipedia."
+      }
+    ]
+  }
 }

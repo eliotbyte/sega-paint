@@ -76,5 +76,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dancing-Smash-Hero",
+        "text": "This is the boss music of Stage 3 of Gunstar Heroes (Treasure, 1993), known as Dancing-Smash-Hero. The Gunstars fight Smash Daisaku on the blades of a helicopter, then Captain Orange himself. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Throw him",
+        "text": "Captain Orange fights only hand to hand. Thrown onto the helicopter blades, says Sega Retro, he takes the most damage, up to about 400 points."
+      },
+      {
+        "title": "Kazuo or Norio?",
+        "text": "VGMPF once credited the music of Stages 2 and 3 to a \"Kazuo Hanzawa\". Its own page on the composer says he has been credited as Norio, Kazuo and Ichio, and that Norio is believed to be his real name."
+      }
+    ]
+  }
 }

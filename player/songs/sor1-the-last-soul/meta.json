@@ -60,5 +60,21 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Last Soul",
+        "text": "The Last Soul is the music of Round 8 of Streets of Rage (Sega, 1991), the headquarters of the syndicate. On the way up, the old bosses come back one more time, Antonio, Souther, Abadede and Bongo among them."
+      },
+      {
+        "title": "Twelve at a time",
+        "text": "Up to 12 enemies can be on screen at once in Streets of Rage, says Wikipedia, and they walk in from both sides, as in Sega's Golden Axe. The game was designed around keeping them from swarming you and working together with a second player."
+      }
+    ]
+  }
 }

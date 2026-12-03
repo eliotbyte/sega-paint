@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Armed Armor",
+        "text": "Armed Armor is a tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Four channels",
+        "text": "Each tune of M.U.S.H.A. had only four FM channels, one of them for the drums, says Wikipedia. Sakoda kept the music sparse so the sound effects could be heard."
+      }
+    ]
+  }
 }

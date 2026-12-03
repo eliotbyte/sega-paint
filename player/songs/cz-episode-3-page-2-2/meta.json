@@ -80,6 +80,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Episode 3, Page 2-2",
         "text": "Episode 3, Page 2-2 is the longest song in Comix Zone, about two and a half minutes before it starts over. It's from the final page, where Sketch Turner gets inside the largest freighter of the shipyard and finds a nuclear bomb. \"Alissa, it's Mortus' weapons factory! We gotta blow this place!\""
       },

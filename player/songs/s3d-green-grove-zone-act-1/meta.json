@@ -64,5 +64,29 @@
       "name": "Perc 4",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/green-grove.png",
+        "caption": "Green Grove"
+      },
+      {
+        "title": "Green Grove Zone Act 1",
+        "text": "This is the music of Act 1 of Green Grove Zone, the first zone of the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it."
+      },
+      {
+        "title": "Green Alley",
+        "text": "On Jun Senoue's demo tape of May 1996 it was called \"Green Alley Zone, Act 1\", says Sega Retro."
+      },
+      {
+        "title": "Windy Valley",
+        "text": "Senoue reused the tune in Sonic Adventure, says Sega Retro, as \"The Air\", in the last part of Windy Valley. Sonic 3D Blast never came out in Japan on the Mega Drive."
+      },
+      {
+        "title": "Machinery",
+        "text": "\"The hills are alive with the sound of camshafts, engines, and various other machinery,\" says the American manual."
+      }
+    ]
+  }
 }

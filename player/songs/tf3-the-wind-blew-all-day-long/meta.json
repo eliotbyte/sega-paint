@@ -47,5 +47,25 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Wind Blew All Day Long (Opening Theme)",
+        "text": "The Wind Blew All Day Long is the opening music of Thunder Force III (Technosoft, 1990). It lasts only about a quarter of a minute. VGMPF credits Naosuke Arai and Tomomi Ohtani; the game credits Arai for its sound effects."
+      },
+      {
+        "title": "Right after",
+        "text": "Thunder Force III begins right after Thunder Force II, says Sega Retro. The ORN Empire hides its base behind cloaking devices on five planets, and the small fighter Styx is sent to destroy them."
+      },
+      {
+        "title": "From II",
+        "text": "Leon Staton of Video Game Music Online heard Naosuke Arai's opening as a Thunder Force II tune in a new key."
+      }
+    ]
+  }
 }

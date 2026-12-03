@@ -49,5 +49,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Mushroom Hill Zone Act 1",
+        "text": "This is the music of Act 1 of Mushroom Hill, the first zone of Sonic & Knuckles, in Sonic 3 & Knuckles (Sega, 1994). It came from Cube; Masanori Hikichi told a fan he \"might have been responsible\" for it."
+      },
+      {
+        "title": "Two players",
+        "text": "The hand-cranked lifts of Mushroom Hill need two players. Tails \"tends to miss the various devices when Sonic uses them,\" said Takashi Iizuka, \"so this one was designed specifically for two players.\""
+      },
+      {
+        "title": "Mushroom Valley",
+        "text": "In development the zone was called Mushroom Valley, says Sonic Retro. The name still shows in the level select of Sonic 3."
+      }
+    ]
+  }
 }

@@ -65,5 +65,21 @@
       "name": "Kick 4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Crazy Kings",
+        "text": "Crazy Kings is the boss music of Ristar (Sega, 1995). Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Onchi",
+        "text": "The password MAGURO opens Onchi mode, says Sega Retro, which plays the music off-key. Maguro was Tomoko Sasaki's alias in her first game, World of Illusion."
+      }
+    ]
+  }
 }

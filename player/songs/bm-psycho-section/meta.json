@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Psycho Section",
+        "text": "Psycho Section is the music of a jetpack ride over a chessboard in the third level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Jetpack",
+        "text": "In the jetpack parts the pad moves and aims, says Sega Retro, while the fire buttons keep the direction of fire."
+      }
+    ]
+  }
 }

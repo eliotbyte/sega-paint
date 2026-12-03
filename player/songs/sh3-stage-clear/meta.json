@@ -51,5 +51,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage Clear",
+        "text": "This short jingle of Shinobi III: Return of the Ninja Master (Sega, 1993) plays right after a middle boss is defeated, according to the fan shrine RQ87. Sega Retro's table of music lists it without saying where it is used."
+      },
+      {
+        "title": "What the boxes hold",
+        "text": "Item boxes in Shinobi III hold a Power Pack that makes the shuriken stronger until Joe is hit, extra shuriken, hearts, extra lives and extra ninjutsu, says Sega Retro."
+      }
+    ]
+  }
 }

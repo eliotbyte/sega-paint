@@ -82,6 +82,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Level 5",
         "text": "Level 5 is the laboratory of Professor Monkey-For-A-Head in Earthworm Jim (Shiny Entertainment, 1994). Sega Retro calls it a \"rather imaginatively titled\" level. It ends with a boss fight against a chicken in a mech suit. VGMPF credits the music of this level to Keith Arem."
       },

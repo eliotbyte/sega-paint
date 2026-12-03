@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Oil Ocean Zone",
         "text": "Oil Ocean Zone is the seventh level of Sonic the Hedgehog 2 (Sega, 1992). Its graphics were made by the artist Craig Stitt, according to Sega Retro. Wikipedia says that the zone's artwork was redone before the game was finished."
       },

@@ -73,5 +73,25 @@
       "name": "Hi-hat 4",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ring Rink",
+        "text": "Ring Rink is the music of Round 5-1 of Ristar (Sega, 1995), the ice planet Freon, where the walls are too cold to grab and the floors are slippery. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Snowballs",
+        "text": "A strange alien follows Ristar across the first part of Freon, says Sega Retro, and ends it with a snowball fight."
+      },
+      {
+        "title": "Dreamy",
+        "text": "The Greatest Game Music called Ring Rink a wintry, dreamy tune with echoing leads."
+      }
+    ]
+  }
 }

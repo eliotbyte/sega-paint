@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage Clear",
+        "text": "This is the stage clear jingle of Thunder Force III (Technosoft, 1990), just a moment long. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Japan is harder",
+        "text": "The same cartridge plays in every country, but on a Japanese console Thunder Force III is harder, says Sega Retro. In America enemies need fewer hits and some obstacles are gone."
+      }
+    ]
+  }
 }

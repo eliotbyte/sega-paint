@@ -58,5 +58,25 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "The Hard Corps",
+        "text": "The Hard Corps is the music of the first stage of Contra: Hard Corps (Konami, 1994), the City, according to a Japanese fan wiki. Robot soldiers run wild in the streets."
+      },
+      {
+        "title": "Played again and again",
+        "text": "Stage 1 is always played and \"will end up being replayed many times\", the director wrote, so the team \"strove to add lots and lots of content there\"."
+      },
+      {
+        "title": "A choice",
+        "text": "At the end of the City, says Sega Retro, the player chooses: chase the mercenary Deadeye Joe, or save the research center."
+      }
+    ]
+  }
 }

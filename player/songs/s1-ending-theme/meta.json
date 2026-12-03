@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Ending Theme",
         "text": "The ending theme of Sonic the Hedgehog (Sega, 1991) plays when Sonic has beaten Dr. Eggman. It is short, only about 18 seconds in VGMPF's list. The composer of the game is Masato Nakamura of Dreams Come True."
       },

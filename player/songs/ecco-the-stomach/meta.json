@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Stomach",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called The Stomach. The Stomach is a level only the Japanese version has, says Sega Retro: if the Vortex Queen swallows Ecco, he must fight his way out. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "All the way back",
+        "text": "In the American and European versions, being swallowed sends Ecco back through the whole of Welcome to the Machine, says Sega Retro."
+      }
+    ]
+  }
 }

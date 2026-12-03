@@ -68,5 +68,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Act Complete",
+        "text": "This is the jingle of Sonic 3 & Knuckles (Sega, 1994) for a finished act. Jun Senoue composed it, and Sonic 3D used almost the same jingle at another tempo."
+      },
+      {
+        "title": "Back again",
+        "text": "Sonic the Hedgehog 4 and Sonic Mania brought the jingle back, says Sonic Retro."
+      }
+    ]
+  }
 }

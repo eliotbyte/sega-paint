@@ -80,5 +80,29 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Theme of Seven-Force",
+        "text": "This is the boss music of Stage 2 of Gunstar Heroes (Treasure, 1993), the fight with Seven Force. The boss has seven forms, and Hard mode makes the player beat them all. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Circles and squares",
+        "text": "Treasure built Seven Force out of circles and squares, says Wikipedia, so the huge robot would fit in the Mega Drive's video memory."
+      },
+      {
+        "title": "Back in Alien Soldier",
+        "text": "Sega Retro notes that the theme was remixed as \"7th Force\" in Alien Soldier, Treasure's 1995 Mega Drive game."
+      },
+      {
+        "title": "The most energetic",
+        "text": "Contributors to the OC ReMix tribute album called the Seven Force theme the most energetic track of the Gunstar Heroes soundtrack."
+      }
+    ]
+  }
 }

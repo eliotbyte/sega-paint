@@ -47,5 +47,21 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Silvery Light of the Moon (Normal Ending)",
+        "text": "Silvery Light of the Moon is the ending music of Thunder Force IV (Technosoft, 1992) on Normal. Each difficulty level has its own ending tune. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Orn",
+        "text": "The game follows Thunder Force III, says Sega Retro: survivors of the ORN Empire attack from the planet Vios, and the new ship Rynex is sent."
+      }
+    ]
+  }
 }

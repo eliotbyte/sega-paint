@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Medusa Bay",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Medusa Bay. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "The pod is gone",
+        "text": "At the start of Ecco the Dolphin, a giant vortex sucks Ecco's pod out of the sea, says Sega Retro. He sets out to find them."
+      },
+      {
+        "title": "Sensational",
+        "text": "Mean Machines Sega gave Ecco 97 out of 100 in December 1992: \"Ecco is nothing short of sensational!\""
+      }
+    ]
+  }
 }

@@ -74,6 +74,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "What the Heck?",
         "text": "What the Heck? is the second level of Earthworm Jim (Shiny Entertainment, 1994), a hellish level that is home to Evil the Cat. Sega Retro writes that elevator music plays in the background, with the occasional scream of horror from the musak."
       },

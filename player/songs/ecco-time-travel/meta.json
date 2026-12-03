@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Time Travel",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Time Travel. Scott Demers of Everything Is Noise heard the music of Atlantis as \"curious and awe-inspiring, with a classical influence.\" The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "55 million years",
+        "text": "In the City of Forever, the time machine of Atlantis sends Ecco back 55 million years, says Sega Retro."
+      }
+    ]
+  }
 }

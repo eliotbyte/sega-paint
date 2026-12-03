@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Simmer Down (Stage 3 Boss)",
+        "text": "Simmer Down is the boss music of Stage 3 of Thunder Force IV (Technosoft, 1992), for Ratt Carry. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Funny",
+        "text": "A review of the 2014 soundtrack CD found this boss theme funny, a change from the mellow mood of the stage."
+      }
+    ]
+  }
 }

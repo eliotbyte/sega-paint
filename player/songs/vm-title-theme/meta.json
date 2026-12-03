@@ -46,6 +46,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Title Theme",
         "text": "The title screen of Vectorman, the 1995 Genesis game by BlueSky Software and Sega, plays a short tune of about 26 seconds. The game's credits list one person under \"Sound And Music\", Jon Holland."
       },

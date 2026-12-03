@@ -47,5 +47,21 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/ranking.png",
+        "caption": "Ranking"
+      },
+      {
+        "title": "The Stars (Ranking)",
+        "text": "The Stars is the music of the ranking screen of Thunder Force IV (Technosoft, 1992). Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Online",
+        "text": "The Switch version of 2018, the first of the Sega Ages line, added an online ranking, says Japanese Wikipedia."
+      }
+    ]
+  }
 }

@@ -72,5 +72,25 @@
       "name": "Perc pitched 1",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Over!!!",
+        "text": "Over!!! is the stage clear jingle of the Mega Drive game Alien Soldier (Treasure, 1995). The 1995 soundtrack CD joins it to the end of the big boss tunes. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Never tired",
+        "text": "\"In the two years I worked on creating you, I never once tired of you,\" Hideyuki Suganami said of Alien Soldier."
+      },
+      {
+        "title": "New Year",
+        "text": "The deadline was January 3, said Masato Maegawa, and he and Suganami spent New Year's alone at the office finishing the game."
+      }
+    ]
+  }
 }

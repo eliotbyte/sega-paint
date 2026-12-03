@@ -60,5 +60,25 @@
       "name": "Perc 5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title",
+        "text": "This 16-second piece is the title music of the Mega Drive Sonic 3D Blast (Sega, 1996), called Sonic 3D: Flickies' Island in Europe. Jun Senoue composed it."
+      },
+      {
+        "title": "Two names",
+        "text": "The cartridge is the same everywhere, says Sega Retro. It shows \"Flickies' Island\" on a European console and \"Sonic 3D Blast\" on others."
+      },
+      {
+        "title": "Traveller's Tales",
+        "text": "The British studio Traveller's Tales made the game, with level design by Sonic Team. At first they turned it down, says Sega Retro, until Sega said it was the next Sonic game."
+      }
+    ]
+  }
 }

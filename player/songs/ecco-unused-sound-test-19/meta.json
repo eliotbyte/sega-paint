@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Unused (Sound Test 19)",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is in the sound test, but the game never plays it, says the rip. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Soothing",
+        "text": "Complex called Ecco \"the most soothing puzzle-action game available on the Genesis\", says Wikipedia."
+      }
+    ]
+  }
 }

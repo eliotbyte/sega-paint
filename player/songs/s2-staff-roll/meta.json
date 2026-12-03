@@ -92,6 +92,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Staff Roll",
         "text": "The staff roll of Sonic the Hedgehog 2 (Sega, 1992) is the longest piece of music in the game, 2 minutes 38 seconds in VGMPF's list."
       },

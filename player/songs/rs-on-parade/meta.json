@@ -105,5 +105,21 @@
       "name": "Kick 4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "On Parade",
+        "text": "On Parade is the music of Round 4-2 of Ristar (Sega, 1995), an indoor hall of Sonata built for dancing. Drums bounce Ristar high, and guitars come alive. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Off-key",
+        "text": "The boss of Sonata is Awaueck, a giant hawk, says Sega Retro. He takes the singing bird away and fills the theater with off-key singing."
+      }
+    ]
+  }
 }

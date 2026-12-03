@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Military on the Max-Power",
+        "text": "Military on the Max-Power is the music of Stage 1 of Gunstar Heroes (Treasure, 1993), the Ancient Ruins, by the order of the game's music table. The Empire Army storms a village of tiny natives there, looking for a gem. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A favorite",
+        "text": "Reviewing the 2017 vinyl of Gunstar Heroes, Anime Inferno named the first stage's theme a favorite: it \"combines some really ambitious melodic arcs that drive the action extremely hard.\""
+      },
+      {
+        "title": "Four weapons",
+        "text": "Gunstar Heroes has four weapons, Force, Lightning, Chaser and Fire. Any two can be combined, says Sega Retro, which gives 14 kinds of shot."
+      }
+    ]
+  }
 }

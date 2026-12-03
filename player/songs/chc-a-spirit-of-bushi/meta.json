@@ -54,5 +54,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "A Spirit of Bushi",
+        "text": "A Spirit of Bushi is the music of the boss of the first stage of Contra: Hard Corps (Konami, 1994) and of other bosses, according to a Japanese fan wiki. Bushi means warrior."
+      },
+      {
+        "title": "Deadeye Joe",
+        "text": "The first stage ends with a robot piloted by the mercenary Deadeye Joe, says StrategyWiki. He escapes."
+      }
+    ]
+  }
 }

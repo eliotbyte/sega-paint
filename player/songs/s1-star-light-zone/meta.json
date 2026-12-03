@@ -56,6 +56,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Star Light Zone",
         "text": "Star Light Zone is the fifth level of Sonic the Hedgehog (Sega, 1991). Its theme came back in 2021, when a remix of it was used in the opening ceremony of the Tokyo Olympics, the games of 2020 that were held a year late."
       },

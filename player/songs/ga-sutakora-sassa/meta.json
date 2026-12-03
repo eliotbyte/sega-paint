@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sutakora, Sassa!",
+        "text": "Sutakora, Sassa! is the staff roll music of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. The title is a Japanese phrase for hurrying off."
+      },
+      {
+        "title": "Batting practice",
+        "text": "In the credits of the home version, says StrategyWiki, Gilius throws balls of text and a Silver Longmoan bats them up into the sky as the credits."
+      },
+      {
+        "title": "Billboards",
+        "text": "The arcade ending of Golden Axe hides its developers' nicknames on billboards, says Sega Retro: Doydoy, Eirou!, Uchida Plan, Hokari Sweat and more."
+      }
+    ]
+  }
 }

@@ -56,5 +56,25 @@
       "name": "Voice 2 E5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Promising Future 1",
+        "text": "The Promising Future 1 plays in Phantasy Star IV (Sega, 1993) after the last battle, while Chaz's friends say goodbye, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Timed",
+        "text": "Izuho Numata wrote the ending music last, after the graphics were done, she told Kotaku, and timed it to each scene."
+      },
+      {
+        "title": "Rune goes",
+        "text": "Rune leaves to carry on his mission as Lutz, says the Phantasy Star Wiki, and Chaz cries."
+      }
+    ]
+  }
 }

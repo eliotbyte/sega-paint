@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of Thunder Force III (Technosoft, 1990), by Toshiharu Yamanishi. It lasts a few seconds."
+      },
+      {
+        "title": "One hit",
+        "text": "In Thunder Force III the ship always dies in one hit, says Sega Retro, and on normal difficulty it loses only its current weapon."
+      },
+      {
+        "title": "Horizontal",
+        "text": "Thunder Force III dropped the overhead stages of the first two games, says Sega Retro. Every game after it scrolls sideways."
+      }
+    ]
+  }
 }

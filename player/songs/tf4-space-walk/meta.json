@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Space Walk (Stage 2A)",
+        "text": "Space Walk is the music of the first half of Stage 2 of Thunder Force IV (Technosoft, 1992), Ruin: \"a blue ruin facing the void of space\", says Sega Retro. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "A tunnel",
+        "text": "\"This city is constructed on the inside of a large tunnel and the only way out is at the other end,\" said MegaTech."
+      },
+      {
+        "title": "Beams",
+        "text": "Grey ships trap the player between beams of electricity, says StrategyWiki."
+      }
+    ]
+  }
 }

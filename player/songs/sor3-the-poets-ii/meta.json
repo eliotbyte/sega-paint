@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Poets II",
+        "text": "The Poets II is heard twice in Streets of Rage 3 (Sega, 1994), at the end of Stage 1 and at the start of Stage 7, according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Bikes that were cut",
+        "text": "Stage 7 of Streets of Rage 3 is an abandoned factory full of robots. Sega Retro says a motorbike ride through a wasteland was meant to come before it, and it is still in the cartridge, reachable with cheat codes."
+      },
+      {
+        "title": "Half and half",
+        "text": "Motohiro Kawashima said he and Yuzo Koshiro \"had said it would be like half and half\" on Streets of Rage 3. The 2017 vinyl credits 11 tracks to him and 16 to Koshiro."
+      }
+    ]
+  }
 }

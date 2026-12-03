@@ -76,5 +76,29 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Legend of the Gunstars",
+        "text": "Legend of the Gunstars is the title theme of Gunstar Heroes (Treasure, 1993), Treasure's first released game. Norio Hanzawa composed it, and it opens the arranged album that Pioneer put out in October 1993."
+      },
+      {
+        "title": "Spin the logo",
+        "text": "On the title screen of Gunstar Heroes, a button press reverses the turn of the logo, says Sega Retro. It still works after START, as long as the logo is turning."
+      },
+      {
+        "title": "Ex-Konami",
+        "text": "Treasure was founded in 1992 by people who had left Konami after it turned down their action game pitch. \"Konami is a huge company, so you cannot create games freely,\" said Treasure's president Masato Maegawa."
+      },
+      {
+        "title": "Not a game of the year?",
+        "text": "Only one man at Sega of America, Mac Senour, backed a Western release of Gunstar Heroes, says Retro XP. He told them: \"This is game of the year.\" GameFan agreed, and made it its Game of the Year."
+      }
+    ]
+  }
 }

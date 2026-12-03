@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Air Raid (Stage 3B)",
+        "text": "Air Raid is the music of the second half of Stage 3 of Thunder Force IV (Technosoft, 1992), which shares its name. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Ratt Carry",
+        "text": "The boss Ratt Carry loses a disk launcher, then a missile launcher, says StrategyWiki, before its red weak spot opens."
+      }
+    ]
+  }
 }

@@ -62,5 +62,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "JB303",
+        "text": "JB303 is boss music of Contra: Hard Corps (Konami, 1994), heard at the end of the Junk Yard and elsewhere, according to a Japanese fan wiki."
+      },
+      {
+        "title": "Never twice",
+        "text": "\"There aren't a ton of branching routes, but each one is stuffed to the brim with content. And we almost never reused enemies,\" the director wrote in 1994."
+      }
+    ]
+  }
 }

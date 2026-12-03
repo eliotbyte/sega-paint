@@ -76,5 +76,25 @@
       "name": "Cymbal 2",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Carnival Night Zone Act 2",
+        "text": "This is the music of Act 2 of Carnival Night in Sonic 3 & Knuckles (Sega, 1994). No one is credited for it. Like Act 1, Sonic Retro links it to Michael Jackson's team."
+      },
+      {
+        "title": "The barrel",
+        "text": "Act 2 holds the \"Barrel of Doom\", which moves only when the player presses up and down. It was a common question to magazines, says Sonic Retro, and Yuji Naka has apologized for it."
+      },
+      {
+        "title": "A circus march",
+        "text": "The rhythm of both acts recalls \"Entry of the Gladiators\", the circus march of 1897, says Sonic Retro."
+      }
+    ]
+  }
 }

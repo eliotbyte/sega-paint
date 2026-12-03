@@ -100,5 +100,21 @@
       "name": "Tom 2",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Perfect-Thing",
+        "text": "Perfect-Thing is the boss music at the end of level 2 of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list names the boss: Epsilon 1, in stage 17. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Metal bird",
+        "text": "Epsilon 1 is a metal bird whose wings are gun turrets, says Bogleech, and only its head can be hurt."
+      }
+    ]
+  }
 }

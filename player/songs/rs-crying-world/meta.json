@@ -85,5 +85,25 @@
       "name": "Tom 3",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Crying World",
+        "text": "Crying World is the music of Round 6-1 of Ristar (Sega, 1995), the planet Automaton. It is the only stage tune not by Tomoko Sasaki: Masafumi Ogata composed it."
+      },
+      {
+        "title": "Black holes",
+        "text": "In the West, Automaton is Greedy's robot factory, says Sega Retro. In Japan it is a research center for artificial black holes."
+      },
+      {
+        "title": "Hip hop",
+        "text": "The Greatest Game Music heard heavy hip hop rhythms in Crying World, under a shadowy, playful melody."
+      }
+    ]
+  }
 }

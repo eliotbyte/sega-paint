@@ -41,6 +41,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/game-over.png",
+        "caption": "Game Over"
+      },
+      {
         "title": "Game Over",
         "text": "The Game Over tune of Sonic the Hedgehog (Sega, 1991) plays for about eleven seconds after Sonic loses his last life. Sega Retro credits it to Masato Nakamura."
       },

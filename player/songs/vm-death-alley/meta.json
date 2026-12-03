@@ -46,6 +46,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Information / Day 8: Death Alley",
         "text": "This tune plays on the Information screen of Vectorman (BlueSky Software, 1995) and in the level Day 8, Death Alley. VGMPF lists it at 2 minutes 40 seconds."
       },

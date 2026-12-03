@@ -68,5 +68,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Whirlwind",
+        "text": "Whirlwind is the music of Round 4-1 of Shinobi III: Return of the Ninja Master (Sega, 1993), where Joe surfs on the open sea while soldiers on hoverjets drop mines. Sega Retro credits it to Morihiko Akiyama, citing Masayuki Nagao's Twitter."
+      },
+      {
+        "title": "Jump at the sign",
+        "text": "On the surfing stage of Shinobi III, ramps marked with \"!\" have to be jumped, says RQ87."
+      }
+    ]
+  }
 }

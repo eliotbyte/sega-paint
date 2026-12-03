@@ -63,5 +63,21 @@
       "name": "Sample 12",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 1-2 (Temple)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the second part of Stage 1, inside the citadel, where a princess is held in a force-field cage, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "A spider",
+        "text": "The boss of Stage 1 is a giant spider machine, says a walkthrough, and its pilot escapes with a hostage."
+      }
+    ]
+  }
 }

@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 5 - Venus",
+        "text": "This tune is named for the fifth level of the Mega Drive game Skeleton Krew (Core Design, 1995), Venus, a maze of walkways. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Sentinels",
+        "text": "The walkways are patrolled by sentinels that cannot be destroyed, says VGJUNK, and kill on contact."
+      },
+      {
+        "title": "Vents",
+        "text": "Vents throw the heroes into the air, says Super Adventures in Gaming, and devices of solid gunk must be destroyed to get out."
+      }
+    ]
+  }
 }

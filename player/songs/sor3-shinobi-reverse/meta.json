@@ -37,5 +37,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shinobi Reverse",
+        "text": "Shinobi Reverse is the boss music of Stage 4 of Streets of Rage 3 (Sega, 1994), the fight with the ninja Yamato, according to a Japanese fan wiki. Yuzo Koshiro composed it, and the 1994 CD spells it Sinobi Reverse."
+      },
+      {
+        "title": "A Shinobi classic, reversed",
+        "text": "Don Kotowski of Video Game Music Online heard Shinobi Reverse \"speed up and reverse a classic from The Revenge of Shinobi\", the Sega game Yuzo Koshiro had scored in 1989."
+      },
+      {
+        "title": "Ninja tricks",
+        "text": "The boss Yamato of Streets of Rage 3 splits into three and dies with the self-destruct \"Mijin\" from the Shinobi games, called \"Magic Mijin\" in the West, says Sega Retro."
+      }
+    ]
+  }
 }

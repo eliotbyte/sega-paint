@@ -37,5 +37,21 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Big Water",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after the level Big Water. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Hungarian",
+        "text": "The European Mega Drive version hides a Hungarian language option, says Sega Retro. Novotrade was a Hungarian studio."
+      }
+    ]
+  }
 }

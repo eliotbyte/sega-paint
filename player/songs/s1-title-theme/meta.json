@@ -50,6 +50,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s1/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Title Theme",
         "text": "The title screen of Sonic the Hedgehog, Sega's 1991 game for the Genesis, plays a short tune of about eight seconds. It was written by Masato Nakamura, the bassist and songwriter of the Japanese pop band Dreams Come True."
       },

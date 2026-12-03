@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/level-1.png",
+        "caption": "Level 1"
+      },
+      {
+        "title": "Big Boss",
+        "text": "Big Boss is boss music of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), for Harley Quinn in the first level, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "Harley",
+        "text": "Harley Quinn was created for the cartoon, and this was one of her early game appearances, notes Hardcore Gamer."
+      }
+    ]
+  }
 }

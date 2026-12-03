@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Heroes - Reprise for Yellow",
+        "text": "Heroes - Reprise for Yellow is the staff roll music of Gunstar Heroes (Treasure, 1993). The credits use nicknames: Yaiman, Nami, Han, Iuchi 6, and N.Hanzawa for the music."
+      },
+      {
+        "title": "Yellow",
+        "text": "Yellow is the Gunstar sister kidnapped in Stage 5 of Gunstar Heroes, says Sega Retro."
+      },
+      {
+        "title": "Reviews",
+        "text": "Gunstar Heroes averages 85 over 48 reviews on Sega Retro. GamePro called it \"chaos in a cart\", and EGM saw \"nonstop intensity from beginning to end\"."
+      }
+    ]
+  }
 }

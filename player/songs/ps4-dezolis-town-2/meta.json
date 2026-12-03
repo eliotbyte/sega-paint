@@ -55,5 +55,25 @@
       "name": "Cymbal 1 A#4",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dezolis Town 2",
+        "text": "Dezolis Town 2 is the music of the towns of the native Dezolians in Phantasy Star IV (Sega, 1993), such as Zosa, says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Raja",
+        "text": "The priest Raja joins when an escape shuttle crashes into his temple, says the Phantasy Star Wiki. He likes drinking and telling bad jokes."
+      },
+      {
+        "title": "Zosa",
+        "text": "Zosa was already a town in Phantasy Star II, says the Phantasy Star Wiki, once a refuge for Palman miners."
+      }
+    ]
+  }
 }

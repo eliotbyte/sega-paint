@@ -92,5 +92,25 @@
       "name": "Tom 2",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Galaxy Desert",
+        "text": "Galaxy Desert is the music of level 4 of the Mega Drive game Alien Soldier (Treasure, 1995), stages 21 and 22, out in space, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Bikers",
+        "text": "The space stage has an asteroid field with bikers, says Bogleech, and a floating boss that fires lasers."
+      },
+      {
+        "title": "Cats",
+        "text": "Cats on bikes and a missile come before the boss of stage 22, say speedrun notes."
+      }
+    ]
+  }
 }

@@ -76,5 +76,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Defeat Pinky Roader!",
+        "text": "Defeat Pinky Roader! is the boss music of Stage 1 of Gunstar Heroes (Treasure, 1993). The boss is the mech Pinky Roader, ridden by Pink and her helpers Kain and Kotarou. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Pink, arranged",
+        "text": "The 2005 album Gunstar Heroes Sound Collection ends with an arranged version of Pink's stage, says Sega Retro, four and a half minutes long."
+      },
+      {
+        "title": "Harsher",
+        "text": "Anime Inferno heard the boss themes of Gunstar Heroes \"lean more heavily on harsher sounds and fast drum tracks\" than the stage themes."
+      }
+    ]
+  }
 }

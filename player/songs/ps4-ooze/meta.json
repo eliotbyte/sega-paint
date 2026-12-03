@@ -64,5 +64,21 @@
       "name": "Kick 1 E5",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ooze",
+        "text": "Ooze is the music of the third and last phase of the fight with the Profound Darkness in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Sealed",
+        "text": "The Great Light split from the Profound Darkness long ago, says the Phantasy Star Wiki, and sealed it away behind the three planets of Algo."
+      }
+    ]
+  }
 }

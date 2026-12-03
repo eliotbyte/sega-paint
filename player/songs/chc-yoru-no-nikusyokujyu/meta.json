@@ -54,5 +54,25 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Yoru no Nikusyokujyu",
+        "text": "Yoru no Nikusyokujyu is the music of the Highway stage of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki."
+      },
+      {
+        "title": "Land and air",
+        "text": "The two paths after the first stage give \"the different sense of high-speed over land and air\", wrote the director, Nobuya Nakazato, as Oh!Aji in BEEP! Mega Drive."
+      },
+      {
+        "title": "A Motoroid",
+        "text": "On one path the player rides a Motoroid, says Sega Retro, a hoverbike that turns into a walking robot shaped like an ostrich."
+      }
+    ]
+  }
 }

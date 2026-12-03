@@ -64,5 +64,25 @@
       "name": "Perc 4",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Credits",
+        "text": "This is the staff roll music of the Mega Drive Sonic 3D Blast (Sega, 1996). Seirou Okamoto composed it, and Jun Senoue arranged it."
+      },
+      {
+        "title": "Forever",
+        "text": "It is one of the few Sonic staff roll tunes that loop forever, say the rip notes."
+      },
+      {
+        "title": "Korg",
+        "text": "Many tunes of the game are built on presets of a Korg i3 keyboard, says Sega Retro."
+      }
+    ]
+  }
 }

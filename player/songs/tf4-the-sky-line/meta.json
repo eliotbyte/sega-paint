@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Sky Line (Stage 3A)",
+        "text": "The Sky Line is the music of the first half of Stage 3 of Thunder Force IV (Technosoft, 1992), Air Raid, where the player flies through a huge enemy fleet. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "White knuckles",
+        "text": "\"Mighty war hulks festoon the skies,\" said MegaTech, and called the stage \"a white knuckle ride\"."
+      },
+      {
+        "title": "Steering",
+        "text": "It is the first level where big objects that cannot be destroyed must be steered around, says StrategyWiki."
+      }
+    ]
+  }
 }

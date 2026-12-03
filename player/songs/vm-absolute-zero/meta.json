@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Day 4: Absolute Zero / Day 15: Worldlink Center",
         "text": "Absolute Zero is Day 4 of Vectorman (BlueSky Software, 1995), a stage that ends with the boss Aurora Borealis, which is also the name of the northern lights. The same tune plays on Day 15, Worldlink Center."
       },

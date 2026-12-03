@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title Theme",
+        "text": "This is the title theme of the Mega Drive version of Ecco: The Tides of Time (Sega, 1994), made by the Hungarian studio Novotrade. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "A favorite",
+        "text": "The blog Gamer Reverie called this title theme its \"all-time favorite track from all of the games\" of the Ecco series."
+      },
+      {
+        "title": "Better than the first",
+        "text": "\"The soundtrack for this game is actually BETTER than the first,\" wrote Corey Adcock of Sega-16, who gave the Genesis version 9 out of 10."
+      }
+    ]
+  }
 }

@@ -45,5 +45,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Flying Battery Zone Act 2",
+        "text": "This is the music of Act 2 of Flying Battery in Sonic 3 & Knuckles (Sega, 1994). Its composer is not known."
+      },
+      {
+        "title": "A snowboard",
+        "text": "At the end of the zone Sonic breaks a door off the ship. The same door was meant to be the snowboard at the start of IceCap, says Sonic Retro."
+      },
+      {
+        "title": "In the credits",
+        "text": "This tune is one of the zone themes in the medley of the Sonic & Knuckles credits."
+      }
+    ]
+  }
 }

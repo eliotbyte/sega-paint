@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Lab",
+        "text": "The Lab is the music of the last level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"Snow in July?\", says a fan's track list, matched to the rip by order and length, Mr. Freeze is about to freeze Gotham. Jesper Kyd composed it."
+      },
+      {
+        "title": "Goth techno",
+        "text": "A friend of a Goomba Stomp writer summed up the score: \"Batman goes to a 90s goth techno club.\""
+      }
+    ]
+  }
 }

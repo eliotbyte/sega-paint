@@ -54,5 +54,21 @@
       "name": "Tom 5",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Go Ahead",
+        "text": "Go Ahead is the jingle of Ristar (Sega, 1995) for a cleared area, by Naofumi Hataya."
+      },
+      {
+        "title": "Altitude",
+        "text": "At the end of an area, Ristar swings from a Star Handle and flies off, says Sega Retro. The higher he goes, the bigger the bonus, up to 20,100 points."
+      }
+    ]
+  }
 }

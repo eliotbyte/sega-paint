@@ -41,6 +41,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Drowning",
         "text": "The drowning jingle of Sonic the Hedgehog 2 (Sega, 1992) warns the player that Sonic is about to run out of air under water. Sega Retro credits it to Yukifumi Makino, one of the game's sound assistants, who is known in the credits as \"Macky\"."
       },

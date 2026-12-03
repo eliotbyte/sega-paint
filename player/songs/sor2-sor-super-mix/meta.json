@@ -60,5 +60,25 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "SOR Super Mix",
+        "text": "S.O.R. Super Mix plays at the intro of Streets of Rage 2 (Sega, 1992) and again in Round 8, the last stage, according to Sega Retro. On the 1993 soundtrack album it is the longest track, at 5 minutes 47 seconds."
+      },
+      {
+        "title": "Hard-core techno",
+        "text": "Yuzo Koshiro himself described the music of Streets of Rage 2 as \"hard-core techno\", says Wikipedia. Critics have also heard house, breakbeat and trance in it."
+      },
+      {
+        "title": "A name on the title screen",
+        "text": "Wikipedia notes that Streets of Rage 2 is one of the first video games to show its composer's name, Yuzo Koshiro, on the title screen."
+      }
+    ]
+  }
 }

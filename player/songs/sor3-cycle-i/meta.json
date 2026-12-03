@@ -46,5 +46,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Cycle I",
+        "text": "Cycle I is the music of the second part of Stage 1 of Streets of Rage 3 (Sega, 1994), according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "A boat in Japan",
+        "text": "In the Japanese version of Streets of Rage 3, a fighter named Ash arrives by boat in Stage 1 and sends in his goons, says Sega Retro. In the West Ash was cut, and the boat brings Shiva instead."
+      }
+    ]
+  }
 }

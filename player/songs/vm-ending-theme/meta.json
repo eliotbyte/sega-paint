@@ -46,6 +46,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Ending Theme",
         "text": "The ending theme of Vectorman (BlueSky Software, 1995) is a short tune of about 33 seconds. The credits of the game can be seen after finishing it and in demo mode."
       },

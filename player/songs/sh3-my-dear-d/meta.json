@@ -68,5 +68,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "My Dear D",
+        "text": "My Dear D is the boss music of Round 3 of Shinobi III: Return of the Ninja Master (Sega, 1993). Sega Retro credits it to Morihiko Akiyama."
+      },
+      {
+        "title": "The thing in the sewer",
+        "text": "The boss of Round 3 of Shinobi III is the huge creature seen in the background of the sewer, says RQ87. Every hit makes a hand come down to flatten Joe, and in the end it screams and falls apart."
+      }
+    ]
+  }
 }

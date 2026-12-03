@@ -76,6 +76,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Snot a Problem",
         "text": "Snot a Problem is the level of Earthworm Jim (Shiny Entertainment, 1994) in which Jim has no weapons. Instead, he swings on a rope against Major Mucus, and he must ram him into the walls until his rope snaps. VGMPF credits the music to Keith Arem."
       },

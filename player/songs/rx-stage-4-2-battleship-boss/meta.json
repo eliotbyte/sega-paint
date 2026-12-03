@@ -55,5 +55,21 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 4-2 (Battleship - Boss)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the boss of Stage 4. Sega Retro describes that boss as a set of generators, not a battleship. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Guitars",
+        "text": "Noriyuki Iwadare made the sound effects of Ranger X, the developers said, with sounds not heard in other games and several guitar patches."
+      }
+    ]
+  }
 }

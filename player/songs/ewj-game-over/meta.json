@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Game Over",
         "text": "The game over jingle of Earthworm Jim (Shiny Entertainment, 1994) lasts only about four seconds. VGMPF lists its composer as unknown."
       },

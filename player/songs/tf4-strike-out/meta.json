@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Strike Out (Stage 4 Boss)",
+        "text": "Strike Out is the boss music of Stage 4 of Thunder Force IV (Technosoft, 1992), for Fomalhaut. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Red orbs",
+        "text": "Fomalhaut hides behind a shield of red orbs that cannot be destroyed, says StrategyWiki, \"a tad more difficult\" than the bosses before."
+      }
+    ]
+  }
 }

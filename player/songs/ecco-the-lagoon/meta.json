@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Lagoon",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called The Lagoon. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Stars that eat stone",
+        "text": "\"Songs of the sea sing of the stone eating stars that live in this place,\" says the game of the Lagoon. A dolphin there sings for her trapped pod."
+      }
+    ]
+  }
 }

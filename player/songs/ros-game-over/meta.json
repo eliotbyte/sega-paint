@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "This is the Game Over jingle of The Revenge of Shinobi (Sega, 1989), by Yuzo Koshiro. The game gives three continues."
+      },
+      {
+        "title": "Remastered",
+        "text": "Data Discs released the soundtrack on vinyl in 2017, and in 2021 a remaster made from Yuzo Koshiro's original PC-88 files, with one unused track added."
+      },
+      {
+        "title": "Another composer",
+        "text": "Shinobi III had a different composer. Yuzo Koshiro told Sega-16 that if Sega had a new concept, \"it was better to take the other composer.\""
+      }
+    ]
+  }
 }

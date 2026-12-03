@@ -66,5 +66,21 @@
       "name": "Perc 4",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Invincibility",
+        "text": "This is the music of the invincibility item in the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it."
+      },
+      {
+        "title": "Cut short",
+        "text": "Only a few seconds of it are heard in the game, says Sega Retro. The whole tune is longer."
+      }
+    ]
+  }
 }

@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Down Right Attack (Stage 9)",
+        "text": "Down Right Attack is the music of Stage 9 of Thunder Force IV (Technosoft, 1992). Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Fingers",
+        "text": "In the Wall level, says StrategyWiki, \"a strange thing with lots of fingers\" tries to pull the ceiling down. The sources disagree on whether Stage 9 is the Wall."
+      }
+    ]
+  }
 }

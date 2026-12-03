@@ -63,5 +63,21 @@
       "name": "Sample 5",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 3-2 (River - Boss)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the boss of Stage 3, fought on a lake, says Sega Retro. The boss is a giant one-eyed mutant with tentacles. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Reviews",
+        "text": "Mean Machines Sega gave Ranger X 92%, MegaTech and Sega Pro 94%, says Sega Retro."
+      }
+    ]
+  }
 }

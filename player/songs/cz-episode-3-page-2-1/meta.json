@@ -50,6 +50,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Episode 3, Page 2-1",
         "text": "Episode 3, Page 2-1 starts the final page of Comix Zone, in the Grave Shipyard. It's a slow song, about 80 beats a minute, and its drums use just two samples, a kick and a snare. In the shipyard, the aliens admit that they needed a new home, \"but our meteor attack failed!\""
       },

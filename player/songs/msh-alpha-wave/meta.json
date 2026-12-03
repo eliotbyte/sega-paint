@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Alpha Wave",
+        "text": "Alpha Wave is a tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Japanese?",
+        "text": "Late in development the producers asked for a more Japanese sound, says Wikipedia. A version with plucked Japanese instruments was tried, and Sakoda was told to go back to the original."
+      }
+    ]
+  }
 }

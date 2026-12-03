@@ -68,5 +68,29 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Angel Island Zone Act 2",
+        "text": "This is the music of Act 2 of Angel Island, the first zone of Sonic 3 & Knuckles (Sega, 1994). Its composer is not known."
+      },
+      {
+        "title": "San Francisco",
+        "text": "Angel Island is named after an island near San Francisco, where the American team of Sega Technical Institute worked, says Sonic Retro."
+      },
+      {
+        "title": "Surfing in",
+        "text": "Sonic was first meant to surf onto the island alone, without Tails or the Chaos Emeralds, says Sonic Retro. Code and graphics for it are still in the game, unused."
+      },
+      {
+        "title": "A bridge",
+        "text": "At the end of Act 2, Knuckles breaks a bridge, and Sonic and Tails fall into Hydrocity, says Sonic Retro."
+      }
+    ]
+  }
 }

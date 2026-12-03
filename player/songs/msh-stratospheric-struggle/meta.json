@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stratospheric Struggle",
+        "text": "Stratospheric Struggle is a tune in the sound test of M.U.S.H.A. (Compile, 1990). No source says where in the game it plays. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "A long ship",
+        "text": "Jason Wood of Sega-16 marveled at the battleship of stage six, ten screens long. He gave the game 10 out of 10."
+      }
+    ]
+  }
 }

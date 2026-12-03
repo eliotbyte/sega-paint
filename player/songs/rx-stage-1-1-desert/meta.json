@@ -63,5 +63,25 @@
       "name": "Sample 6",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Stage 1-1 (Desert)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the desert of Stage 1, where the Ranger X robot fights outside a citadel under heavy fire, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "The story",
+        "text": "The Rahuna, warriors from the fringe worlds, invade the Homeworld, says Sega Retro. Tribe Ranger answers with the armored exo-skeleton Ranger X."
+      },
+      {
+        "title": "Sunlight",
+        "text": "The special weapons of Ranger X run on a power bar that recharges only in bright light, says Sega Retro."
+      }
+    ]
+  }
 }

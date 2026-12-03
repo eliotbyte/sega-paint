@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/msh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Round Clear",
+        "text": "Round Clear is a nine-second jingle in the sound test of M.U.S.H.A. (Compile, 1990), named for clearing a round. Toshiaki Sakoda composed it, credited as Mr. Sakoda."
+      },
+      {
+        "title": "Seven rounds",
+        "text": "M.U.S.H.A. has seven rounds, says Sega Retro, three special weapons and six formations for the helper options."
+      }
+    ]
+  }
 }

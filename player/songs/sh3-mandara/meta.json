@@ -68,5 +68,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Mandara",
+        "text": "Mandara is the boss music of Rounds 1 and 6 of Shinobi III: Return of the Ninja Master (Sega, 1993), says the fan shrine RQ87. Sega Retro's table lists it as \"Boss 1\"."
+      },
+      {
+        "title": "The samurai with two swords",
+        "text": "The first boss of Shinobi III is a monster samurai with two swords and a spear who blocks shuriken, so the dash slice is the way to hurt him. He changes color as he takes damage, says RQ87."
+      },
+      {
+        "title": "Six doors",
+        "text": "The boss of Round 6 of Shinobi III is the Ninja Master, who comes in two, one of them only a shadow, and teleports between six doors, according to RQ87."
+      }
+    ]
+  }
 }

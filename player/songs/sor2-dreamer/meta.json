@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dreamer",
+        "text": "Dreamer plays in Round 3-1 of Streets of Rage 2 (Sega, 1992), at the start of the third stage. The 1993 soundtrack album lists it at 2 minutes 27 seconds."
+      },
+      {
+        "title": "Trance before trance",
+        "text": "Wikipedia sums up the Square Enix Music Online review of Dreamer as a \"dream-like\" track with electronica arpeggios, ethereal tones and elements of trance music. Arpeggios, chords played one note at a time very fast, let a single FM channel sound like several."
+      }
+    ]
+  }
 }

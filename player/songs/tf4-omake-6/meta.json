@@ -52,5 +52,21 @@
       "color": "#ff70c8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Omake 6",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Reviews",
+        "text": "Sega Retro counts 47 reviews of the game, averaging 89."
+      }
+    ]
+  }
 }

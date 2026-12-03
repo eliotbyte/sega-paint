@@ -32,5 +32,29 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Wilderness",
+        "text": "Wilderness is the music of Stage 1 of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip, and it became the main theme of the series. Album notes credit it to \"Y.T\". The stage ends with the Bad Brothers, two giants with hammers."
+      },
+      {
+        "title": "A chiptune anthem",
+        "text": "Chris Greening reviewed the music of Golden Axe for Square Enix Music Online. He found that the Mega Drive port loses much of the arcade's mood, but heard Wilderness as an authentic chiptune anthem."
+      },
+      {
+        "title": "Wasteland",
+        "text": "The Japanese title of Wilderness is Arano, \"wasteland\". On the 2008 album Golden Axe The Music, the arcade version runs over five minutes."
+      },
+      {
+        "title": "Conan",
+        "text": "Golden Axe was heavily inspired by the Conan the Barbarian films, says Sega Retro. It took about a year to make, by a team headed by Makoto Uchida, who had also led Altered Beast."
+      }
+    ]
+  }
 }

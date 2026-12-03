@@ -41,5 +41,25 @@
       "name": "Kick 1 A#4",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Tower",
+        "text": "Tower is the music of the towers of Rykros in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, The sound test credits Gaki Chan, Masaki Nakagaki; the wiki credits Izuho Numata."
+      },
+      {
+        "title": "Rings",
+        "text": "On Rykros the heroes climb towers and fight guardians for the Rings of the Stars, says the Phantasy Star Wiki."
+      },
+      {
+        "title": "Anger Tower",
+        "text": "In the Anger Tower an illusion of Alys attacks Chaz, says the Phantasy Star Wiki, made to feed his hatred."
+      }
+    ]
+  }
 }

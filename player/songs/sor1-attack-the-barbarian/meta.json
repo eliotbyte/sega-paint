@@ -64,5 +64,21 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Attack the Barbarian",
+        "text": "Attack the Barbarian is the boss music of Streets of Rage (Sega, 1991). Every round but the seventh ends with a boss, and the first one is Antonio, a fighter with a big boomerang, says Sega Retro."
+      },
+      {
+        "title": "Big bosses",
+        "text": "Electronic Gaming Monthly and Brian Costelloe of Mega Zone were both amazed by the size of the bosses in Streets of Rage, says Wikipedia. The bosses are the only enemies in the game with a visible life bar."
+      }
+    ]
+  }
 }

@@ -55,5 +55,21 @@
       "name": "Tom 2 A#4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Take Off! Landale",
+        "text": "Take Off! Landale is the music of flying through space in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan. The sound test spells the ship's name Landeel."
+      },
+      {
+        "title": "Alis",
+        "text": "The ship Landale is named after Alis Landale, says the Phantasy Star Wiki: the heroine of the first Phantasy Star, who saved the Algo system from Dark Falz."
+      }
+    ]
+  }
 }

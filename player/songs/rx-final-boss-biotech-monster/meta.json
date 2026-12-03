@@ -71,5 +71,21 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Final Boss (Biotech Monster)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the last fight, the Biotech Monster, says Sega Retro: a robed figure turns into a winged, fanged monster. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Building up",
+        "text": "RetroNews heard the music of Ranger X build toward the finale, and counted it among the best 16-bit music of its time."
+      }
+    ]
+  }
 }

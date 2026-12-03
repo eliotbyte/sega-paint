@@ -84,5 +84,25 @@
       "name": "Cymbal 2",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Epsilons-Ally",
+        "text": "Epsilons-Ally is the middle music of level 2 of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. A Japanese fan's track list hears it from stage 12 on. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A teddy bear",
+        "text": "A fan wiki ties the tune to the stage of a teddy bear ally, whom the giant lobster throws overboard from a speedboat."
+      },
+      {
+        "title": "On a par",
+        "text": "Sega-16 found the music on a par with Gunstar Heroes, and gave the game 9 out of 10."
+      }
+    ]
+  }
 }

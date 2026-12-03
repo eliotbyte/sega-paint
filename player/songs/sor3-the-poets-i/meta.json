@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Poets I",
+        "text": "The Poets I plays on the other Stage 7 of Streets of Rage 3 (Sega, 1994), the one players reach when they fail to save the chief of police, according to a Japanese fan wiki. There they must arrest his impostor at city hall. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "Programmed by hand",
+        "text": "Motohiro Kawashima told Red Bull Music Academy that he did not use the automatic composition tool for every track of Streets of Rage 3: \"For example, Poet, I programmed that one the normal way.\""
+      },
+      {
+        "title": "Danceable",
+        "text": "Don Kotowski of Video Game Music Online found The Poets I one of the most approachable tracks of the game, saying it \"tastefully combines the experimental elements of this soundtrack with danceable beats and motivating melodies\"."
+      }
+    ]
+  }
 }

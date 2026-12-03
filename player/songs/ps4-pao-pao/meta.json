@@ -60,5 +60,25 @@
       "name": "Kick 1 E5",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Pao-Pao!",
+        "text": "Pao-Pao! plays in Phantasy Star IV (Sega, 1993) in the back room of the Hunter's Guild, where three dancers perform, says the Phantasy Star Wiki, a fan wiki, It is a remix of Opa-Opa! from Fantasy Zone, arranged by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Fantasy Zone",
+        "text": "Opa-Opa! was written by Hiroshi Kawaguchi for Fantasy Zone, Sega's 1986 arcade shooter. He also wrote music for Space Harrier, After Burner and OutRun."
+      },
+      {
+        "title": "Same floor",
+        "text": "Izuho Numata asked to move to the same floor as the Phantasy Star IV team, she told Kotaku, and her boss agreed."
+      }
+    ]
+  }
 }

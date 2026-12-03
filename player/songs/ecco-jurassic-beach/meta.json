@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Jurassic Beach",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Jurassic Beach, the first level of the past. Scott Demers heard the music of the prehistoric level with a pattern that \"almost sounds like sea shells\". The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Cut content",
+        "text": "On Origin Beach a Pakicetus was to speak with Ecco, says a GameFAQs FAQ. \"The planned sequence was cut due to time restraints.\""
+      }
+    ]
+  }
 }

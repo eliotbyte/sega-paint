@@ -47,5 +47,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Percussion",
+        "text": "Percussion is the music of Stage 3 of Streets of Rage 3 (Sega, 1994), the construction site of District K, according to a Japanese fan wiki. Motohiro Kawashima composed it."
+      },
+      {
+        "title": "A Peter Gunn remix",
+        "text": "Don Kotowski of Video Game Music Online called Percussion \"the unusual Peter Gunn remix\", after the famous Henry Mancini theme."
+      },
+      {
+        "title": "Framed",
+        "text": "On the construction site of Streets of Rage 3, Axel has just been framed for the kidnapping of a general named Petrov, says Sega Retro, and the way out is to the top of the unfinished building."
+      }
+    ]
+  }
 }

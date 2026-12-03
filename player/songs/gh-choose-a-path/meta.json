@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/choose.png",
+        "caption": "Choose"
+      },
+      {
+        "title": "Choose a Path",
+        "text": "Choose a Path plays while the player picks a stage in Gunstar Heroes (Treasure, 1993). The first four stages, the Ancient Ruins, the Underground Mine, the Flying Battleship and Black's Dice Palace, can be played in any order. Norio Hanzawa composed it."
+      },
+      {
+        "title": "More health each time",
+        "text": "Each stage cleared in Gunstar Heroes adds 20 to the starting vitality, says Sega Retro, up to 220. So the order of the stages is a real choice."
+      },
+      {
+        "title": "Six people",
+        "text": "Gunstar Heroes was made by a core team of six, says Wikipedia: two programmers, two graphic artists and two sound people, Norio Hanzawa for music and Satoshi Murata for sound design."
+      }
+    ]
+  }
 }

@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Unknown (Sound Test 02)",
+        "text": "This four-second piece is number 2 in the sound test of the Mega Drive game Skeleton Krew (Core Design, 1995). Nobody has named it, and no source says where it plays."
+      },
+      {
+        "title": "The composer",
+        "text": "Nathan McCree is credited \"Music and SFX\" in the game. His first job at Core Design was a music sequencer for the Mega Drive, says Wikipedia."
+      }
+    ]
+  }
 }

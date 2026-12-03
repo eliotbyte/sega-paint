@@ -41,5 +41,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Death Egg Zone Act 2",
+        "text": "This is the music of Act 2 of the Death Egg in Sonic 3 & Knuckles (Sega, 1994). Its composer is not known."
+      },
+      {
+        "title": "Upside down",
+        "text": "Act 2 of the Death Egg turns gravity around. Without all the Chaos Emeralds, the game ends after its last boss, says Sonic Retro; with them, it goes on to the Doomsday Zone."
+      },
+      {
+        "title": "Sales",
+        "text": "Sonic 3 and Sonic & Knuckles together sold about 4 million copies, says Wikipedia."
+      }
+    ]
+  }
 }

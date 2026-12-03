@@ -67,5 +67,25 @@
       "name": "Tom 5",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ebony Force",
+        "text": "Ebony Force is the first opening theme of Ristar (Sega, 1995), before the title screen. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Two stories",
+        "text": "In the West, the tyrant Greedy has captured Ristar's father, says Sega Retro. In Japan the father is never mentioned: the Star Goddess Oruto creates Ristar."
+      },
+      {
+        "title": "Her first",
+        "text": "Ristar was Tomoko Sasaki's first game as lead composer, says Sega Retro. She later wrote \"Dreams Dreams\" for NiGHTS into Dreams."
+      }
+    ]
+  }
 }

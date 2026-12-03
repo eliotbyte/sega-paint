@@ -45,6 +45,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Stage Clear",
         "text": "The Stage Clear jingle of Vectorman (BlueSky Software, 1995) lasts about five seconds."
       },

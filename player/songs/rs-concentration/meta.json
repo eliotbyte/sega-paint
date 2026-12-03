@@ -52,5 +52,25 @@
       "name": "Kick 1",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Concentration",
+        "text": "Concentration plays before the boss fights of Ristar (Sega, 1995) and in Round 7-1, Castle Greedy, says Sega Retro. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "A mech",
+        "text": "In Castle Greedy, Inonis fights in a one-eyed mech, says Sega Retro, with a boomerang, turrets and a plasma cannon."
+      },
+      {
+        "title": "A falling bird",
+        "text": "Play this tune in the sound test, says Sega Retro, and the bird on the screen falls off."
+      }
+    ]
+  }
 }

@@ -31,6 +31,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/rr/race.png",
+        "caption": "Race"
+      },
+      {
         "title": "Highway Star",
         "text": "Highway Star opens Deep Purple's 1972 album Machine Head, and it's a song about a car, an easy pick for a racing game. In Rock n' Roll Racing on the Genesis, it's Tony Williams's conversion of Tim Follin's Super NES arrangement. It's the only one of the six with a long intro, about 29 seconds, and it keeps Jon Lord's organ part. With 3,710 notes, it has the most of any song in the game."
       },

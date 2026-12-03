@@ -67,5 +67,25 @@
       "name": "Sample 17",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Opening Theme",
+        "text": "This is the opening music of Ranger X (Sega, 1993), made by the studio Gau Entertainment and called Ex-Ranza in Japan. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Rock",
+        "text": "Yoshinobu Hiraiwa wanted lively action music with a darker, sometimes surreal edge, says the 1993 developer interview. Seeing the colors of the game led him to rock and progressive rock."
+      },
+      {
+        "title": "Working titles",
+        "text": "Before it was Ranger X, the game was called Transa Banker and Esparanza, says Sega Retro."
+      }
+    ]
+  }
 }

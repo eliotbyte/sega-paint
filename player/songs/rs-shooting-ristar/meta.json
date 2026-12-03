@@ -89,5 +89,29 @@
       "name": "Kick 5",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/flora.png",
+        "caption": "Flora"
+      },
+      {
+        "title": "Shooting Ristar",
+        "text": "Shooting Ristar is the music of Round 1-1 of Ristar (Sega, 1995), the jungle planet Flora. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Drums",
+        "text": "Tomoko Sasaki has called this tune especially important to her, says Sega Retro: it was the first song she made with drums."
+      },
+      {
+        "title": "No jumping on heads",
+        "text": "Ristar cannot defeat enemies by jumping on them, says Sega Retro. He grabs them with his stretching arms and headbutts them."
+      },
+      {
+        "title": "Sonic inside",
+        "text": "Ristar was built on the engine of Sonic the Hedgehog, says Sega Retro, music engine included."
+      }
+    ]
+  }
 }

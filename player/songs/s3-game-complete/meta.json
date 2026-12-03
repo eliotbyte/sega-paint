@@ -60,5 +60,21 @@
       "name": "Cymbal",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Complete",
+        "text": "This is the All Clear fanfare at the end of Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version by Howard Drossin. He confirmed in 2008 that Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Not all of it",
+        "text": "\"I wrote a lot music for Sonic 3 but I don't know how much of it got in,\" Howard Drossin said in 2008."
+      }
+    ]
+  }
 }

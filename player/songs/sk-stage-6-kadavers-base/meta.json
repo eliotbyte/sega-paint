@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 6 - Kadaver's Base",
+        "text": "This tune is named for the last level of the Mega Drive game Skeleton Krew (Core Design, 1995), Kadaver's Base. The Amiga version has no such level. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Two forms",
+        "text": "Kadaver fights twice, say VGJUNK and Super Adventures in Gaming: first as a wizard firing glowing balls, then as a cyborg frog with Gatling guns."
+      },
+      {
+        "title": "Saw blades",
+        "text": "VGJUNK called it the most interesting level to look at, with talon walls, saw blades and monsters with fused hands."
+      }
+    ]
+  }
 }

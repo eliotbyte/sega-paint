@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Unknown (Sound Test 12)",
+        "text": "This four-second loop is number 12 in the sound test of the Mega Drive game Skeleton Krew (Core Design, 1995). Nobody has named it, and no source says where it plays."
+      },
+      {
+        "title": "Reviews",
+        "text": "Mean Machines Sega gave the game 83% and Sega Magazine 82%, says Wikipedia. It never came out in Japan."
+      }
+    ]
+  }
 }

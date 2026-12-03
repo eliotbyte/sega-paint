@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Casino Night Zone",
         "text": "Casino Night Zone is the fourth level of Sonic the Hedgehog 2 (Sega, 1992). Its tune is one of the longer ones in the game, over two minutes in VGMPF's list."
       },

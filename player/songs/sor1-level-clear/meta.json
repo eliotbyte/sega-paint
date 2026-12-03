@@ -56,5 +56,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Level Clear",
+        "text": "This jingle plays when a round of Streets of Rage (Sega, 1991) is cleared. The 1991 soundtrack album calls it \"Round Clear\", and at 12 seconds it is one of the shortest tracks there."
+      },
+      {
+        "title": "Police in the background",
+        "text": "The working title of Streets of Rage was DSWAT, says Wikipedia, to tie it to Sega's earlier game ESWAT: City Under Siege. The police car that ends ESWAT on the Genesis is the same one that comes to the rescue in Streets of Rage."
+      }
+    ]
+  }
 }

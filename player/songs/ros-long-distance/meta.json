@@ -55,5 +55,25 @@
       "name": "Tom",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Long Distance",
+        "text": "Long Distance is the music of the story demo of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. Three years after Shinobi, the Zeed crime syndicate is back as Neo Zeed: it kills Joe Musashi's master and kidnaps his fiancee Naoko. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Missing from the album",
+        "text": "Long Distance is not on The Super Shinobi & Works, the 1989 album of the game's music. Data Discs put it second on its 2021 remaster."
+      },
+      {
+        "title": "Dance and Japan",
+        "text": "\"As far as the music for the game I wanted to meld dance music and traditional Japanese instruments,\" Yuzo Koshiro said in a 1999 interview with RocketBaby."
+      }
+    ]
+  }
 }

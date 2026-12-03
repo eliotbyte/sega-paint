@@ -41,5 +41,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Death Egg Zone Act 1",
+        "text": "This is the music of Act 1 of the Death Egg, the last zone of Sonic 3 & Knuckles (Sega, 1994). Its composer is not known. The US manual: \"Face bald, belligerent Robotnik in his whirling Death Egg!\""
+      },
+      {
+        "title": "Gravity",
+        "text": "\"When thinking of space, gravity controls come to mind, so that was the theme behind this stage,\" said Yuji Naka."
+      },
+      {
+        "title": "Red Eye",
+        "text": "Act 1 of the Death Egg ends with the boss Red Eye, says Sonic Retro."
+      }
+    ]
+  }
 }

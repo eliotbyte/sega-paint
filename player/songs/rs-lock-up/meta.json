@@ -85,5 +85,21 @@
       "name": "Tom 5",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Lock Up!!",
+        "text": "Lock Up!! is the music of Round 6-2 of Ristar (Sega, 1995), where crystals power teleporters between rooms of puzzles. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Inonis",
+        "text": "The boss Uranim is fed attacks by Greedy's right-hand man Inonis, says Sega Retro, and the trick is to make Inonis' claw hit Uranim."
+      }
+    ]
+  }
 }

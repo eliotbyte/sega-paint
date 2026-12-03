@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "With Treasure",
+        "text": "With Treasure is the jingle of the Treasure logo at the start of the Mega Drive game Alien Soldier (Treasure, 1995). Norio Hanzawa composed it."
+      },
+      {
+        "title": "Four at once",
+        "text": "After Gunstar Heroes, Treasure worked on four games at the same time, says Japanese Wikipedia: Dynamite Headdy, Light Crusader, a Yu Yu Hakusho game and Alien Soldier."
+      },
+      {
+        "title": "One man",
+        "text": "\"With Alien Soldier, I wanted to make an entire game by myself,\" programmer Hideyuki Suganami told shmuplations: \"all the programming, obviously, and just about all the graphics.\""
+      }
+    ]
+  }
 }

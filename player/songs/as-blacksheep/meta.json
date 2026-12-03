@@ -75,5 +75,25 @@
       "name": "Boom pitched 5",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Blacksheep",
+        "text": "Blacksheep is the music of the first big boss of the Mega Drive game Alien Soldier (Treasure, 1995), Xi-Tiger, at the end of level 1, says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Huge",
+        "text": "\"Some in particular, like Xi-Tiger, are huge,\" said DigitPress of the bosses, as quoted by Racketboy."
+      },
+      {
+        "title": "A wolf",
+        "text": "Xi-Tiger turns into a huge clawed wolf, says Bogleech."
+      }
+    ]
+  }
 }

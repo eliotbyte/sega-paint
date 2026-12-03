@@ -67,5 +67,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 2-2 (Military Complex)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the second half of Stage 2, a hangar with runways in the background, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Eos",
+        "text": "Ranger X is helped by two support craft, says Sega Retro: the motorbike Indra, and Eos, a flying craft it can stand on."
+      }
+    ]
+  }
 }

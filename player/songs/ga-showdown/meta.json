@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Showdown",
+        "text": "Showdown is the music of Stage 8 of the Mega Drive Golden Axe (Sega, 1989), the fight with Death Bringer, say the notes of the soundtrack rip. It is not on the arcade game's music list: the stage was made for the Mega Drive. Album notes credit it to \"Y.T\"."
+      },
+      {
+        "title": "The real final boss",
+        "text": "Death Bringer is Death Adder's mentor and the true final boss of the Mega Drive version, says Wikipedia. Sega Retro calls him a recolored Death Adder."
+      },
+      {
+        "title": "Endless magic",
+        "text": "StrategyWiki calls Death Bringer \"by far the most difficult boss in the game\". He casts magic with every normal attack and never runs out."
+      }
+    ]
+  }
 }

@@ -51,5 +51,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 2-1 (Cave)",
+        "text": "This tune of Ranger X (Sega, 1993) is named for the cave of Stage 2, with waterfalls and shallow lakes, says Sega Retro. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Let the light in",
+        "text": "In the cave, shooting the rocks of the ceiling lets sunlight in, says Sega Retro, so Ranger X can recharge."
+      }
+    ]
+  }
 }

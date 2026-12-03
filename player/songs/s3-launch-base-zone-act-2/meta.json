@@ -92,5 +92,25 @@
       "name": "Snare 6",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Launch Base Zone Act 2",
+        "text": "This is the music of Act 2 of Launch Base in Sonic 3 & Knuckles (Sega, 1994). No one is credited for it."
+      },
+      {
+        "title": "Midpoint",
+        "text": "\"This is the place where you can see the construction site where Eggman is rebuilding the Death Egg,\" said Takashi Iizuka. \"This is the climax at the midpoint of the story.\""
+      },
+      {
+        "title": "Michael Jackson",
+        "text": "Roger Hector of Sega Technical Institute said Michael Jackson's work was dropped after his scandals. Howard Drossin said Jackson \"ended up with NO involvement\". His collaborators say their music stayed. Sega has never confirmed it."
+      }
+    ]
+  }
 }

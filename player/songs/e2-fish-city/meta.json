@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Fish City",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after Fish City, a level of the epilogue after Atlantis, says Sega Retro. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "The ending",
+        "text": "At the end, says Wikipedia, the Vortex Queen reaches the time machine first and is sent to prehistoric times. Ecco keeps the machine and vanishes into an unknown era."
+      },
+      {
+        "title": "As good",
+        "text": "Clarke Gibson of Sega-16, reviewing the Sega CD version, still said that \"the 16-bit cart music is also superb, and as good in its own right.\""
+      }
+    ]
+  }
 }

@@ -106,5 +106,25 @@
       "name": "Sample 14",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Contra Overdrive",
+        "text": "Contra Overdrive is the music of the Junk Yard stage of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki. Every path through the game passes it."
+      },
+      {
+        "title": "A hacker",
+        "text": "In the junkyard the Hard Corps go after the hacker Noiman Cascade, says StrategyWiki."
+      },
+      {
+        "title": "An arena",
+        "text": "A hidden alien in the junkyard offers a trip to a battle arena, says Sega Retro. Say yes, and the stage is skipped for a secret colosseum."
+      }
+    ]
+  }
 }

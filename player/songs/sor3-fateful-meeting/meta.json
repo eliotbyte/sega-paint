@@ -17,5 +17,21 @@
       "color": "#a06bff"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Fateful Meeting",
+        "text": "Fateful Meeting is a tune by Yuzo Koshiro in Streets of Rage 3 (Sega, 1994). OC ReMix lists it as dialogue music, for the talks between the fights, but no source says which scene it belongs to."
+      },
+      {
+        "title": "A story with dialogue",
+        "text": "Streets of Rage 3 added more story to the series, with dialogue, cutscenes and longer levels, says Wikipedia. The plot even hides an impostor among the characters."
+      }
+    ]
+  }
 }

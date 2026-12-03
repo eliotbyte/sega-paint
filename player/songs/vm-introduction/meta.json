@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/story.png",
+        "caption": "Story"
+      },
+      {
         "title": "Introduction",
         "text": "The introduction of Vectorman (BlueSky Software, 1995) has a tune of its own, about two minutes long. The story that it introduces begins in 2049, when humans have left a polluted Earth and the machines called Orbots clean up after them."
       },

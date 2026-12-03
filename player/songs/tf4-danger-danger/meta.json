@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Danger!! Danger!! (Stage 2B)",
+        "text": "Danger!! Danger!! is the music of the second half of Stage 2 of Thunder Force IV (Technosoft, 1992), Ruin. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Hell Arm",
+        "text": "The boss Hell Arm charges in firing energy balls from its claws, says StrategyWiki."
+      }
+    ]
+  }
 }

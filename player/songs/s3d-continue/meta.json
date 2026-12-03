@@ -56,5 +56,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Continue",
+        "text": "This short tune is called Continue in the rips of the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it, and Masaru Setsumaru arranged it. The game's sound test number for it is not known."
+      },
+      {
+        "title": "An error screen",
+        "text": "Any crash of the game sends the player to a secret level select, says Sega Retro: \"the only known commercial Mega Drive game to actively reward the player for finding or creating errors\"."
+      }
+    ]
+  }
 }

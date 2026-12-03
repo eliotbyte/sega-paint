@@ -37,5 +37,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Kama de Coco",
+        "text": "Kama de Coco is in Streets of Rage 3 (Sega, 1994), but Western players never hear it. A Japanese fan wiki says it plays in the fight with Ash, the middle boss of Stage 1 in Bare Knuckle III, a character the Western versions cut. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Cut from the West",
+        "text": "Sega Retro says the middle boss Ash \"was removed due to his perceived homosexuality\" from Streets of Rage 3 outside Japan. Even the Genesis Mini 2 of 2022 left his section out of its Japanese version, says Wikipedia."
+      },
+      {
+        "title": "Spelled as one word",
+        "text": "The 1994 soundtrack CD and the 2017 vinyl both write the title as KAMADECOCO. On the CD it lasts just over a minute."
+      }
+    ]
+  }
 }

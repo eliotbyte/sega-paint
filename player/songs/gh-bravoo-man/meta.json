@@ -72,5 +72,25 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Bravoo Man",
+        "text": "This is the mid-boss music of Stage 1 of Gunstar Heroes (Treasure, 1993), the fight with Bravoo Man. He and Papaya Dance are the two mid-bosses of the Ancient Ruins. Norio Hanzawa composed it."
+      },
+      {
+        "title": "A lifeless fighter",
+        "text": "On the OC ReMix tribute album to Gunstar Heroes, the remix of this tune is called \"Technology's Spiritless Puppet\", after Bravoo Man's lifeless way of fighting."
+      },
+      {
+        "title": "Hanzawa before Treasure",
+        "text": "Norio Hanzawa joined Konami around 1989, says VGMPF, and wrote arcade music there, including Quarth and Punk Shot. In 1992 he left for Treasure."
+      }
+    ]
+  }
 }

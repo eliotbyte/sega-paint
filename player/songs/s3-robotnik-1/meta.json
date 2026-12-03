@@ -41,5 +41,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Robotnik 1",
+        "text": "This is the music of the mid-act bosses of Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version. Its composer is not known."
+      },
+      {
+        "title": "Mini-bosses",
+        "text": "Every zone of Sonic 3 has its mini-boss, says Sonic Retro: the Fire Breath, Big Shaker, Tunnelbot and more."
+      },
+      {
+        "title": "Mixed up",
+        "text": "If the drowning music cuts into the boss music of Sonic 3, the Sonic & Knuckles boss tune plays after it, a bug noted by Sonic Retro."
+      }
+    ]
+  }
 }

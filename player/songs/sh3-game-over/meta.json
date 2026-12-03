@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "The Game Over music of Shinobi III: Return of the Ninja Master (Sega, 1993) is the last track of the game's 2015 vinyl album, released by Data Discs in the UK."
+      },
+      {
+        "title": "A game made twice",
+        "text": "Shinobi III was announced for 1992 under the code name HANZO, after the ninja Hattori Hanzo. It was then delayed by more than half a year and \"effectively redesigned from scratch\", says Sega Retro, which is why magazines previewed a version that never came out."
+      }
+    ]
+  }
 }

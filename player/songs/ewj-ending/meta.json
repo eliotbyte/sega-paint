@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Ending",
         "text": "The ending of Earthworm Jim (Shiny Entertainment, 1994) plays after Jim has defeated the Queen and met her twin sister, Princess Whats-Her-Name. Sega Retro calls the ending bitter-sweet, with one final surprise. VGMPF lists the music at one minute."
       },

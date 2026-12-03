@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Danger Zone (Stage 10)",
+        "text": "The Danger Zone is the music of Stage 10 of Thunder Force IV (Technosoft, 1992), Versus, the last stage. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Back again",
+        "text": "The robot that ran away in Stage 5 comes back, says StrategyWiki, with lasers from its knees and head. Then comes the last boss, Faust."
+      }
+    ]
+  }
 }

@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Day 3: Tidal Surge / Day 12: Nightscape / Bonus Round",
         "text": "Tidal Surge is Day 3 of Vectorman (BlueSky Software, 1995). The same tune plays on Day 12, Nightscape, and in the bonus round."
       },

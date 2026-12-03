@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Metal Squad (Stage 8)",
+        "text": "Metal Squad is the music of Stage 8 of Thunder Force IV (Technosoft, 1992). Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Mini-bosses",
+        "text": "StrategyWiki calls the level with spiders \"a tough level, as it is almost entirely mini-bosses\". The sources disagree on whether Stage 8 is that level or the Wall."
+      },
+      {
+        "title": "Two loops",
+        "text": "The 2021 soundtrack CD has a version of Metal Squad that plays twice through."
+      }
+    ]
+  }
 }

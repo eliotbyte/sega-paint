@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Final Take a Chance (Stage 5 - Ellis)",
+        "text": "Final Take a Chance is the music of Ellis, an ice planet of Thunder Force III (Technosoft, 1990), listed as Stage 5 on the 2020 album. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Icicles",
+        "text": "Ellis first scrolls down at an angle, then straight up, says the Thunder Force Wiki, under falling icicles. Its boss is the Mobile Fort."
+      },
+      {
+        "title": "Cerberus",
+        "text": "With all five planets cleared, the Styx can reach Cerberus, the defense system of ORN, says Sega Retro, and then the ORN base."
+      }
+    ]
+  }
 }

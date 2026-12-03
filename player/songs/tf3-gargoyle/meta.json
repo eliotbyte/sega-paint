@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Gargoyle (Stage 1 Boss)",
+        "text": "Gargoyle is the boss music of Hydra in Thunder Force III (Technosoft, 1990), for the fight with the Gargoyle. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "A living boss",
+        "text": "Unlike most Thunder Force bosses, Gargoyle is a creature more than a machine, says the Thunder Force Wiki: a reptile cyborg that walks, jumps and breathes fire. Its weak spot is its stomach."
+      },
+      {
+        "title": "Again and again",
+        "text": "The Gargoyle came back as Gargoyle Diver in Thunder Force IV and Gargoyle Perfect in Thunder Force VI, says the Thunder Force Wiki."
+      }
+    ]
+  }
 }

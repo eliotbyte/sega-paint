@@ -58,5 +58,21 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage Clear",
+        "text": "This is the stage clear jingle of Contra: Hard Corps (Konami, 1994), only about three seconds long."
+      },
+      {
+        "title": "Three hits",
+        "text": "The Japanese Contra: Hard Corps gives a life bar of three hits and unlimited continues, says Sega Retro. The American version kills in one hit."
+      }
+    ]
+  }
 }

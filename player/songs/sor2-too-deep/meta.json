@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Too Deep",
+        "text": "Too Deep is the music of Round 4-2 in Streets of Rage 2 (Sega, 1992), the second half of the fourth stage. It runs 3 minutes 56 seconds on the 1993 soundtrack album."
+      },
+      {
+        "title": "A ringing phone",
+        "text": "Mustin's review of the soundtrack on Square Enix Music Online, as Wikipedia reports it, called Too Deep an ambient track, though with sound effects that \"sound like a ringing phone\"."
+      }
+    ]
+  }
 }

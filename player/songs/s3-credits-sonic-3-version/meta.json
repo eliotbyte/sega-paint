@@ -64,5 +64,29 @@
       "name": "Perc 12",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Credits (Sonic 3 Version)",
+        "text": "This is the credits music of Sonic 3 in Sonic 3 & Knuckles (Sega, 1994). Sega Retro credits Brad Buxer, Michael Jackson's musical director, who worked on the game's music with his team."
+      },
+      {
+        "title": "Stranger in Moscow",
+        "text": "This tune became the basis of Michael Jackson's \"Stranger in Moscow\", says Sonic Retro, with Brad Buxer uncredited."
+      },
+      {
+        "title": "41 cues",
+        "text": "Brad Buxer's team recorded 41 cues for Sonic 3 in Los Angeles, says Sonic Retro. Buxer says Michael Jackson worked on only one of them."
+      },
+      {
+        "title": "The credits",
+        "text": "The Sonic 3 credits list \"Music Composers: Brad Buxer, Bobby Brooks, Darryl Ross, Geoff Grace, Doug Grigsby III, Scirocco\"."
+      }
+    ]
+  }
 }

@@ -72,6 +72,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Episode 2, Page 1-1",
         "text": "Episode 2, Page 1-1 opens \"Welcome to the Temple,\" the second episode of Comix Zone, in the snowy Himalayas. \"What's this, the Rockies?\" Sketch Turner asks. General Alissa Cyan radios that a village here has been lost to the mutants, and she suspects Mortus has a secret training ground nearby."
       },

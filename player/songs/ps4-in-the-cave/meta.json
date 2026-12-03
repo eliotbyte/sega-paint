@@ -60,5 +60,25 @@
       "name": "Crash 1 E4 rev",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "In the Cave",
+        "text": "In the Cave is the music of basements, tunnels and caves in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "First dungeon",
+        "text": "The first dungeon of Phantasy Star IV is the basement of Piata Academy, full of monsters and breeding capsules, says Sega Retro."
+      },
+      {
+        "title": "No 3D",
+        "text": "Pseudo-3D dungeons like those of the first Phantasy Star were planned and dropped, says Sega Retro: Rieko Kodama said they would take up far too much memory."
+      }
+    ]
+  }
 }

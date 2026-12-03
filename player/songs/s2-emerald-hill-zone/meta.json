@@ -68,6 +68,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/emerald-hill.png",
+        "caption": "Emerald Hill"
+      },
+      {
         "title": "Emerald Hill Zone",
         "text": "Emerald Hill Zone is the first level of Sonic the Hedgehog 2 (Sega, 1992), and the tune that opens the game for most players. Masato Nakamura, who composed it, said in an interview with Sega that the sequel \"happened while recording our fourth album in London\" with his band Dreams Come True."
       },

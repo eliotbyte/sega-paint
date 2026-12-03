@@ -56,5 +56,21 @@
       "name": "Perc 1 D5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Organic Beat",
+        "text": "Organic Beat plays in Phantasy Star IV (Sega, 1993) in places touched by the evil Dark Force, such as Zio's Fort and the Garuberk Tower, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "A fort on top",
+        "text": "Zio built his fort on top of Nurvus, the system that runs Motavia's climate, says the Phantasy Star Wiki, and held the android Demi on its top floor."
+      }
+    ]
+  }
 }

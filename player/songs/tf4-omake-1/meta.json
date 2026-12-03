@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Omake 1",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "Ten",
+        "text": "The game hides ten bonus tunes. The 2021 CD gives them a disc of their own, with an arrangement from Thunder Force AC."
+      }
+    ]
+  }
 }

@@ -46,5 +46,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "The Game Over music of Streets of Rage 2 (Sega, 1992) is number 23 in the game's table of music on Sega Retro."
+      },
+      {
+        "title": "Voices from friends",
+        "text": "The voices of Streets of Rage 2 were recorded at Ancient's headquarters, an old house at the time. Ayano Koshiro said she called her friends and \"some girls I knew\" and had them yell out Blaze's lines."
+      }
+    ]
+  }
 }

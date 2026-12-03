@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Battle Field",
+        "text": "Battle Field is the music of Stage 5 of the Mega Drive Golden Axe (Sega, 1989) and of boss fights, say the notes of the soundtrack rip. Album notes credit it to \"Y.T\". In Stage 5, Eagle's Head, the heroes ride in on the giant eagle."
+      },
+      {
+        "title": "Off the bridge",
+        "text": "On Eagle's Head the heroes can ram skeletons off a bridge, says StrategyWiki, and then face two Colonel Bitters before the castle."
+      },
+      {
+        "title": "A highlight",
+        "text": "Chris Greening named Battle Field among the highlights of the arcade soundtrack of Golden Axe, which he called \"way ahead of its time\"."
+      }
+    ]
+  }
 }

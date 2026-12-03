@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Wave 131",
+        "text": "Wave 131 plays in Round 6-1 of Streets of Rage 2 (Sega, 1992), the first half of the sixth stage. The 1993 soundtrack album lists it at 3 minutes 14 seconds."
+      },
+      {
+        "title": "Bigger fighters",
+        "text": "Ayano Koshiro said the sprites in Streets of Rage 2 got bigger than in the first game, so the team wanted the fighters to have more varied attacks and movements. Adding new characters, she said, was simply the quickest way to get there."
+      }
+    ]
+  }
 }

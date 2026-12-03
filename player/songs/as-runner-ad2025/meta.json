@@ -80,5 +80,25 @@
       "name": "Perc pitched 1",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/stage-1.png",
+        "caption": "Stage 1"
+      },
+      {
+        "title": "Runner AD2025",
+        "text": "Runner AD2025 is the music of the first level of the Mega Drive game Alien Soldier (Treasure, 1995), stages 1 to 7, says the 1995 soundtrack CD. It is the first track of the CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Boss test",
+        "text": "\"Alien Soldier is one long boss test,\" said Mean Machines Sega. The game has 25 stages and 26 bosses, says Wikipedia."
+      },
+      {
+        "title": "Mechapede",
+        "text": "Among the first bosses is Mechapede, a robot worm that spits bouncing balls of energy, says Bogleech."
+      }
+    ]
+  }
 }

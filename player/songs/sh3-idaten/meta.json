@@ -68,5 +68,25 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Idaten",
+        "text": "Idaten is the music of Round 2-1 of Shinobi III: Return of the Ninja Master (Sega, 1993), which starts with Joe on horseback. The horse can jump high but Joe cannot somersault from it, says RQ87. Sega Retro credits the tune to Hirofumi Murasaki."
+      },
+      {
+        "title": "A burning forest",
+        "text": "RQ87 hears Idaten again in Round 5-1 of Shinobi III, a burning forest full of mines and canisters marked \"DANGER\"."
+      },
+      {
+        "title": "On horse and surfboard",
+        "text": "Game Developer's Ron Alpert singled out the two stages where Joe rides, on a horse and on a surfboard, as a highlight of Shinobi III, which he said might be the best Shinobi game."
+      }
+    ]
+  }
 }

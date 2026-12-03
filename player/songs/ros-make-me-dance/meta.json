@@ -54,5 +54,25 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Make Me Dance",
+        "text": "Make Me Dance is the music of Round 2-2 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. In Tokyo it leads to a blinding disco, where the boss is the Shadow Dancer. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Arranged",
+        "text": "The 1989 album The Super Shinobi & Works has Make Me Dance twice: the game's version, about two minutes long, and an arrangement of almost three minutes."
+      },
+      {
+        "title": "Batman?",
+        "text": "Yuzo Koshiro admitted to Red Bull Music Academy that the score has \"some embarrassing parts here and there, like a track similar to Prince's Batman song\". He did not say which track."
+      }
+    ]
+  }
 }

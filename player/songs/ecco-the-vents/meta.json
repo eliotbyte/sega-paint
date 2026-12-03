@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Vents",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called The Vents. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Warm currents",
+        "text": "In the Vents, giant cracks in the ocean floor blow warm water upward. Ecco can push a rock down a pit and swim behind it, says a GameFAQs walkthrough."
+      }
+    ]
+  }
 }

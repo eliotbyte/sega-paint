@@ -56,5 +56,29 @@
       "name": "Perc 1 C#5",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Laughter",
+        "text": "Laughter is the battle music of Phantasy Star IV (Sega, 1993) for the fights with Zio and with Lashiec, and for no one else, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Wiped out",
+        "text": "\"My god will not tolerate any life forms in Algo! Everything must be wiped out,\" says Zio in Phantasy Star IV."
+      },
+      {
+        "title": "Lashiec",
+        "text": "Lashiec, the king beaten in the first Phantasy Star, comes back in his floating Air Castle, says the Phantasy Star Wiki, after waiting two thousand years for revenge."
+      },
+      {
+        "title": "Bass",
+        "text": "Retro XP hears the Zio battle theme as harrowing and full of bass, heavier for Alys's death at his hands."
+      }
+    ]
+  }
 }

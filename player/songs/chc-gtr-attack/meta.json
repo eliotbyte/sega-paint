@@ -86,5 +86,21 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "GTR Attack!",
+        "text": "GTR Attack! is boss music of Contra: Hard Corps (Konami, 1994) and the music of the second half of the Missile stage, according to a Japanese fan wiki. Konami's album calls it final boss music."
+      },
+      {
+        "title": "Techno",
+        "text": "HonestGamers called the music \"hardcore synth, bordering on techno, and never ever letting up.\""
+      }
+    ]
+  }
 }

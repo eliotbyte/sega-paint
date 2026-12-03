@@ -58,5 +58,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Inner Darkside",
+        "text": "Inner Darkside is the music of Round 3-1 of Shinobi III: Return of the Ninja Master (Sega, 1993). The round is called Body Weapon, and it starts in Neo Zeed's secret laboratory of biological weapons, with test tubes, slime baths and conveyor belts."
+      },
+      {
+        "title": "What lives in the lab",
+        "text": "The enemies of the laboratory in Shinobi III are winged insects that home in on Joe, slime mutants with bouncing shots and small pink creatures from the test tubes, says RQ87."
+      }
+    ]
+  }
 }

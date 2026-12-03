@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Promising Future 2",
+        "text": "The Promising Future 2 plays in Phantasy Star IV (Sega, 1993) as Chaz says his last goodbyes on Motavia and meets Rika again, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Rika stays",
+        "text": "Rika, who had wanted to stay on Dezolis, decides to live with Chaz, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }

@@ -22,5 +22,25 @@
       "color": "#5a7bff"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "After the Good Fight (Game Over)",
+        "text": "After the Good Fight is the Game Over music of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Bach",
+        "text": "Michiru Yamane told Game Developer that her thesis \"was based on the music of Bach\". She joined Konami in 1988."
+      },
+      {
+        "title": "Nine lives",
+        "text": "A code gives nine lives and free continues, says Sega Retro."
+      }
+    ]
+  }
 }

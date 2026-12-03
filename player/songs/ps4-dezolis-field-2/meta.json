@@ -41,5 +41,21 @@
       "name": "Cymbal 1 A#4",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Dezolis Field 2",
+        "text": "Dezolis Field 2 is the music of the overworld of Dezolis in Phantasy Star IV (Sega, 1993) after the Garuberk Tower falls and the storm ends, says the Phantasy Star Wiki, a fan wiki, It was composed by Masaki Nakagaki, credited as Gaki Chan."
+      },
+      {
+        "title": "Rebuilding",
+        "text": "With the tower gone, the zombie plague ends, says the Phantasy Star Wiki, and the people of Reshel begin to rebuild their town."
+      }
+    ]
+  }
 }

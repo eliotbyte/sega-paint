@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Prayer of a Tragic Queen (Stage 5)",
+        "text": "The Prayer of a Tragic Queen is the music of Stage 5 of Castlevania: Bloodlines (Konami, 1994), the Palace of Versailles, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Blood",
+        "text": "In the palace gardens, roses confuse the controls, says castlevaniadungeon.net, chandeliers fall, and a fountain turns to blood and spawns skeletons."
+      },
+      {
+        "title": "Censored",
+        "text": "The European version, Castlevania: The New Generation, was heavily censored, says Sega Retro, though the American one kept its blood."
+      }
+    ]
+  }
 }

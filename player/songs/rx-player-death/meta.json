@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rx/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Player Death",
+        "text": "This short jingle of Ranger X (Sega, 1993) plays when Ranger X is destroyed. Yoshinobu Hiraiwa composed it."
+      },
+      {
+        "title": "Indra",
+        "text": "If the motorbike Indra is destroyed while Ranger X rides it, says Sega Retro, Ranger X is destroyed too."
+      }
+    ]
+  }
 }

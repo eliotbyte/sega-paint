@@ -45,5 +45,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Flying Battery Zone Act 1",
+        "text": "This is the music of Act 1 of Flying Battery in Sonic 3 & Knuckles (Sega, 1994), Eggman's flying warship. Its composer is not known. Sonic 3 alone never plays it: the zone was moved to Sonic & Knuckles."
+      },
+      {
+        "title": "Moved",
+        "text": "Flying Battery was planned for Sonic 3, between Carnival Night and IceCap, says Sonic Retro. It was moved so each game would have six zones."
+      },
+      {
+        "title": "Distinctive",
+        "text": "\"This zone has particularly distinctive music, doesn't it,\" said Takashi Iizuka. The tune uses no PSG channels, says Sonic Retro."
+      }
+    ]
+  }
 }

@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Good Ending",
+        "text": "This is the music of the good ending of Streets of Rage 3 (Sega, 1994), by Yuzo Koshiro. Max, the wrestler from Streets of Rage 2, appears only here, says Wikipedia."
+      },
+      {
+        "title": "Jazz at the end",
+        "text": "Don Kotowski of Video Game Music Online, who did not like much of the soundtrack, praised \"the uplifting jazzy ending theme\" of Streets of Rage 3."
+      },
+      {
+        "title": "Ahead of its time",
+        "text": "When Streets of Rage 3 came out, Mean Machines called its music \"terrible\". In 2018 John Twells of Fact called it Yuzo Koshiro and Motohiro Kawashima's \"crowning achievement\", says Wikipedia."
+      }
+    ]
+  }
 }

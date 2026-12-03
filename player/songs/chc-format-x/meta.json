@@ -74,5 +74,21 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Format X",
+        "text": "Format X is the music of the Trap stage of Contra: Hard Corps (Konami, 1994), and of a mid-boss on the Space Station, according to a Japanese fan wiki. Konami's album calls it final boss music."
+      },
+      {
+        "title": "A trap",
+        "text": "In the Trap stage, Colonel Bahamut catches the Hard Corps, says StrategyWiki. From there the story splits into four paths."
+      }
+    ]
+  }
 }

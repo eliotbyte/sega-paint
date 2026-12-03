@@ -60,5 +60,25 @@
       "name": "Snare 1 D5",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Meet Them Head-On!",
+        "text": "Meet Them Head-On! is the battle music of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "A highlight",
+        "text": "Retro XP calls the battle theme fast, intense and driven by drums, a highlight of the soundtrack, which turns more worried in long fights before it loops."
+      },
+      {
+        "title": "Macros",
+        "text": "Battles in Phantasy Star IV are turn-based, against up to four foes. The player can program macros, combinations of moves to use with one button, says Sega Retro."
+      }
+    ]
+  }
 }

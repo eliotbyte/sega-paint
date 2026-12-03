@@ -92,5 +92,25 @@
       "name": "Snare 6",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Launch Base Zone Act 1",
+        "text": "This is the music of Act 1 of Launch Base, the last zone of Sonic 3, in Sonic 3 & Knuckles (Sega, 1994). No one is credited for it. Sonic Retro thinks it may come from Michael Jackson's team, since Sonic Origins replaced it."
+      },
+      {
+        "title": "Go",
+        "text": "The tune uses Run-D.M.C. saying \"Go\" from \"Peter Piper\", says Sonic Retro."
+      },
+      {
+        "title": "The last chance",
+        "text": "The US manual of Sonic 3: \"You're getting close to where Dr. Robotnik is repairing his Death Egg ship. This is your last chance to stop the Doc's evil scheme.\""
+      }
+    ]
+  }
 }

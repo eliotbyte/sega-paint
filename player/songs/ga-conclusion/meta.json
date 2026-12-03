@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Conclusion",
+        "text": "Conclusion plays when the King and his daughter are saved in the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. Its Japanese title, Shuuketsu, means the same."
+      },
+      {
+        "title": "A greater evil",
+        "text": "In the arcade game, the royals thank the heroes after Death Adder and the game is over, says StrategyWiki. At home, they warn that Death Adder may have served a greater evil, and the heroes go on through the big doors."
+      },
+      {
+        "title": "A glitch",
+        "text": "The first Mega Drive release of Golden Axe shows garbage instead of the spinning axe after the final boss, says Sega Retro. A later revision fixed it."
+      }
+    ]
+  }
 }

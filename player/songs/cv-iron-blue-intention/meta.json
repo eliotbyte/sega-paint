@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Iron-Blue Intention (Stage 4)",
+        "text": "Iron-Blue Intention is the music of Stage 4 of Castlevania: Bloodlines (Konami, 1994), the munitions factory in Germany, says the Castlevania Wiki, a fan wiki,"
+      },
+      {
+        "title": "Readers' traps",
+        "text": "Trap ideas sent in by readers of Mega Drive Fan were built into the factory stage, says Sega Retro."
+      },
+      {
+        "title": "Eric's theme",
+        "text": "Iron-Blue Intention became Eric Lecarde's theme in Castlevania Judgment, says the Castlevania Wiki, and came back in Portrait of Ruin."
+      }
+    ]
+  }
 }

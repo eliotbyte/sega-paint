@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 4 - Mars",
+        "text": "This tune is named for the fourth level of the Mega Drive game Skeleton Krew (Core Design, 1995), Mars: an open volcanic wasteland after cramped corridors. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "Steam pipes",
+        "text": "Blue pyramids fire rings of bullets with a gap in them, says Super Adventures in Gaming, and steam pipes kill at once when crossed at the wrong time."
+      },
+      {
+        "title": "Robot frogs",
+        "text": "Hardcore Gaming 101 lists lava rivers, giant crystals, steam pipes and robotic frogs."
+      }
+    ]
+  }
 }

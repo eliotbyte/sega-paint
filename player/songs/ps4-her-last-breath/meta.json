@@ -42,5 +42,29 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Her Last Breath",
+        "text": "Her Last Breath plays in Phantasy Star IV (Sega, 1993) at the deathbed and funeral of Alys, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "A shield",
+        "text": "Alys took a wave of Zio's dark energy that was meant for Chaz. The AV Club's Marc Normandin said she \"jumped in front of to save her young partner, Chaz.\""
+      },
+      {
+        "title": "Storyboards",
+        "text": "Izuho Numata wrote many story tunes before the graphics existed, she told Kotaku: \"I looked at the storyboards over and over again, imagined the scenes, and composed.\""
+      },
+      {
+        "title": "Not too much",
+        "text": "For dramatic scenes, Izuho Numata told Kotaku, she tried not to be too dramatic: the script matters more than the music."
+      }
+    ]
+  }
 }

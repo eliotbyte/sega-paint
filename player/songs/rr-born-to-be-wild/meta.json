@@ -31,6 +31,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/rr/race.png",
+        "caption": "Race"
+      },
+      {
         "title": "Born to be Wild",
         "text": "Born to be Wild is Steppenwolf's 1968 hit, which reached No. 2 in the US. In Rock n' Roll Racing on the Genesis, it's Tony Williams's conversion of the arrangement Tim Follin made for the Super NES. The Genesis version runs about 148 beats a minute, and a low, palm-muted guitar riff (the Chug track) drives it."
       },

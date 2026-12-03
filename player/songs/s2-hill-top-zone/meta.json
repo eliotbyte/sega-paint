@@ -45,6 +45,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Hill Top Zone",
         "text": "Hill Top Zone is the fifth level of Sonic the Hedgehog 2 (Sega, 1992). Its tune is 1 minute 36 seconds long in VGMPF's list."
       },

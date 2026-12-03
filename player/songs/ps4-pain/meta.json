@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Pain",
+        "text": "Pain plays in Phantasy Star IV (Sega, 1993) after the first fight with Zio, when Alys lies cursed in bed, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Krup",
+        "text": "Alys is put in the inn at Krup, says the Phantasy Star Wiki, where Hahn and his fiancee Saya look after her while Chaz looks for Rune."
+      },
+      {
+        "title": "A barrier",
+        "text": "Zio's barrier makes every attack useless, says the Phantasy Star Wiki, until the party has the Psycho Wand."
+      }
+    ]
+  }
 }

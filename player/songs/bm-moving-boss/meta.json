@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Moving Boss",
+        "text": "Moving Boss is a tune of the Mega Drive The Adventures of Batman & Robin (Sega, 1995) that a fan's track list, matched to the rip by order and length, calls \"Into The Clouds\", in the second level. Jesper Kyd composed it."
+      },
+      {
+        "title": "Since 1994",
+        "text": "Work on the game began in April 1994, says Sega Retro, and it came out in June 1995."
+      }
+    ]
+  }
 }

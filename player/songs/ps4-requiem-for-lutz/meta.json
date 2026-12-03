@@ -52,5 +52,21 @@
       "name": "Cymbal 1 G3",
       "sprite": "cymbal"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Requiem for Lutz",
+        "text": "Requiem for Lutz plays in Phantasy Star IV (Sega, 1993) in places that honor the wizard Lutz, the Esper Mansion and the Soldier's Temple, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Elsydeon",
+        "text": "In the Esper Mansion Chaz takes the sword Elsydeon, says the Phantasy Star Wiki, and sees the spirits of those who fought for Algo."
+      }
+    ]
+  }
 }

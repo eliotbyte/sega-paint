@@ -68,5 +68,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Shinobi Walk",
+        "text": "Shinobi Walk is the music of Round 4-2 of Shinobi III: Return of the Ninja Master (Sega, 1993). The round is called Destruction, and in its second half Joe leaves the surfboard for a platform stage of pipes, fire-magic warriors and flying ninjas."
+      },
+      {
+        "title": "Into the sea",
+        "text": "The flying ninjas of Round 4 of Shinobi III can knock Joe off the platforms and into the sea, says RQ87. The boss at the end is a large vehicle with several cannons and four phases."
+      }
+    ]
+  }
 }

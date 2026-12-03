@@ -65,5 +65,29 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/round-1.png",
+        "caption": "Round 1"
+      },
+      {
+        "title": "The Shinobi",
+        "text": "The Shinobi is the music of Round 1 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The first district on its list is the bamboo forest of Ibaraki Province, in Japan, where the samurai Blue Lobster waits at the end. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "From the arcade",
+        "text": "\"I'd played Shinobi a lot at the arcade, and I knew the songs,\" Yuzo Koshiro told Red Bull Music Academy. He wanted to combine their style with the Japanese taste of the arcade game."
+      },
+      {
+        "title": "Homage",
+        "text": "Chris Greening of Video Game Music Online heard The Shinobi pay homage to the music of the arcade game: an oriental lead over a funky backing."
+      },
+      {
+        "title": "Everything",
+        "text": "The Revenge of Shinobi was Yuzo Koshiro's first Mega Drive game, and he made all of its sound. \"Yeah. I did everything, including the sound effects,\" he said in 2001."
+      }
+    ]
+  }
 }

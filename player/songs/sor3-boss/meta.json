@@ -56,5 +56,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Boss",
+        "text": "Boss is the boss music of Streets of Rage 3 (Sega, 1994), composed by Motohiro Kawashima. A Japanese fan wiki hears it in the fights at the end of Stages 2 and 3."
+      },
+      {
+        "title": "Sirens as before",
+        "text": "Don Kotowski of Video Game Music Online heard the boss theme of Streets of Rage 3 keep the \"siren-like synth leads and strong rhythmic impetus\" of the boss themes of the first two games."
+      },
+      {
+        "title": "Twins at the disco",
+        "text": "The bosses of Stage 2 of Streets of Rage 3 are the twins Onihime and Yasha, who are called Mona and Lisa in the Western versions, says Sega Retro."
+      }
+    ]
+  }
 }

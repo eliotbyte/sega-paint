@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ending Theme",
+        "text": "This is the ending music of the Mega Drive Ecco the Dolphin (Sega, 1992). The Vortex Queen is beaten, and Ecco's pod is free. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Charity",
+        "text": "Sega France gave 5 francs of each of the first 30,000 copies to the Pelagos whale sanctuary, says Sega Retro, and Sega UK gave 5,000 pounds to the Whale and Dolphin Conservation Society."
+      },
+      {
+        "title": "A glitch",
+        "text": "The moving backgrounds of the dialogue screens began as a glitch, says Sega Retro. The team kept it because it looked cool."
+      }
+    ]
+  }
 }

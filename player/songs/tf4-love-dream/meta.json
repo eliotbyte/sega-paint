@@ -52,5 +52,21 @@
       "color": "#ff70c8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Love Dream (Maniac Ending)",
+        "text": "Love Dream is the ending music of Thunder Force IV (Technosoft, 1992) on Maniac, the hardest of four difficulty levels. The rip credits Toshiharu Yamanishi; a review of the 2014 CD names Takeshi Yoshida."
+      },
+      {
+        "title": "For the best",
+        "text": "A review of the 2014 CD called it the true ending for the most skilled players."
+      }
+    ]
+  }
 }

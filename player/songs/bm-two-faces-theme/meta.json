@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Two-Face's Theme",
+        "text": "This is the music of the second level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"A Two-Sided Story\", says a fan's track list, matched to the rip by order and length, Two-Face tries to take over the city from above. Jesper Kyd composed it."
+      },
+      {
+        "title": "Dynamite",
+        "text": "Two-Face throws dynamite from an airship while the heroes fight on top of a skyscraper under construction, says Goomba Stomp, and a crane swings in to knock them over."
+      }
+    ]
+  }
 }

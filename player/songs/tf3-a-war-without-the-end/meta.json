@@ -47,5 +47,25 @@
       "color": "#1fbfa5"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "A War Without the End (Ending)",
+        "text": "A War Without the End is the ending music of Thunder Force III (Technosoft, 1990), Toshiharu Yamanishi's. The 1990 album has an arrangement of it."
+      },
+      {
+        "title": "Arranged",
+        "text": "Leon Staton of Video Game Music Online found most arrangements of the 1990 album weak, but thought A War Without End and Present worked better than the rest."
+      },
+      {
+        "title": "The crew",
+        "text": "The Styx is flown by Captain Jean R. Fern and Lieutenant Sherry M. Jupiter, says the Thunder Force Wiki. Sherry is 16, and graduated from the military academy at 12."
+      }
+    ]
+  }
 }

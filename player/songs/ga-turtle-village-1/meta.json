@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ga/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Turtle Village 1",
+        "text": "Turtle Village 1 is the music of Stage 2 of the Mega Drive Golden Axe (Sega, 1989), say the notes of the soundtrack rip. The village is built on the shell of a giant turtle, says Wikipedia."
+      },
+      {
+        "title": "Dragons",
+        "text": "In the Turtle Village, villagers flee from riders on dragons, says StrategyWiki. The blue dragon breathes fire, the red one spits fireballs, and a hero can knock a rider off and take the mount."
+      },
+      {
+        "title": "Thieves",
+        "text": "In the bonus stages of Golden Axe, little thieves run past with sacks. Blue thieves carry magic pots and green ones carry meat, says Sega Retro: hit them to make them drop it."
+      }
+    ]
+  }
 }

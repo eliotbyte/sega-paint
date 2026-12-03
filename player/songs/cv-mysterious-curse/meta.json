@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Mysterious Curse (Password)",
+        "text": "Mysterious Curse is the music of the password screen of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+      },
+      {
+        "title": "Passwords",
+        "text": "Each beaten stage boss gives a password, says Sega Retro. Using one resets the score and the weapon level."
+      }
+    ]
+  }
 }

@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Konami Logo",
+        "text": "This short tune plays at the Konami logo of Castlevania: Bloodlines (Konami, 1994), known in Japan as Vampire Killer. Michiru Yamane made the sound of the game."
+      },
+      {
+        "title": "First on Sega",
+        "text": "Bloodlines was the first Castlevania on a Sega console, says Sega Retro, and the first without a Belmont as the playable hero."
+      },
+      {
+        "title": "Region lock",
+        "text": "The game checks which region the console is from, says Sega Retro, but holding a button before the Konami logo appears gets past it."
+      }
+    ]
+  }
 }

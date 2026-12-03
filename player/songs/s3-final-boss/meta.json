@@ -51,5 +51,25 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Final Boss",
+        "text": "This is the Final Boss music of Sonic 3 & Knuckles (Sega, 1994), from the Death Egg. Its composer is not known."
+      },
+      {
+        "title": "Not sure",
+        "text": "A fan told Howard Drossin it was the best boss arrangement he had heard. \"It was a long time ago. I don't remember all of the tracks. I'd like to say yes, but i could be wrong,\" Drossin answered."
+      },
+      {
+        "title": "Again",
+        "text": "The tune came back in Sonic Generations and in Sonic the Hedgehog 4: Episode II, says Sonic Retro."
+      }
+    ]
+  }
 }

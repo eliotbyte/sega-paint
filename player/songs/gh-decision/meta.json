@@ -64,5 +64,21 @@
       "name": "Snare 3 low",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/gh/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Decision",
+        "text": "Decision is a tune of Gunstar Heroes (Treasure, 1993) whose place in the game no source names. A track of the same name is in the Game Gear version too. Norio Hanzawa composed the music of the game."
+      },
+      {
+        "title": "Up to 220",
+        "text": "The vitality of a Gunstar starts higher after every cleared stage, says Sega Retro, by 20 each time, up to 220."
+      }
+    ]
+  }
 }

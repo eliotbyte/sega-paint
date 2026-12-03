@@ -63,6 +63,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Act Clear",
         "text": "The Act Clear jingle of Sonic the Hedgehog 2 (Sega, 1992) is a six-second fanfare that plays when Sonic finishes an act. Sega Retro credits it to Masato Nakamura."
       },

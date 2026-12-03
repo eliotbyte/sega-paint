@@ -47,5 +47,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Getufu",
+        "text": "Getufu is the music of the continue screen of Shinobi III: Return of the Ninja Master (Sega, 1993), according to Sega Retro's table of music. The game gives three continues."
+      },
+      {
+        "title": "The tune that must not play",
+        "text": "Getufu is the last tune of a cheat in Shinobi III's options screen. When the code is entered right, Getufu does not play, says Sega Retro, and Joe is safe from damage in the next game."
+      }
+    ]
+  }
 }

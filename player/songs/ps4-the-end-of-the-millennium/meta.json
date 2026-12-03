@@ -60,5 +60,29 @@
       "name": "Perc 1 D#5 rev",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The End of the Millennium",
+        "text": "The End of the Millennium is the music of the title screen and the opening of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. The Japanese title of the game, Sennenki no Owari ni, means \"at the end of the millennium\"."
+      },
+      {
+        "title": "Twice",
+        "text": "Izuho Numata told Kotaku that the ending reuses the opening's score at a slightly different tempo: \"It must be very cool to end this game using the same score again.\" Some accused her of cutting corners."
+      },
+      {
+        "title": "One more game",
+        "text": "\"I wanted to make one more game where you get to explore the whole solar system and travel from planet to planet,\" said Toru Yoshida, who led Phantasy Star IV with Rieko Kodama."
+      },
+      {
+        "title": "Almost $100",
+        "text": "Phantasy Star IV came to America in 1995 at just under $100, says Wikipedia. Victor Ireland of Working Designs says the price was meant to keep it from selling; it sold out anyway."
+      }
+    ]
+  }
 }

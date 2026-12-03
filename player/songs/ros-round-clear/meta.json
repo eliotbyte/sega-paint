@@ -46,5 +46,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Round Clear",
+        "text": "This is the jingle of The Revenge of Shinobi (Sega, 1989) for a cleared Round, by Yuzo Koshiro. A Round cleared without ninjutsu gives a bonus, and so does every shuriken left over."
+      },
+      {
+        "title": "Reviews",
+        "text": "The Revenge of Shinobi got 97% from Zero, 94% from Mean Machines and MegaTech, and 93% from Computer and Video Games, says Wikipedia."
+      }
+    ]
+  }
 }

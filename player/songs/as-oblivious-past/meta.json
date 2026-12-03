@@ -63,5 +63,21 @@
       "name": "Perc pitched 1",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Oblivious Past",
+        "text": "Oblivious Past is the ending music of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Damage zero",
+        "text": "The end shows how much damage the player took. \"We want you to keep playing until it says damage zero!\" said Masato Maegawa, though there is no reward for it."
+      }
+    ]
+  }
 }

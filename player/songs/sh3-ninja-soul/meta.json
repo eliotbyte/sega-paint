@@ -58,5 +58,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ninja Soul",
+        "text": "Ninja Soul plays in Round 2 of Shinobi III: Return of the Ninja Master (Sega, 1993), called Secret Entry, where Joe gets into the enemy base. Sega Retro puts it in Round 2-2, while the fan shrine RQ87 puts it in 2-1."
+      },
+      {
+        "title": "Kites and elevators",
+        "text": "Inside the base of Round 2 of Shinobi III, ninjas drop from kites, soldiers carry shields and boomerangs, and a rising elevator can crush Joe, says RQ87. A golden ninja who throws three spears guards the way."
+      }
+    ]
+  }
 }

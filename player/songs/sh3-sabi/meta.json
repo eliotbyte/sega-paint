@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Sabi",
+        "text": "Sabi plays in Shinobi III: Return of the Ninja Master (Sega, 1993) when Joe loses a life, says the game's table of music on Sega Retro. Its partner Wabi plays when he loses the last one."
+      },
+      {
+        "title": "Wabi and sabi",
+        "text": "The names of the two tunes of Shinobi III for losing a life come from wabi-sabi, the Japanese idea of beauty in things that are imperfect and fading. Neither is on the 2015 vinyl album of the soundtrack."
+      }
+    ]
+  }
 }

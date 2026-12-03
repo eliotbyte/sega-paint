@@ -41,5 +41,21 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Mr. X!",
+        "text": "Mr. X! is a short tune by Yuzo Koshiro in Streets of Rage 3 (Sega, 1994). A Japanese fan wiki lists a track named Mr. X at the end of Stage 5, where the players face Mr. X in his skyscraper."
+      },
+      {
+        "title": "Only a brain",
+        "text": "In the true ending of Streets of Rage 3, says Wikipedia, the real Mr. X turns out to be nothing but a brain in a laboratory capsule, controlling his robots with his mind."
+      }
+    ]
+  }
 }

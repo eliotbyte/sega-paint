@@ -60,6 +60,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/s2/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Sky Chase Zone",
         "text": "Sky Chase Zone is the ninth level of Sonic the Hedgehog 2 (Sega, 1992), in which Sonic rides a biplane toward Dr. Robotnik's base."
       },

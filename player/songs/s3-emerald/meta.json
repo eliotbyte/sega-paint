@@ -37,5 +37,25 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Emerald",
+        "text": "This is the jingle of Sonic 3 & Knuckles (Sega, 1994) for a Chaos Emerald. It is the same tune as in the first Sonic the Hedgehog, by Yukifumi Makino."
+      },
+      {
+        "title": "One channel short",
+        "text": "The Sonic 3 sound driver gives music only five FM channels, says Sonic Retro, so one part of this old jingle stays silent."
+      },
+      {
+        "title": "Super Sonic",
+        "text": "With all seven Chaos Emeralds, Sonic can turn into Super Sonic, says Wikipedia."
+      }
+    ]
+  }
 }

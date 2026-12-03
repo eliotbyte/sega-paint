@@ -42,5 +42,21 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/e2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Inside",
+        "text": "This tune of the Mega Drive Ecco: The Tides of Time (Sega, 1994) is named after the level Inside. The Mega Drive credits name four composers, Attila Dobos, András Magyari, Andy Armer and David Javelosa, but not who wrote which tune."
+      },
+      {
+        "title": "Another score",
+        "text": "The Sega CD version of Ecco: The Tides of Time has completely different music, by Spencer Nilsen. The 1996 album Ecco: Songs of Time holds that score, not the Mega Drive one."
+      }
+    ]
+  }
 }

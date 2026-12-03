@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Evil Destroyer (Stage 1 Boss)",
+        "text": "Evil Destroyer is the boss music of Stage 1 of Thunder Force IV (Technosoft, 1992), for Gargoyle Diver. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Easy",
+        "text": "StrategyWiki calls Gargoyle Diver \"a rather easy boss\": shoot the blue core in its stomach and dodge the foam clouds it spits."
+      },
+      {
+        "title": "A new crew",
+        "text": "Only the sound team carried over from Thunder Force III, says Wikipedia. The rest had ported the pinball game Devil's Crush."
+      }
+    ]
+  }
 }

@@ -62,5 +62,25 @@
       "name": "Sample 19",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Moonlit Army",
+        "text": "Moonlit Army is the music of the Space Station of Contra: Hard Corps (Konami, 1994), after the ride up an orbital elevator, according to a Japanese fan wiki. At over five minutes, it is the longest tune of the game."
+      },
+      {
+        "title": "His favorite",
+        "text": "The orbital elevator \"hadn't been done before in a game\", wrote the director. \"I'm really fond of the music here too.\""
+      },
+      {
+        "title": "Into space?",
+        "text": "The team wanted players to wonder: \"Is this thing going to just launch us off into space?!\""
+      }
+    ]
+  }
 }

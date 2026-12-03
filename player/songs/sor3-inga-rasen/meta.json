@@ -52,5 +52,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Inga Rasen",
+        "text": "Inga Rasen plays at the end of Stage 7 of Streets of Rage 3 (Sega, 1994), in the last fights, according to a Japanese fan wiki. Yuzo Koshiro composed it. At almost four minutes on the 1994 CD, it is one of the longest tracks there."
+      },
+      {
+        "title": "A harsh review",
+        "text": "Don Kotowski of Video Game Music Online called Inga Rasen \"little more than a collection of repeated beats and random notes\". The music of Streets of Rage 3 still divides its listeners."
+      }
+    ]
+  }
 }

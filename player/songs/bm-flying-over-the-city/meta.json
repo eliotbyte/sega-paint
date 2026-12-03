@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Flying Over The City",
+        "text": "Flying Over The City is the music of a flying stage over Gotham in the Mega Drive The Adventures of Batman & Robin (Sega, 1995), says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+      },
+      {
+        "title": "R-Type",
+        "text": "Hardcore Gamer compared the flight over Gotham to R-Type: the buildings have depth, and the streets below are lit more brightly than the dark rooftops."
+      }
+    ]
+  }
 }

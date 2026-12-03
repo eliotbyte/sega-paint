@@ -89,5 +89,21 @@
       "name": "Snare 3",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Du-Di-Da!!",
+        "text": "Du-Di-Da!! is the music of the mid-boss of Round 4-1 of Ristar (Sega, 1995), on Sonata, by the game's own song table: three mechanical bird heads to topple. Tomoko Sasaki composed it."
+      },
+      {
+        "title": "A jewel",
+        "text": "Beat the mid-boss before the first wave of enemies arrives, says Sega Retro, and a bird flies in with a 10,000-point jewel."
+      }
+    ]
+  }
 }

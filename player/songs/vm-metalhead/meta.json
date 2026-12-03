@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/vm/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Day 2: Metalhead",
         "text": "Metalhead is Day 2 of Vectorman (BlueSky Software, 1995), an unusual stage seen from above that is just a boss fight. Vectorman has a special form for it."
       },

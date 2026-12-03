@@ -68,5 +68,21 @@
       "name": "Tom 4",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sh3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Trap Boogie",
+        "text": "Trap Boogie is the music of Round 3-2 of Shinobi III: Return of the Ninja Master (Sega, 1993), a sewer full of mutants under the laboratory. RQ87 hears it again in Round 7-2, inside the final fortress."
+      },
+      {
+        "title": "A wall that rises",
+        "text": "Inside the fortress of Round 7 of Shinobi III, the floors are electrified, pillars spark and fall, and a rising wall kills Joe if he is too slow to reach the top, says RQ87."
+      }
+    ]
+  }
 }

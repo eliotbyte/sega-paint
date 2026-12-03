@@ -68,5 +68,25 @@
       "name": "Boom 2",
       "sprite": "bomb"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "The Final Fight",
+        "text": "The Final Fight is the music of the last, secret zone of the Mega Drive Sonic 3D Blast (Sega, 1996), open only with all seven Chaos Emeralds. Masaru Setsumaru composed it."
+      },
+      {
+        "title": "Ten hits",
+        "text": "Robotnik's last machine takes ten hits, says Sega Retro, in two rounds of lasers, flames, armored hands, bombs and ball bearings."
+      },
+      {
+        "title": "Six rings",
+        "text": "The whole fight has only six rings, says Sega Retro. Too slow, and the floor is electrified."
+      }
+    ]
+  }
 }

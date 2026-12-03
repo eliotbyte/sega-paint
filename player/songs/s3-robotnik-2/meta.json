@@ -46,5 +46,21 @@
       "name": "Kick",
       "sprite": "drum"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Robotnik 2",
+        "text": "This is the music of the end-of-act bosses of Sonic 3 & Knuckles (Sega, 1994), where Eggman comes in his machines. Masanori Hikichi of Cube composed and arranged it, he confirmed."
+      },
+      {
+        "title": "Great tunes",
+        "text": "Mean Machines Sega said that every level of Sonic 3 had \"great tunes\", says Wikipedia."
+      }
+    ]
+  }
 }

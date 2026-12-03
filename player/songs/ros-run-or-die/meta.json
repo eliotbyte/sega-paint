@@ -50,5 +50,25 @@
       "name": "Tom",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Run or Die",
+        "text": "Run or Die is the music of Round 3-2 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. At the military base, this scene is on an air carrier where touching an air lock kills. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "A brain",
+        "text": "The boss of the military base is a supercomputer with a human brain inside, says Sega Retro."
+      },
+      {
+        "title": "Short",
+        "text": "On the 1989 album The Super Shinobi & Works, Run or Die lasts just 1:10."
+      }
+    ]
+  }
 }

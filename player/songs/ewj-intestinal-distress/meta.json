@@ -36,6 +36,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/ewj/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Intestinal Distress",
         "text": "Intestinal Distress is a level that only the Genesis version of Earthworm Jim (Shiny Entertainment, 1994) has. Its boss is Doc Duodenum. The Super NES and PC versions leave the level out. VGMPF lists the composer of this track as unknown."
       },

@@ -32,5 +32,25 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Stage 2 - Elevator Shaft",
+        "text": "This tune is named for the second level of the Mega Drive game Skeleton Krew (Core Design, 1995), Elevator Shaft: a lift full of sewage that stops at several floors. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "A face in the wall",
+        "text": "The level ends with a giant face in the wall that fires spiky snakes, say VGJUNK and Super Adventures in Gaming. The Amiga version skips this boss."
+      },
+      {
+        "title": "Passwords",
+        "text": "The Mega Drive version saves progress with passwords, says Super Adventures in Gaming. The Amiga version has none."
+      }
+    ]
+  }
 }

@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Revenge of Mr. X",
+        "text": "Revenge of Mr. X plays in the final fight of Streets of Rage 2 (Sega, 1992), against the crime boss Mr. X. He had been defeated in the first game, and in this one he kidnaps Adam Hunter to take revenge."
+      },
+      {
+        "title": "Only one ending",
+        "text": "Unlike the other two games of the series, Streets of Rage 2 has only one ending, says Wikipedia. Mr. X is defeated, Adam is rescued, and the heroes leave in a helicopter."
+      }
+    ]
+  }
 }

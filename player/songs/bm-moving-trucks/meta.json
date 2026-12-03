@@ -32,5 +32,21 @@
       "color": "#ff6a3d"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/bm/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Moving Trucks",
+        "text": "Moving Trucks is a tune of the Mega Drive The Adventures of Batman & Robin (Sega, 1995) that a fan's track list, matched to the rip by order and length, calls \"On The Road\". Where it plays is not confirmed. Jesper Kyd composed it."
+      },
+      {
+        "title": "Contra",
+        "text": "Hardcore Gamer found that the game \"feels far more like a Contra game than anything else\"."
+      }
+    ]
+  }
 }

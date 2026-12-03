@@ -50,5 +50,25 @@
       "name": "Sample 9",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Charshoe X",
+        "text": "Charshoe X plays on the mission briefing screens of Contra: Hard Corps (Konami, 1994), according to a Japanese fan wiki. Konami's album calls it the Written Orders screen."
+      },
+      {
+        "title": "2641",
+        "text": "The story begins in 2641, says Sega Retro, when an elite unit, the Hard Corps, is formed to fight rising crime, and a hacker turns unmanned robots against the city."
+      },
+      {
+        "title": "Probotector",
+        "text": "In Europe the game is Probotector, says Sega Retro. Robots and aliens replace the human heroes and the werewolf."
+      }
+    ]
+  }
 }

@@ -92,5 +92,25 @@
       "name": "Perc 2 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Rusty Ruin Zone Act 2",
+        "text": "This is the music of Act 2 of Rusty Ruin Zone in the Mega Drive Sonic 3D Blast (Sega, 1996). Tatsuyuki Maeda composed it."
+      },
+      {
+        "title": "A statue",
+        "text": "In the boss act, Robotnik hides in a statue, says Sega Retro, and Sonic Spin Dashes at him from its paw."
+      },
+      {
+        "title": "Maeda",
+        "text": "Tatsuyuki Maeda joined Sega in 1992, says Sega Retro, and is best known for Sonic 3, Sonic & Knuckles and Sonic 3D Blast."
+      }
+    ]
+  }
 }

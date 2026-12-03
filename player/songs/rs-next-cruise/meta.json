@@ -37,5 +37,25 @@
       "color": "#2fb8e8"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/rs/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Next Cruise",
+        "text": "Next Cruise is the second ending theme of Ristar (Sega, 1995). Tomoko Sasaki composed it."
+      },
+      {
+        "title": "Next story",
+        "text": "The Japanese password MASTER shows the words \"Please wait for next story\", says Sega Retro. No sequel came."
+      },
+      {
+        "title": "The album",
+        "text": "The music came out in 2010 on Mega Drive Last Action Heroes, with an arrangement called \"Do De Do Da\" that is not in the game."
+      }
+    ]
+  }
 }

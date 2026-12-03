@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ecco/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Undercaves",
+        "text": "This tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is called Undercaves. The rip names it after a level, but the names of the tunes are not always those of the levels they play in. Fans say it plays in Deep Water, where Ecco meets the ancient Asterite. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."
+      },
+      {
+        "title": "Tribal",
+        "text": "Scott Demers of Everything Is Noise heard Undercaves as \"an early, upbeat, adventurous track with a mysterious and tribal feel\"."
+      },
+      {
+        "title": "Eight arms",
+        "text": "\"Swim slowly past eight arms,\" says a glyph in the Undercaves level: an octopus blocks the way."
+      }
+    ]
+  }
 }

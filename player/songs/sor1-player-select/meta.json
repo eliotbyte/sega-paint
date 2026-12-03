@@ -41,5 +41,25 @@
       "name": "Snare",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor1/select.png",
+        "caption": "Select"
+      },
+      {
+        "title": "Player Select",
+        "text": "The Player Select music of Streets of Rage (Sega, 1991) plays while the players pick one of three former police officers, Adam Hunter, Axel Stone or Blaze Fielding. On the 1991 soundtrack album it is a short track of 48 seconds."
+      },
+      {
+        "title": "Three fighters",
+        "text": "Sega Retro gives the three heroes of Streets of Rage their ages and strengths. Adam, 23, is the boxer and the strongest but slowest. Axel, 22, is the all-rounder who loves video games. Blaze, 21, is a judo master, the fastest of the three, whose hobby is the lambada."
+      },
+      {
+        "title": "Swapped on the Master System",
+        "text": "In the 1993 Master System version of Streets of Rage, some tunes were moved around, says Sega Retro. The character select music plays in Round 2 there, while the Round 1 music plays on the character select screen."
+      }
+    ]
+  }
 }

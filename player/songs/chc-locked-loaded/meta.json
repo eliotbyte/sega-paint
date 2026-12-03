@@ -62,5 +62,25 @@
       "name": "Sample 11",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Locked & Loaded",
+        "text": "Locked & Loaded is the music of the player select screen of Contra: Hard Corps (Konami, 1994). The four fighters are Ray, Sheena, Brad Fang, a cyborg werewolf, and Browny, a small robot with a jetpack."
+      },
+      {
+        "title": "Tone",
+        "text": "The fighter changes the mood, the director wrote in BEEP! Mega Drive in 1994. Ray keeps the \"tough, edgy atmosphere\" of Contra; Browny turns it into \"a kind of comic farce\"."
+      },
+      {
+        "title": "Track one",
+        "text": "Locked & Loaded opens Konami's 2018 digital album of the game, and side A of the vinyl."
+      }
+    ]
+  }
 }

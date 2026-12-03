@@ -72,5 +72,25 @@
       "name": "Perc 3 d",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Ending",
+        "text": "This is the ending music of the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it, and Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Saturn",
+        "text": "The Saturn version has a different CD score by Richard Jacques, says Wikipedia, with the song \"You're My Hero\"."
+      },
+      {
+        "title": "Sales",
+        "text": "The Mega Drive game sold over 700,000 copies, Sega's Mike Wallis told Sega-16 in 2007."
+      }
+    ]
+  }
 }

@@ -72,5 +72,25 @@
       "name": "Perc 4",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3d/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Spring Stadium Zone Act 1",
+        "text": "This is the music of Act 1 of Spring Stadium Zone, the third zone of the Mega Drive Sonic 3D Blast (Sega, 1996). Jun Senoue composed it."
+      },
+      {
+        "title": "Funhouse",
+        "text": "\"This area is a crazy funhouse of pinball cushions and bumpers, springs and not-so-friendly spike traps,\" says the American manual."
+      },
+      {
+        "title": "Casino Night",
+        "text": "On the demo tape the tune was called \"Casino Night Zone, Act 1\", says Sega Retro, after the zone of Sonic 2."
+      }
+    ]
+  }
 }

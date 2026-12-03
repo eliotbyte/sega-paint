@@ -64,5 +64,29 @@
       "name": "Clap",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ros/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Over the Bay",
+        "text": "Over the Bay is the music of Round 7 of The Revenge of Shinobi (Sega, 1989), Sega Retro's music table says. The seventh district on its list is New York, where Joe jumps from boat to boat to a Neo Zeed container ship. Yuzo Koshiro composed it."
+      },
+      {
+        "title": "Sky or bay?",
+        "text": "Sega Retro's music table calls this tune \"Over the Sky\". Its album page, OC ReMix and the Data Discs remaster call it \"Over the Bay\"."
+      },
+      {
+        "title": "Godzilla",
+        "text": "The boss of New York looked like Godzilla until version 1.03 of 1990, says Sega Retro, which made it a skeletal dinosaur."
+      },
+      {
+        "title": "A hard jump",
+        "text": "The first scene of Round 7 has a famously hard jump, says Sega Retro. The Floating jutsu does not help, because it only makes the jump higher."
+      }
+    ]
+  }
 }

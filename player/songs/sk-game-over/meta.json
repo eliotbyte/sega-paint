@@ -27,5 +27,25 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sk/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Game Over",
+        "text": "Game Over is a 16-second jingle of the Mega Drive game Skeleton Krew (Core Design, 1995), named for the game over screen. The name comes from the person who ripped the music, who asked for the names to be double-checked. Nathan McCree composed it."
+      },
+      {
+        "title": "1000 points",
+        "text": "Every 1000 points gives an extra life, says Sega Retro. There are no health pickups."
+      },
+      {
+        "title": "A cheat",
+        "text": "Pause and enter a code, says Sega Retro, and levels can be skipped. Three more pause codes have unknown effects."
+      }
+    ]
+  }
 }

@@ -92,5 +92,29 @@
       "name": "Tom 2",
       "sprite": "tom"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/as/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "7th Force",
+        "text": "7th Force is the music of the Seven Force fight that ends level 3 of the Mega Drive game Alien Soldier (Treasure, 1995), says the 1995 soundtrack CD. Norio Hanzawa composed it."
+      },
+      {
+        "title": "Gunstar",
+        "text": "Sega Retro calls it a \"Remix of 2 Stage Boss from Gunstar Heroes\". Seven Force itself is back from that game."
+      },
+      {
+        "title": "Only five",
+        "text": "\"Even the boss Seven Force Kaede only has five transformations,\" admitted Masato Maegawa."
+      },
+      {
+        "title": "A contest",
+        "text": "The magazine BEEP! Megadrive held a design contest, says shmuplations. The winner, \"HAND HAMMER\", became Sirene Force, the fifth form."
+      }
+    ]
+  }
 }

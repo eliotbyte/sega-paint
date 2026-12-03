@@ -58,6 +58,10 @@
   "info": {
     "pages": [
       {
+        "picture": "../_games/cz/title.png",
+        "caption": "Title screen"
+      },
+      {
         "title": "Results",
         "text": "Results plays at the end of a level in Comix Zone. That's where Sketch Turner gets a super hero rating for how well he's doing, as MobyGames puts it. The song runs about 45 seconds, at about 128 beats a minute."
       },

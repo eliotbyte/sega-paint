@@ -27,5 +27,21 @@
       "color": "#4cc24c"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/cv/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Vampire Killer (Classic Tune 3)",
+        "text": "Vampire Killer is the famous theme of the first Castlevania of 1986, hidden in Castlevania: Bloodlines (Konami, 1994). The game hides it behind a code, says Sega Retro: play BGM 05 and sound 073 in the options, and from then on a fully powered-up weapon brings one of three classic Castlevania tunes in place of the stage music."
+      },
+      {
+        "title": "Three Vampire Killers",
+        "text": "Vampire Killer is the name of this tune, of the whip John Morris carries, and of the game itself in Japan, says Sega Retro."
+      }
+    ]
+  }
 }

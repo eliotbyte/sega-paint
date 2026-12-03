@@ -50,5 +50,21 @@
       "name": "Sample 10",
       "sprite": "coin"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/chc/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Alien's Den",
+        "text": "Alien's Den is the music of the Alien's Lair of Contra: Hard Corps (Konami, 1994), and of the first half of its last boss, according to a Japanese fan wiki."
+      },
+      {
+        "title": "A museum",
+        "text": "To design the aliens, the whole team visited the Meguro Parasite Museum in Tokyo, wrote the director: \"If you don't experience the weird and grotesque, how will you come up with weird and grotesque ideas?!\""
+      }
+    ]
+  }
 }

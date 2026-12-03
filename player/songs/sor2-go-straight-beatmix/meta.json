@@ -60,5 +60,21 @@
       "name": "Snare 2",
       "sprite": "snare"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/sor2/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Go Straight (Beatmix)",
+        "text": "This version of Go Straight is in Streets of Rage 2 (Sega, 1992), but the game never plays it. Sega Retro lists it in the game's table of music as \"Go Straight (Original Version)\", an alternate track for Round 1-1 that is marked as unused, so it can only be heard in the sound test."
+      },
+      {
+        "title": "The album version",
+        "text": "According to Sega Retro, the Go Straight on the 1993 soundtrack album is the one the game leaves unused. The game itself plays a different mix of it in the first stage."
+      }
+    ]
+  }
 }

@@ -64,5 +64,25 @@
       "name": "Perc 2 b",
       "sprite": "bolt"
     }
-  ]
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Lava Reef Zone Act 1",
+        "text": "This is the music of Act 1 of Lava Reef in Sonic 3 & Knuckles (Sega, 1994). Its composer is not known. Howard Drossin said in 2008: \"I'm not sure if I wrote Lava Reef. I'd need to listen to it. I just handed music to the Sonic Team and they named it.\""
+      },
+      {
+        "title": "The longest",
+        "text": "Lava Reef is the longest level of any Mega Drive Sonic game, says Sonic Retro."
+      },
+      {
+        "title": "The manual",
+        "text": "The US manual of Sonic & Knuckles: \"Enter the biggest, hottest Zone on Floating Island! Beware of exploding rocks, spiked balls, and Toxomisters that poison the air!\""
+      }
+    ]
+  }
 }

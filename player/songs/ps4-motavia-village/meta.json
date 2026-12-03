@@ -42,5 +42,25 @@
       "color": "#e6b800"
     }
   },
-  "samples": []
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/ps4/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Motavia Village",
+        "text": "Motavia Village is the music of the small villages of Phantasy Star IV (Sega, 1993), such as Mile and Krup, says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+      },
+      {
+        "title": "Sandworms",
+        "text": "Mile was a farm village ruined by quicksand, says the Phantasy Star Wiki. A man opened a sandworm ranch for tourists there, then called the Hunters' Guild when a worm grew too big."
+      },
+      {
+        "title": "Krup",
+        "text": "Krup is Hahn's hometown, where his fiancee Saya runs a school, says the Phantasy Star Wiki."
+      }
+    ]
+  }
 }
