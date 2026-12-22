@@ -92,10 +92,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s3d/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "This is the Game Over jingle of the Mega Drive Sonic 3D Blast (Sega, 1996), taken from Sonic 3, says Sega Retro."
       },

@@ -41,12 +41,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "The Game Over tune of Sonic the Hedgehog 2 (Sega, 1992) plays for about eleven seconds after Sonic loses his last life. Sega Retro credits it to Masato Nakamura."
+      },
+      {
+        "title": "From the first game",
+        "text": "The notes of this tune fall on exactly the same steps as in the Game Over tune of the first Sonic the Hedgehog."
       }
     ]
   }

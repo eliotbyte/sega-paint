@@ -31,12 +31,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/cv/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Pressure (Invincibility)",
-        "text": "Pressure plays in Castlevania: Bloodlines (Konami, 1994) after the hero picks up an orb that makes him invincible for a while, says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+        "text": "Pressure plays in Castlevania: Bloodlines (Konami, 1994) after the hero picks up an orb that makes him invincible for a while, says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
       },
       {
         "title": "Items",

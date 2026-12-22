@@ -62,10 +62,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/chc/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Stage Clear",
         "text": "This is the stage clear jingle of Contra: Hard Corps (Konami, 1994), only about three seconds long."
       },

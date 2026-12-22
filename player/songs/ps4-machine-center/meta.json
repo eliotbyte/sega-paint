@@ -60,12 +60,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ps4/ps4-machine-center.png",
+        "caption": "Machine center"
       },
       {
         "title": "Machine Center",
-        "text": "Machine Center is the music of the spaceport, the Machine Center and other bases of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+        "text": "Machine Center is the music of the spaceport, the Machine Center and other bases of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
       },
       {
         "title": "A tank",

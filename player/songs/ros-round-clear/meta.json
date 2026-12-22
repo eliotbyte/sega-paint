@@ -50,10 +50,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ros/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Round Clear",
         "text": "This is the jingle of The Revenge of Shinobi (Sega, 1989) for a cleared Round, by Yuzo Koshiro. A Round cleared without ninjutsu gives a bonus, and so does every shuriken left over."
       },

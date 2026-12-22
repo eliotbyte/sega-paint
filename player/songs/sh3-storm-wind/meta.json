@@ -41,8 +41,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/sh3/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/sh3/sh3-storm-wind.png",
+        "caption": "Round start"
       },
       {
         "title": "Storm Wind",

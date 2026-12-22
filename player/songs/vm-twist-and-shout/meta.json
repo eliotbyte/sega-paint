@@ -36,12 +36,20 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/vm/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/vm/vm-twist-and-shout.png",
+        "caption": "Day 16"
       },
       {
         "title": "Day 16: Twist and Shout",
         "text": "Twist and Shout is Day 16 of Vectorman (BlueSky Software, 1995), the last day. Vectorman fights the crazed Orbot Warhead here."
+      },
+      {
+        "title": "The plot",
+        "text": "The plot of Vectorman was inspired by the 1987 film The Running Man, says Sega Retro. \"You destroy a lot of TVs to get powerups,\" said Richard Karpp of BlueSky Software."
+      },
+      {
+        "title": "Techno",
+        "text": "\"The music is techno at its worst, but it's still pretty good,\" GamePro wrote of Vectorman in November 1995."
       }
     ]
   }

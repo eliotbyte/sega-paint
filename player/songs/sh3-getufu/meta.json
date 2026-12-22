@@ -51,10 +51,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/sh3/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Getufu",
         "text": "Getufu is the music of the continue screen of Shinobi III: Return of the Ninja Master (Sega, 1993), according to Sega Retro's table of music. The game gives three continues."
       },

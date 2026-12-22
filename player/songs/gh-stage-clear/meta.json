@@ -76,10 +76,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/gh/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Stage Clear",
         "text": "This is the jingle of Gunstar Heroes (Treasure, 1993) for a cleared stage. It lasts about eight seconds. Norio Hanzawa composed it."
       },

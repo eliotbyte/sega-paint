@@ -50,8 +50,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/s2/s2-chemical-plant-zone.png",
+        "caption": "Chemical Plant"
       },
       {
         "title": "Chemical Plant Zone",

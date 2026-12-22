@@ -58,10 +58,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rs/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Go Ahead",
         "text": "Go Ahead is the jingle of Ristar (Sega, 1995) for a cleared area, by Naofumi Hataya."
       },

@@ -54,10 +54,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/sor1/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "The Game Over music of Streets of Rage (Sega, 1991) lasts 11 seconds on the 1991 soundtrack album, the last track before the arranged versions."
       },

@@ -36,8 +36,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/bm/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/bm/bm-big-machines.png",
+        "caption": "Jetpack ride"
       },
       {
         "title": "Big Machines",

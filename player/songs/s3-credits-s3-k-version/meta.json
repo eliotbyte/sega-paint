@@ -104,8 +104,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s3/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/s3/s3-credits-s3-k-version.png",
+        "caption": "Credits"
       },
       {
         "title": "Credits (S3&K Version)",

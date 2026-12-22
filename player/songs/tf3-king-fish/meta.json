@@ -1,0 +1,62 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "King Fish (Stage 3 Boss)",
+        "text": "King Fish is the boss music of Seiren, the water planet of Thunder Force III (Technosoft, 1990). Tomomi Ohtani composed it."
+      },
+      {
+        "title": "Aim for the eye",
+        "text": "King Fish waits at the end of an underwater stage full of ORN enemies. Its weak spot is the eye, says Sega Retro."
+      },
+      {
+        "title": "Four speeds",
+        "text": "The Styx, the ship of Thunder Force III, has four speeds and seven weapons, says Sega Retro, and two small drones called Claws."
+      }
+    ]
+  }
+}

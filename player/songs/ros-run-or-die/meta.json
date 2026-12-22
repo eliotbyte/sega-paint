@@ -54,8 +54,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ros/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ros/ros-run-or-die.png",
+        "caption": "Round 3"
       },
       {
         "title": "Run or Die",

@@ -1,0 +1,58 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "His Behavior Inspired Us With Distrust (Stage 6 - Cerberus)",
+        "text": "His Behavior Inspired Us With Distrust is the music of Stage 6 of Thunder Force III (Technosoft, 1990), where the Styx meets Cerberus. Tomomi Ohtani composed it."
+      },
+      {
+        "title": "Too small to see",
+        "text": "Cerberus is a remote defense system that is good at destroying large ships and whole fleets, says Sega Retro. That is why the Galaxy Federation built the Styx so small."
+      }
+    ]
+  }
+}

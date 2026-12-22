@@ -36,8 +36,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/bm/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/bm/bm-ending.png",
+        "caption": "Ending"
       },
       {
         "title": "Ending",

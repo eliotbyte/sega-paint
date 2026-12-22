@@ -26,8 +26,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rx/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/rx/rx-mission-objective.png",
+        "caption": "Mission briefing"
       },
       {
         "title": "Mission Objective",

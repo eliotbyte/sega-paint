@@ -54,12 +54,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Extra Life",
         "text": "The extra life jingle of Sonic the Hedgehog 2 (Sega, 1992) lasts three seconds. Sega Retro lists it as \"1-UP\", number 18 in the game's table of music."
+      },
+      {
+        "title": "From the first game",
+        "text": "The notes of this jingle fall on exactly the same steps as in the extra life jingle of the first Sonic the Hedgehog."
       }
     ]
   }

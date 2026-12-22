@@ -15,15 +15,16 @@
       "name": "Perc",
       "role": "lead",
       "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#4cc24c"
     }
   },
   "samples": [],
   "info": {
     "pages": [
-      {
-        "picture": "../_games/ecco/title.png",
-        "caption": "Title screen"
-      },
       {
         "title": "Unused (Sound Test 12)",
         "text": "This eleven-second tune of the Mega Drive Ecco the Dolphin (Sega, 1992) is in the sound test, but the game never plays it, says the rip. The credits name András Magyari, Spencer Nilsen and Brian Coburn for the music."

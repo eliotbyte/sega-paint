@@ -41,10 +41,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ros/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Failure",
         "text": "This is the jingle of The Revenge of Shinobi (Sega, 1989) for a life lost, by Yuzo Koshiro. It lasts about seven seconds."
       },

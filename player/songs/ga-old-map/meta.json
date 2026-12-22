@@ -31,10 +31,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ga/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Old Map",
         "text": "Old Map is a short tune of the Mega Drive Golden Axe (Sega, 1989). Its Japanese title, Kochizu, means \"old map\"; the game shows a map of the road to Death Adder's castle between stages, but no source names where the tune plays."
       },

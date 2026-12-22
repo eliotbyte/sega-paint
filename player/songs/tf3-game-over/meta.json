@@ -46,10 +46,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/tf3/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "This is the Game Over jingle of Thunder Force III (Technosoft, 1990), by Toshiharu Yamanishi. It lasts a few seconds."
       },

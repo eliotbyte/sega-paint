@@ -59,8 +59,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ros/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ros/ros-labyrinth.png",
+        "caption": "Round 8"
       },
       {
         "title": "Labyrinth",

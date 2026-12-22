@@ -84,12 +84,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ps4/ps4-rykros-field.png",
+        "caption": "Rykros"
       },
       {
         "title": "Rykros Field",
-        "text": "Rykros Field is the music of the planet Rykros in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. The sound test calls it Ryucross Field."
+        "text": "Rykros Field is the music of the planet Rykros in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo. The sound test calls it Ryucross Field."
       },
       {
         "title": "A hidden planet",

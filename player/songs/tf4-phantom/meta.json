@@ -1,0 +1,48 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 2",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth bass 4",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Phantom (Stage 8 Boss)",
+        "text": "Phantom is the boss music of Stage 8 of Thunder Force IV (Technosoft, 1992), for Evil Core. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "An insect",
+        "text": "Evil Core looks like an insect, says StrategyWiki. It waits behind a level that is almost all mini-bosses."
+      }
+    ]
+  }
+}

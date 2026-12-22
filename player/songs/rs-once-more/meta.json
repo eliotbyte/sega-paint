@@ -89,10 +89,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rs/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Once More...",
         "text": "Once More... is the continue screen music of Ristar (Sega, 1995). Tomoko Sasaki composed it."
       },

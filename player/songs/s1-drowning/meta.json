@@ -41,10 +41,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s1/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Drowning",
         "text": "The drowning tune of Sonic the Hedgehog (Sega, 1991) is the warning jingle that plays when Sonic has been under water too long. It is credited to sound programmer Yukifumi Makino, not to the game's main composer Masato Nakamura."
       },

@@ -31,10 +31,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rx/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Player Death",
         "text": "This short jingle of Ranger X (Sega, 1993) plays when Ranger X is destroyed. Yoshinobu Hiraiwa composed it."
       },

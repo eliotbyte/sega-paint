@@ -23,7 +23,7 @@
     },
     "L4": {
       "name": "Synth bass",
-      "role": "bass",
+      "role": "lead",
       "color": "#4cc24c"
     },
     "L5": {
@@ -45,10 +45,6 @@
   "samples": [],
   "info": {
     "pages": [
-      {
-        "picture": "../_games/tf4/title.png",
-        "caption": "Title screen"
-      },
       {
         "title": "Tan Tan Ta Ta Ta Tan (Configuration)",
         "text": "Tan Tan Ta Ta Ta Tan is the music of the configuration screen of Thunder Force IV (Technosoft, 1992), opened by holding buttons while pressing START on the title screen. Toshiharu Yamanishi composed it."

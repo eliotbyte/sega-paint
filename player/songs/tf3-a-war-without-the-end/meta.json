@@ -8,7 +8,7 @@
     },
     "L1": {
       "name": "Synth bass",
-      "role": "lead",
+      "role": "bass",
       "color": "#ff5d8f"
     },
     "L2": {
@@ -51,8 +51,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/tf3/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/tf3/tf3-a-war-without-the-end.png",
+        "caption": "Ending"
       },
       {
         "title": "A War Without the End (Ending)",

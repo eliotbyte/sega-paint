@@ -31,8 +31,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ecco/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ecco/ecco-open-ocean.png",
+        "caption": "Open Ocean"
       },
       {
         "title": "Open Ocean",

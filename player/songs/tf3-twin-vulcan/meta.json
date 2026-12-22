@@ -1,0 +1,58 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pad 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Pad 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Twin Vulcan (Stage 2 Boss)",
+        "text": "Twin Vulcan is the boss music of Gorgon, the lava planet of Thunder Force III (Technosoft, 1990). Tomomi Ohtani composed it."
+      },
+      {
+        "title": "Two machines",
+        "text": "Twin Vulcan is a pair of machines that circle the screen and fire at intervals, says Sega Retro. Their weak spots are the search radars."
+      }
+    ]
+  }
+}

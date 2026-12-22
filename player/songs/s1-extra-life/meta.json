@@ -54,10 +54,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s1/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Extra Life",
         "text": "The extra life jingle of Sonic the Hedgehog (Sega, 1991) lasts three seconds. Sonic gets an extra life by collecting 100 rings. Sega Retro lists the jingle as \"1-UP\" and credits it to Masato Nakamura."
       },

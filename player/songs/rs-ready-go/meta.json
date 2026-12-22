@@ -73,8 +73,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rs/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/rs/rs-ready-go.png",
+        "caption": "Bonus stage"
       },
       {
         "title": "Ready... Go!!",

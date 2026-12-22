@@ -1,0 +1,48 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "Omake 2",
+        "text": "This tune is hidden in the sound test of Thunder Force IV (Technosoft, 1992): the bonus (omake) tunes open only after the game is beaten, on any difficulty. Takeshi Yoshida composed it."
+      },
+      {
+        "title": "Two by Yoshida",
+        "text": "Of the ten bonus tunes, the rip credits only Omake 2 and Omake 3 to Takeshi Yoshida. The other eight are by Toshiharu Yamanishi."
+      }
+    ]
+  }
+}

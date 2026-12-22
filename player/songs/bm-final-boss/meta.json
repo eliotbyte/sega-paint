@@ -36,12 +36,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/bm/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/bm/bm-final-boss.png",
+        "caption": "Mr. Freeze"
       },
       {
         "title": "Final Boss",
-        "text": "This is the music of the last fight of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), against Mr. Freeze, says a fan's track list, matched to the rip by order and length, Jesper Kyd composed it."
+        "text": "This is the music of the last fight of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), against Mr. Freeze, says a fan's track list, matched to the rip by order and length. Jesper Kyd composed it."
       },
       {
         "title": "Electronic",

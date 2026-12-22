@@ -59,8 +59,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s3d/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/s3d/s3d-robotnik.png",
+        "caption": "Robotnik"
       },
       {
         "title": "Robotnik",

@@ -31,12 +31,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/cv/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/cv/cv-mysterious-curse.png",
+        "caption": "Password"
       },
       {
         "title": "Mysterious Curse (Password)",
-        "text": "Mysterious Curse is the music of the password screen of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+        "text": "Mysterious Curse is the music of the password screen of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
       },
       {
         "title": "Passwords",

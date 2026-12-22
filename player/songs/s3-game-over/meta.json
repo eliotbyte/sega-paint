@@ -92,10 +92,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s3/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "This is the Game Over jingle of Sonic 3 & Knuckles (Sega, 1994), composed and arranged by Jun Senoue. Sonic 3D, Sonic Generations and Sonic Mania used it again."
       },

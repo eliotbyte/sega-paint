@@ -99,6 +99,8 @@ const GLYPHS = {
   '>': 'o..|.o.|..o|.o.|o..', '_': '...|...|...|...|ooo', '·': '.|.|o|.|.', '•': '..|oo|oo|..|..', '×': '...|o.o|.o.|o.o|...',
   '→': '....|..o.|oooo|..o.|....', '←': '....|.o..|oooo|.o..|....', '|': 'o|o|o|o|o', '…': '.....|.....|.....|.....|o.o.o',
   '~': '....|.o.o|o.o.|....|....', '@': '.oo.|o.oo|o.oo|o...|.oo.',
+  '«': '....|.o.o|o.o.|.o.o|....', '»': '....|o.o.|.o.o|o.o.|....', '“': 'o.o|o.o|...|...|...', '”': 'o.o|o.o|...|...|...', '„': '...|...|...|o.o|o.o',
+  '№': 'o..o...|oo.o.o.|o.ooo.o|o..o.o.|o..o...',
   '$': '.oo|oo.|.o.|.oo|oo.', '^': '.o.|o.o|...|...|...', '°': 'oo|oo|..|..|..',
   // Cyrillic capitals
   'А': '.o.|o.o|ooo|o.o|o.o', 'Б': 'ooo|o..|oo.|o.o|oo.', 'В': 'oo.|o.o|oo.|o.o|oo.', 'Г': 'ooo|o..|o..|o..|o..',
@@ -115,7 +117,7 @@ const FONT = {};
 for (const [ch, s] of Object.entries(GLYPHS)) if (s) FONT[ch] = s.split('|');
 const UNKNOWN = ['ooo', 'o.o', 'o.o', 'o.o', 'ooo'];
 export const FONT_H = 5;
-const glyphOf = (ch) => FONT[ch] || FONT[ch.toUpperCase()] || UNKNOWN;
+const glyphOf = (ch) => FONT[ch] || FONT[ch.toUpperCase()] || FONT[ch.normalize('NFD')[0].toUpperCase()] || UNKNOWN; // é as E
 export function textWidth(text) {
   let w = 0;
   for (const ch of String(text)) w += glyphOf(ch)[0].length + 1;

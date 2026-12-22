@@ -80,10 +80,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/gh/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Continue",
         "text": "This is the continue screen music of Gunstar Heroes (Treasure, 1993), a short loop by Norio Hanzawa."
       },

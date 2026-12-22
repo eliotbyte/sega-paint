@@ -36,10 +36,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/vm/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Options",
         "text": "The options screen of Vectorman (BlueSky Software, 1995) has a tune of its own. The menu lists sound effects, music, difficulty, a music test, a sound test, the buttons and an information screen."
       },

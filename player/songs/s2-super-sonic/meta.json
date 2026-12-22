@@ -50,10 +50,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Super Sonic",
         "text": "The Super Sonic tune of Sonic the Hedgehog 2 (Sega, 1992) plays when Sonic turns into Super Sonic. According to Wikipedia, he can only do that after collecting all seven Chaos Emeralds, and then by collecting 50 rings."
       },

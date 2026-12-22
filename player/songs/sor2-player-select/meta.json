@@ -50,8 +50,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/sor2/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/sor2/sor2-player-select.png",
+        "caption": "Select player"
       },
       {
         "title": "Player Select",

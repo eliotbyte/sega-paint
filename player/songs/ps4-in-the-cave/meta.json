@@ -64,12 +64,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ps4/ps4-in-the-cave.png",
+        "caption": "A cave"
       },
       {
         "title": "In the Cave",
-        "text": "In the Cave is the music of basements, tunnels and caves in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+        "text": "In the Cave is the music of basements, tunnels and caves in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
       },
       {
         "title": "First dungeon",

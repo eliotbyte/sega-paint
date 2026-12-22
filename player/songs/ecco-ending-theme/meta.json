@@ -31,8 +31,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ecco/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ecco/ecco-ending-theme.png",
+        "caption": "Ending"
       },
       {
         "title": "Ending Theme",

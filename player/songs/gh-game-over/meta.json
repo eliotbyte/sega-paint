@@ -80,10 +80,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/gh/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Game Over",
         "text": "This six-second jingle is known as the Game Over music of Gunstar Heroes (Treasure, 1993). Norio Hanzawa composed the music of the game."
       },

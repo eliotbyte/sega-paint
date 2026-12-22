@@ -36,12 +36,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/cv/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/cv/cv-arduous-journey.png",
+        "caption": "The map"
       },
       {
         "title": "Arduous Journey (Map Theme)",
-        "text": "Arduous Journey is the music of the map screen between the stages of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki, Michiru Yamane composed it."
+        "text": "Arduous Journey is the music of the map screen between the stages of Castlevania: Bloodlines (Konami, 1994), says the Castlevania Wiki, a fan wiki. Michiru Yamane composed it."
       },
       {
         "title": "Across Europe",

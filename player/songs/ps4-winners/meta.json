@@ -49,12 +49,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ps4/ps4-winners.png",
+        "caption": "Victory"
       },
       {
         "title": "Winners!",
-        "text": "Winners! is the victory jingle of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo."
+        "text": "Winners! is the victory jingle of Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo."
       },
       {
         "title": "Joined",

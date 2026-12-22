@@ -1,0 +1,66 @@
+{
+  "game": "Thunder Force III",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Tom 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Tom 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/tf3/tf3-be-menaced-by-orn.png",
+        "caption": "CHA OS"
+      },
+      {
+        "title": "Be Menaced by Orn (Stage 8 Boss)",
+        "text": "Be Menaced by Orn is the music of the final boss of Thunder Force III (Technosoft, 1990), the bio-computer CHA OS. Tomomi Ohtani composed it."
+      },
+      {
+        "title": "A favorite",
+        "text": "Leon Staton of Video Game Music Online rated Be Menaced by Orn among the best final boss themes of any shooter."
+      },
+      {
+        "title": "Two phases",
+        "text": "The final boss first hides in a large shell that shoots spreads of bullets, says the Thunder Force Wiki. Then its body drifts free and throws wheels of fireballs."
+      }
+    ]
+  }
+}

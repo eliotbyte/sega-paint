@@ -70,8 +70,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s3d/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/s3d/s3d-bonus-stage.png",
+        "caption": "Bonus stage"
       },
       {
         "title": "Bonus Stage",

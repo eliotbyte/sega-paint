@@ -1,0 +1,62 @@
+{
+  "game": "Thunder Force IV",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [],
+  "info": {
+    "pages": [
+      {
+        "title": "The Breaker (Stage 6 Boss)",
+        "text": "The Breaker is the boss music of Stage 6 of Thunder Force IV (Technosoft, 1992), Volbados, for Spark Lancer. Toshiharu Yamanishi composed it."
+      },
+      {
+        "title": "The smaller one is tougher",
+        "text": "\"The mini-boss is tougher than the real boss,\" says StrategyWiki about Volbados: it has eight small lasers, and its canisters grow back."
+      },
+      {
+        "title": "Part two",
+        "text": "Stage 6 opens the second half of the game, says Japanese Wikipedia. The ORN Empire is beaten by then, and a new enemy called Faust takes its place."
+      }
+    ]
+  }
+}

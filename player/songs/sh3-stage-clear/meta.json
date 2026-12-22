@@ -55,8 +55,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/sh3/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/sh3/sh3-stage-clear.png",
+        "caption": "Round clear"
       },
       {
         "title": "Stage Clear",

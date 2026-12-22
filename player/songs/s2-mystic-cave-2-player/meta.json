@@ -72,12 +72,20 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/s2/s2-mystic-cave-2-player.png",
+        "caption": "Mystic Cave, 2 players"
       },
       {
         "title": "Mystic Cave (2 Player)",
         "text": "Mystic Cave Zone is one of the three levels of the two-player race in Sonic the Hedgehog 2 (Sega, 1992), and this is the music for it, a separate arrangement. Sega Retro lists it as number 03 in the game's table of music."
+      },
+      {
+        "title": "Split screen",
+        "text": "The two-player mode of Sonic the Hedgehog 2 took six months to develop, says Wikipedia. Two players race on a split screen and are ranked in five ways, by score, time, rings and item boxes."
+      },
+      {
+        "title": "One of the joys",
+        "text": "The two-player tunes of Sonic the Hedgehog 2 are \"one of my greatest joys about the soundtrack\", wrote the Sonic Stadium reviewer BlitzChris in 2010."
       }
     ]
   }

@@ -81,8 +81,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/rs/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/rs/rs-greedy-game.png",
+        "caption": "Greedy"
       },
       {
         "title": "Greedy Game",

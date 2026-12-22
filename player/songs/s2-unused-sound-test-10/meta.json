@@ -72,10 +72,6 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/s2/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Unused (Sound Test 10)",
         "text": "This tune is in Sonic the Hedgehog 2 (Sega, 1992), but the game never plays it. It is number 10 in the table of music, and Sega Retro marks it as not used. It can only be heard in the sound test."
       },

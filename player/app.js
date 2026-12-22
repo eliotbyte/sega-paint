@@ -4827,7 +4827,33 @@ function aboutFits(title, t) {
 // The pages as shown: a text too long for one box goes on over the next ones under the same title,
 // broken between sentences (between words only for a sentence longer than a box).
 const aboutLaid = new WeakMap();
+// The stories in Russian: songs/_games/<prefix>/ru.json, English text -> Russian (tools/song_ru.py), read when RU is
+// chosen; a text that is not there stays in English.
+const LANG_KEY = 'segapaint:lang';
+S.lang = (() => { try { return localStorage.getItem(LANG_KEY) === 'ru' ? 'ru' : 'en'; } catch { return 'en'; } })();
+const ruTexts = new Map(), ruInfos = new WeakMap(); // prefix -> texts, null while loading; info -> the same in Russian
+function setLang(lang) {
+  S.lang = lang; S.aboutPage = 0;
+  try { localStorage.setItem(LANG_KEY, lang); } catch { /* remembered only for now */ }
+}
+function inLang(info) {
+  if (S.lang !== 'ru') return info;
+  let ru = ruInfos.get(info);
+  if (ru) return ru;
+  const prefix = S.song.game === "Skitchin'" ? 'skitchin' : S.doc.dir.split('-')[0]; // its songs have none of their own
+  if (!ruTexts.has(prefix)) {
+    ruTexts.set(prefix, null);
+    fetch(`songs/_games/${prefix}/ru.json`).then((r) => (r.ok ? r.json() : {})).then((t) => ruTexts.set(prefix, t), () => ruTexts.delete(prefix));
+  }
+  const t = ruTexts.get(prefix);
+  if (!t) return info;
+  const tr = (s) => (s && Object.hasOwn(t, s) ? t[s] : s);
+  ru = { ...info, pages: info.pages.map((p) => ({ ...p, title: tr(p.title), text: tr(p.text), caption: tr(p.caption) })) };
+  ruInfos.set(info, ru);
+  return ru;
+}
 function aboutPages(info) {
+  info = inLang(info);
   let out = aboutLaid.get(info);
   if (out) return out;
   out = [];
@@ -4841,7 +4867,7 @@ function aboutPages(info) {
       else if (/\s/.test(u)) for (const word of u.split(/ +/)) add(word, ' ');
       else cur = u;
     };
-    for (const s of String(p.text).split(/(?<=[.!?]['"’”)]?) +/)) add(s, ' ');
+    for (const s of String(p.text).split(/(?<=[.!?]['"’”»)]?) +/)) add(s, ' ');
     if (cur) out.push({ ...p, text: cur });
   }
   aboutLaid.set(info, out);
@@ -4850,6 +4876,13 @@ function aboutPages(info) {
 function drawAbout(x, y, w, info) {
   const T = ui.T, pages = aboutPages(info), n = pages.length;
   if (panelHead(x, y, w, ABOUT_H, 'DESCRIPTION', 'about', PANEL_HEAD)) return;
+  // the stories' language, in the bar left of the fold button
+  const other = S.lang === 'ru' ? 'en' : 'ru', lit = hot('aboutLang'), down = lit && pressed('aboutLang');
+  frame(x + w - 28, y + 2, 14, 10, T.edge, 'listItem', T.face);
+  fill(x + w - 27, y + 3, 12, 8, down ? T.sel : lit ? T.hover : T.face);
+  shadowText(S.lang.toUpperCase(), x + w - 21 - (textWidth(S.lang) >> 1), y + 5, down ? T.selInk : T.panelInk);
+  round(x + w - 28, y + 2, 14, 10, T.edge, 'tbs', 'listItem', ...boxTone(down ? T.sel : T.face));
+  region(x + w - 28, y + 2, 14, 10, { id: 'aboutLang', cursor: 'pointer', tip: other === 'ru' ? 'Stories in Russian' : 'Stories in English', click: () => setLang(other) });
   const k = S.aboutPage = Math.max(0, Math.min(n - 1, S.aboutPage || 0)), p = pages[k];
   const turn = (d) => { S.aboutPage = (S.aboutPage + d + n) % n; };
   const px = x + ((w - PIC_W) >> 1), py = y + PANEL_HEAD + 1;

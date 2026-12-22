@@ -56,12 +56,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/ps4/ps4-field-motavia.png",
+        "caption": "Motavia"
       },
       {
         "title": "Field Motavia",
-        "text": "Field Motavia is the music of the overworld of Motavia in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki, It was composed by Izuho Numata, credited as Ippo. Motavia is turning back into desert as climate machines from a thousand years ago fail."
+        "text": "Field Motavia is the music of the overworld of Motavia in Phantasy Star IV (Sega, 1993), says the Phantasy Star Wiki, a fan wiki. It was composed by Izuho Numata, credited as Ippo. Motavia is turning back into desert as climate machines from a thousand years ago fail."
       },
       {
         "title": "A western",

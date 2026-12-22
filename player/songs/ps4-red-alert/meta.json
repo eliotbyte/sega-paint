@@ -64,12 +64,8 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/ps4/title.png",
-        "caption": "Title screen"
-      },
-      {
         "title": "Red Alert",
-        "text": "Red Alert plays in Phantasy Star IV (Sega, 1993) when the story takes a sudden, dangerous turn, says the Phantasy Star Wiki, a fan wiki, The sound test spells it Red Alart. It was composed by Izuho Numata, credited as Ippo."
+        "text": "Red Alert plays in Phantasy Star IV (Sega, 1993) when the story takes a sudden, dangerous turn, says the Phantasy Star Wiki, a fan wiki. The sound test spells it Red Alart. It was composed by Izuho Numata, credited as Ippo."
       },
       {
         "title": "Zio",

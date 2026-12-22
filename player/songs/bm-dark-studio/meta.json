@@ -36,12 +36,12 @@
   "info": {
     "pages": [
       {
-        "picture": "../_games/bm/title.png",
-        "caption": "Title screen"
+        "picture": "../_games/bm/bm-dark-studio.png",
+        "caption": "Tea Time"
       },
       {
         "title": "Dark Studio",
-        "text": "Dark Studio is the music of the third level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"Tea Time!\", says a fan's track list, matched to the rip by order and length, The Mad Hatter builds a robot army in his surreal lair. Jesper Kyd composed it."
+        "text": "Dark Studio is the music of the third level of the Mega Drive The Adventures of Batman & Robin (Sega, 1995), \"Tea Time!\", says a fan's track list, matched to the rip by order and length. The Mad Hatter builds a robot army in his surreal lair. Jesper Kyd composed it."
       },
       {
         "title": "A bad copy",
