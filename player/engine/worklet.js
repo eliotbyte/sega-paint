@@ -30,7 +30,7 @@ class SegaPlayer extends AudioWorkletProcessor {
         this.main.setTimeline(m.tl, pos);
         break;
       }
-      case 'seek': this.main.seek(m.pos); this.report(); break;
+      case 'seek': this.main.seek(m.pos); this.main.jumps = m.jumps || 0; this.report(); break; // jumps: into its repeat
       case 'play': this.playing = true; break;
       case 'pause': this.playing = false; this.report(); break;
       case 'mute': this.main.setMute(m.ym, m.psg); break;

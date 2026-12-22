@@ -11,6 +11,8 @@ import { PATCH_EXT, isPatchFile, readPatchFile, regsToTfi, regsToDmp, guessSprit
 import { clone as fmClone, TYPES as FM_TYPES, BLANK as FM_BLANK, KNOBS as FM_KNOBS, OP_PARAMS as FM_OP_PARAMS, VOICE_PARAMS as FM_VOICE_PARAMS, ALG_GRAPH, SLOT_OF_OP, isCarrier, getParam as fmGetParam, setParam as fmSetParam, setKnob, nudgeKnob, knobLive as fmKnobLive, mutate as fmMutate, envelope as fmEnvelope } from './fmedit.js';
 import { BUDGETS as SMP_BUDGETS, SONG_BUDGET_KB, budgetsFor, STEPS as SMP_STEPS, decodeAudio, trimSilence, guessPitch, peaks as wavePeaks, bytesFor, render as renderSample, fitOptions } from './sampler.js';
 import { drawVis, VIS_MODES } from './vis.js';
+import { drawHome, homeKey } from './home.js';
+import { LANGS, openMagazine, magazineOpen, drawMagazine, magazineNext, preloadMagazine } from './magazine.js';
 import { ui, initScreen, resizeScreen, beginFrame, endFrame, region, hot, pressed, fill, frame, round, boxTone, text, shadowText, bevel, dither, ants, strip, stripW, BIG, SMALL, button, field, focusField, blurField } from './gui.js';
 
 const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:chip', OLD_SOUND_KEY = 'segapaint:sound', OUTPUT_KEY = 'segapaint:output',
@@ -77,7 +79,7 @@ const S = {
   analog: true, // the output: the chips' own (digital) or through a console's analog stage (warmer treble, more bass, hiss)
   preset: 'sega', // the sound as Settings offers it: SOUND_PRESETS, or 'custom' (the chip and the output as chosen)
   flyout: false, menu: false, dlg: null, layerScroll: 0,
-  fold: { layers: false, about: false, playlist: false, side: false }, aboutPage: 0, // the left column's panels folded to their title bars (side: the whole column hidden); the Description page shown
+  fold: { layers: false, playlist: false, side: false }, home: true, // the left column's panels folded to their title bars (side: the whole column hidden); the main menu is shown
   pl: { scroll: 0, games: null }, // the Playlist panel: its scroll and the games unfolded (null: the game of the song open)
 };
 window.SEGA = S; // handy for debugging in the console
@@ -230,7 +232,7 @@ function setupSong(song, bank) {
     L.sounds = L.palette;
     L.sel = L.sounds[0];
   }
-  Object.assign(S, { undo: [], redo: [], drag: null, hover: null, dirty: false, mixMuted: '', layerScroll: 0, aboutPage: 0 });
+  Object.assign(S, { undo: [], redo: [], drag: null, hover: null, dirty: false, mixMuted: '', layerScroll: 0 });
   S.hidden.clear(); S.muted.clear(); S.solo.clear(); S.sel.clear(); S.layers = new Set();
   S.active = Math.max(0, song.layers.findIndex((l) => l.role === 'bass'));
   S.layers = new Set(song.layers.map((_, i) => i)); // a song opens with all its tracks chosen
@@ -1074,18 +1076,18 @@ async function switchRef(i) {
 // Loop off: a song from the games that ends goes on to the next song of its game (the last one stops there).
 // Not with unsaved changes: the song being edited stays open.
 async function playNext() {
-  const i = refIndex(), next = S.refs[i + 1];
+  const i = refIndex(), next = magazineOpen() ? S.refs.find((r) => r.dir === magazineNext(S.doc.dir)) : S.refs[i + 1]; // in the magazine: as its story goes
   if (S.loop || i < 0 || S.dirty || !next || (next.game || '') !== (S.refs[i].game || '')) return;
   try { await openDoc({ kind: 'ref', dir: next.dir }); } catch (e) { console.error(e); tell(`Could not open the song: ${e.message}`); return; }
   if (!S.playing) togglePlay();
 }
 
-function seekToStep(s) {
-  const pos = Math.max(0, playedTime(stepTime(S.song, s)));
+function seekToStep(s) { seekToPos(Math.max(0, playedTime(stepTime(S.song, s)))); }
+function seekToPos(pos, jumps = 0) { // jumps: times already played through
   S.followHold = false;
-  S.pos = pos; S.jumps = 0; S.posAt = performance.now(); // a seek starts the repeats over (the renderer's too)
+  S.pos = pos; S.jumps = jumps; S.posAt = performance.now(); // a seek starts the repeats over (the renderer's too)
   S.runFrom = pos; // the icons played before go back
-  post({ type: 'seek', pos });
+  post({ type: 'seek', pos, jumps });
 }
 
 async function previewNote(L, n) {
@@ -1490,6 +1492,10 @@ function drawLayer(L, active, s0, s1, pos, only = null) {
     // on the staff a note with grace notes glows (its light tone around it); they are shown when it is opened
     const glow = legBlink ? ui.T.ink : n.g?.length && !only ? toneInk(L, !active, 0) : null;
     const [x] = drawNoteSprite(sp, at, noteY(L, n) + dy + bounce, !active, glow);
+    if (n.g?.length && !only && !riding && !rested) { // and has a dot for each of them (up to four) under it
+      const c = Math.min(4, n.g.length), y0 = noteY(L, n) + 5;
+      for (let j = 0; j < c; j++) fill(x + 1 + 3 * j, y0, 2, 2, toneInk(L, !active, 0));
+    }
     if (S.playing && active && !off && !only && pos >= n._t) sparkFor(L, n, at, noteY(L, n) + dy + bounce, riding, pos, ps);
     if (n._slide && !riding && !rested) drawGliss(L, n, x + 10, active);
     if (only && n.g?.length) drawGraces(L, n);
@@ -1497,10 +1503,10 @@ function drawLayer(L, active, s0, s1, pos, only = null) {
 }
 
 // Grace notes (n.g, engine/song.js expandGraces) are edited one note at a time: a pen click on a note (FM, PSG)
-// opens its grace notes (S.ge); the staff then shows only that note and them, until a click on empty space, Esc,
+// or a double click with the cursor opens its grace notes (S.ge); the staff then shows only that note and them, until a click on empty space, Esc,
 // another tool or another track. In it the pen, the fill, the pipette, the eraser and the volume / stereo bars work
 // on single grace notes. Valid S.ge or null.
-const GRACE_TOOLS = new Set(['pen', 'fill', 'pick', 'erase', 'vol', 'pan']);
+const GRACE_TOOLS = new Set(['pen', 'select', 'fill', 'pick', 'erase', 'vol', 'pan']);
 function graceEdit() {
   const ge = S.ge;
   if (!ge) return null;
@@ -1509,7 +1515,14 @@ function graceEdit() {
 }
 function openGraces(L, n) {
   S.ge = { L, note: n };
-  showStatus(`Grace notes of ${noteName(n.p)}`, 'Click the note or a grace note: one more · drag a grace note: pitch / time · click empty space or Esc: done');
+  showStatus(`Grace notes of ${noteName(n.p)}`, `${S.tool === 'select' ? 'Double-click' : 'Click'} the note or a grace note: one more · drag a grace note: pitch / time · click empty space or Esc: done`);
+}
+// The second click on the same thing within 0.4 s (the cursor tool).
+let lastClick = { on: null, at: 0 };
+function doubleClick(on) {
+  const now = performance.now(), yes = !!on && lastClick.on === on && now - lastClick.at < 400;
+  lastClick = { on: yes ? null : on, at: now };
+  return yes;
 }
 function closeGraces() { if (S.ge) { S.ge = null; showStatus(''); } }
 // Grace note i of n as a note of its own (its sound: its own, else its note's).
@@ -2481,7 +2494,7 @@ function staffDown(x, y, e) {
       showStatus(`Picked ${snd ? snd.name : M.name}`);
       return;
     }
-    if (S.tool === 'pen') { // drag up / down: its pitch; left / right: how early (the first move decides which)
+    if (S.tool === 'pen' || S.tool === 'select') { // drag up / down: its pitch; left / right: how early (the first move decides which)
       pushUndo();
       const gr = h.note.g, gap0 = gr[h.i].t - (h.i + 1 < gr.length ? gr[h.i + 1].t : 0);
       S.drag = { mode: 'grace', L: M, note: h.note, i: h.i, x0: x, y0: y, axis: null, gap0, ts0: gr.map((x) => x.t), moved: false };
@@ -2534,7 +2547,7 @@ function staffDown(x, y, e) {
     const grab = () => { // every selected note remembers where it was and which track it is in
       const own = noteOwners();
       pushUndo();
-      S.drag = { mode: 'move', L, s0: stepAt(x), d0: rowAt(y), orig: new Map([...S.sel].map((m) => [m, { s: m.s, p: m.p, g: m.g?.map((x) => x.p), L: own.get(m) || L }])), moved: false };
+      S.drag = { mode: 'move', L, s0: stepAt(x), d0: rowAt(y), orig: new Map([...S.sel].map((m) => [m, { s: m.s, p: m.p, g: m.g?.map((x) => x.p), L: own.get(m) || L }])), moved: false, hit: n, hitL: h.L || L };
     };
     if (n && S.sel.has(n)) { grab(); return; }
     if (n) {
@@ -2745,7 +2758,18 @@ function staffUp() {
     return;
   }
   if (mode === 'move') {
-    if (!moved) { S.undo.pop(); return; }
+    if (!moved) { // two clicks on one note: into it, to its grace notes (inside: one more)
+      S.undo.pop();
+      const { hit, hitL } = drag;
+      if (doubleClick(hit) && graceable(hitL)) {
+        if (graceEdit()?.note === hit) { pushUndo(); addGrace(hitL, hit, hit.g?.length || 0); }
+        else {
+          if (multiLayer() || activeLayer() !== hitL) selectLayer(S.song.layers.indexOf(hitL));
+          openGraces(hitL, hit);
+        }
+      }
+      return;
+    }
     for (const [n, o] of drag.orig) enforceColumnSel(o.L, n);
     for (const [n, o] of drag.orig) trimOverlaps(o.L, n);
     afterEdit();
@@ -2770,7 +2794,9 @@ function staffUp() {
     return;
   }
   if (mode === 'grace') { // a click on a grace note: one more before it; a drag: its pitch or its time
-    if (moved) afterEdit(); else if (!drag.axis) addGrace(L, note, drag.i); else { S.undo.pop(); updateDocUI(); }
+    if (moved) afterEdit();
+    else if (!drag.axis && (S.tool !== 'select' || doubleClick(note.g[drag.i]))) addGrace(L, note, drag.i); // the cursor: a double click
+    else { S.undo.pop(); updateDocUI(); }
     return;
   }
   if (mode === 'tail') {
@@ -2949,7 +2975,7 @@ function staffStatus(h) {
 
 // ---------- tools ----------
 const TOOLS = [
-  { tool: 'select', icon: 'arrow', tip: 'Arrow: select and move notes · A' },
+  { tool: 'select', icon: 'arrow', tip: 'Arrow: select and move notes, double-click: grace notes · A' },
   { tool: 'pen', icon: 'pen', tip: 'Pen: draw notes · Q' },
   { tool: 'erase', icon: 'eraser', tip: 'Eraser: erase notes · W' },
   { tool: 'fill', icon: 'bucket', tip: 'Fill: swap a sound for the picked one · B' },
@@ -4430,6 +4456,8 @@ function menuItems() {
     null,
     { label: 'Import…', key: 'Ctrl+I', click: () => $('anyFile').click() },
     { label: 'Export…', key: 'Ctrl+E', click: openExport },
+    null,
+    { label: 'Main menu', click: goHome },
   ];
 }
 function drawMenu(x, y) { popMenu(x, y, menuItems(), () => { S.menu = false; }); }
@@ -4480,6 +4508,20 @@ function draw() {
   beginFrame();
   fill(0, 0, W, H, T.bg);
   if (!S.song) { endFrame(); requestAnimationFrame(draw); return; }
+  if (!S.magAsked && S.refs?.length && performance.now() > 4000) { S.magAsked = true; preloadMagazine({ refs: () => S.refs, prefix: gamePrefix, lang: () => S.lang }); }
+  if (magazineOpen()) {
+    drawMagazine();
+    if (S.dlg) { drawDialog(); drawDialogTip(); }
+    endFrame(); drawPointer(); nextFrame();
+    return;
+  }
+
+  if (S.home) {
+    drawHome(homeApi());
+    if (S.dlg) { drawDialog(); drawDialogTip(); }
+    endFrame(); drawPointer(); nextFrame();
+    return;
+  }
 
   const row2 = MARGIN + TB_H + 2;
   const trY = H - MARGIN - TB_H;
@@ -4524,17 +4566,15 @@ function draw() {
   drawSonic(lastPosStep);
   drawOverview(sx, st.y + st.h + 2, sw, ovH, lastPosStep);
   }
-  if (showLayers) { // the left column: LAYERS, the song's Description (songs from the games), the Playlist in the rest
+  if (showLayers) { // the left column: LAYERS, the Playlist in the rest
     if (sideT < 1) { // sliding: drawn moved left, cut at its right edge, and nothing on it takes the mouse
       g.save(); g.beginPath(); g.rect(0, 0, sx - 2, H); g.clip(); g.translate(sideW - LPW - 2, 0);
       sideSlide = ui.still = true;
     }
-    const colH = trY - 2 - row2, info = songInfo();
-    const aboutH = info ? panelShownH('about', ABOUT_H) + 2 : 0;
+    const colH = trY - 2 - row2;
     const plMin = S.refs.length && S.doc.kind === 'ref' ? panelShownH('playlist', PL_MIN) + 2 : 0;
-    const lh = drawLayers(MARGIN, row2, lpw, colH - aboutH - plMin);
-    if (info) drawAbout(MARGIN, row2 + lh + 2, lpw, info);
-    if (plMin) drawPlaylist(MARGIN, row2 + lh + 2 + aboutH, lpw, colH - lh - 2 - aboutH);
+    const lh = drawLayers(MARGIN, row2, lpw, colH - plMin);
+    if (plMin) drawPlaylist(MARGIN, row2 + lh + 2, lpw, colH - lh - 2);
     if (sideSlide) { g.restore(); sideSlide = ui.still = false; }
   }
   drawPalette(sx, row2, sw);
@@ -4706,7 +4746,7 @@ function drawFlyout() {
 }
 
 // ---------- the left column's panels: a title bar with − (fold to the bar) / + (unfold), like Photoshop's ----------
-const PANEL_HEAD = 14, ABOUT_H = 116, PIC_W = 124, PIC_H = 86, FOLD_MS = 180;
+const PANEL_HEAD = 14, FOLD_MS = 180;
 // How open a panel is, 0..1 (eased): folding and unfolding take FOLD_MS.
 const foldAnim = {}; // key -> { t, at }
 const foldOpen = (key) => animOpen(key, S.fold[key] ? 0 : 1);
@@ -4807,107 +4847,62 @@ function drawLayers(x, y, w, maxH) {
   return panelShownH('layers', h);
 }
 
-// ---------- Description: pictures and pages about a song from the games (meta.json "info", tools/song_info.py) ----------
-const songInfo = () => (S.doc?.kind === 'ref' && S.song.info?.pages?.length ? S.song.info : null);
-const infoPics = new Map();
-function infoPicture(url) {
-  let im = infoPics.get(url);
-  if (!im) { im = new Image(); im.src = url; infoPics.set(url, im); }
-  return im.complete && im.naturalWidth ? im : null;
+// ---------- the magazine (magazine.js) and the main menu (home.js) ----------
+const gamePrefix = (dir) => (S.refs.find((r) => r.dir === dir)?.game === "Skitchin'" ? 'skitchin' : dir.split('-')[0]); // its songs have none of their own
+// How long the song sounds from its start to its end: in listening mode with its loop once more.
+function playedLength() {
+  const tl = S.modelTl, end = tl?.end || S.song.end;
+  return end + (listenOn() && !S.song.once && tl?.loopStart >= 0 ? end - tl.loopStart : 0);
 }
-// Does a text page fit the picture box? Same layout as drawAbout: title 10 px, lines 7 px, 3 px between paragraphs.
-function aboutFits(title, t) {
-  let ty = 3 + (title ? 10 : 0), last = 0;
-  for (const para of String(t || '').split('\n')) {
-    for (const _ of wrapText(para, PIC_W - 4)) { last = ty; ty += 7; }
-    ty += 3;
+// A page of paper turning: a soft breath of noise, a little different every time.
+const PAPER_S = 0.36;
+async function rustle() {
+  await ensureAudio();
+  const { ctx } = S;
+  ctx.resume();
+  const n = Math.round(ctx.sampleRate * PAPER_S), buf = ctx.createBuffer(1, n, ctx.sampleRate), d = buf.getChannelData(0);
+  const top = 0.38 + Math.random() * 0.12, k = 44100 / ctx.sampleRate;
+  let a = 0, b = 0, slow = 0, sway = 0;
+  for (let i = 0; i < n; i++) {
+    const t = i / n, w = Math.random() * 2 - 1, cut = (0.1 + 0.1 * Math.sin(Math.PI * t)) * k; // twice through a low pass: no hiss
+    a += (w - a) * cut; b += (a - b) * cut;
+    slow += (b - slow) * 0.03 * k;
+    sway += (Math.random() * 2 - 1 - sway) * 0.002 * k; // the sheet does not slide evenly
+    const env = t < top ? Math.sin(Math.PI / 2 * t / top) ** 2 : Math.cos(Math.PI / 2 * (t - top) / (1 - top)) ** 2;
+    d[i] = (b - slow) * env * (1 + Math.max(-0.7, Math.min(1, sway * 14)));
   }
-  return last + 5 <= PIC_H;
+  const src = ctx.createBufferSource(), g = ctx.createGain();
+  src.buffer = buf; g.gain.value = 0.42 * outVolume();
+  src.connect(g).connect(ctx.destination);
+  src.start();
 }
-// The pages as shown: a text too long for one box goes on over the next ones under the same title,
-// broken between sentences (between words only for a sentence longer than a box).
-const aboutLaid = new WeakMap();
-// The stories in Russian: songs/_games/<prefix>/ru.json, English text -> Russian (tools/song_ru.py), read when RU is
-// chosen; a text that is not there stays in English.
+function readMagazine() {
+  S.home = false;
+  openMagazine({
+    closed: goHome, volume: () => ({ v: S.volume / 3, silent: S.silent }), setVolume: (v) => setVolume(v * 3), mute: toggleMute,
+    refs: () => S.refs, prefix: gamePrefix, lang: () => S.lang, setLang, busy: () => !!S.dlg,
+    state: () => ({ dir: S.doc.kind === 'ref' ? S.doc.dir : null, playing: S.playing, pos: listenOn() ? playedSeconds() : displayPos() / RATE, len: playedLength() / RATE }),
+    play: playRef, toggle: togglePlay,
+    open: (dir) => switchRef(S.refs.findIndex((r) => r.dir === dir)), rustle,
+    seek: (f) => {
+      const t = f * playedLength(), end = S.modelTl?.end || S.song.end;
+      if (t < end) seekToPos(t); else seekToPos(t - (playedLength() - end), 1);
+    },
+  });
+}
+// The main menu: the magazine or the editor. From the editor: the File menu; from the magazine: Esc or its X.
+function goHome() { S.menu = false; S.home = true; }
+const homeApi = () => ({
+  lang: S.lang, setLang, refs: S.refs, ready: !!S.refs?.length, magazine: readMagazine, editor: () => { S.home = false; },
+  song: S.doc?.kind === 'ref' ? S.refs.find((r) => r.dir === S.doc.dir) : null, playing: S.playing, toggle: togglePlay, prefix: gamePrefix,
+});
+// The language of the magazine and the main menu.
 const LANG_KEY = 'segapaint:lang';
-S.lang = (() => { try { return localStorage.getItem(LANG_KEY) === 'ru' ? 'ru' : 'en'; } catch { return 'en'; } })();
-const ruTexts = new Map(), ruInfos = new WeakMap(); // prefix -> texts, null while loading; info -> the same in Russian
+S.lang = (() => { try { const l = localStorage.getItem(LANG_KEY); return Object.hasOwn(LANGS, l) ? l : 'en'; } catch { return 'en'; } })();
 function setLang(lang) {
-  S.lang = lang; S.aboutPage = 0;
+  S.lang = lang;
   try { localStorage.setItem(LANG_KEY, lang); } catch { /* remembered only for now */ }
 }
-function inLang(info) {
-  if (S.lang !== 'ru') return info;
-  let ru = ruInfos.get(info);
-  if (ru) return ru;
-  const prefix = S.song.game === "Skitchin'" ? 'skitchin' : S.doc.dir.split('-')[0]; // its songs have none of their own
-  if (!ruTexts.has(prefix)) {
-    ruTexts.set(prefix, null);
-    fetch(`songs/_games/${prefix}/ru.json`).then((r) => (r.ok ? r.json() : {})).then((t) => ruTexts.set(prefix, t), () => ruTexts.delete(prefix));
-  }
-  const t = ruTexts.get(prefix);
-  if (!t) return info;
-  const tr = (s) => (s && Object.hasOwn(t, s) ? t[s] : s);
-  ru = { ...info, pages: info.pages.map((p) => ({ ...p, title: tr(p.title), text: tr(p.text), caption: tr(p.caption) })) };
-  ruInfos.set(info, ru);
-  return ru;
-}
-function aboutPages(info) {
-  info = inLang(info);
-  let out = aboutLaid.get(info);
-  if (out) return out;
-  out = [];
-  for (const p of info.pages) {
-    if (p.picture || aboutFits(p.title, p.text)) { out.push(p); continue; }
-    let cur = '';
-    const add = (u, sep) => {
-      const cand = cur ? cur + sep + u : u;
-      if (aboutFits(p.title, cand)) cur = cand;
-      else if (cur) { out.push({ ...p, text: cur }); cur = ''; add(u, sep); }
-      else if (/\s/.test(u)) for (const word of u.split(/ +/)) add(word, ' ');
-      else cur = u;
-    };
-    for (const s of String(p.text).split(/(?<=[.!?]['"’”»)]?) +/)) add(s, ' ');
-    if (cur) out.push({ ...p, text: cur });
-  }
-  aboutLaid.set(info, out);
-  return out;
-}
-function drawAbout(x, y, w, info) {
-  const T = ui.T, pages = aboutPages(info), n = pages.length;
-  if (panelHead(x, y, w, ABOUT_H, 'DESCRIPTION', 'about', PANEL_HEAD)) return;
-  // the stories' language, in the bar left of the fold button
-  const other = S.lang === 'ru' ? 'en' : 'ru', lit = hot('aboutLang'), down = lit && pressed('aboutLang');
-  frame(x + w - 28, y + 2, 14, 10, T.edge, 'listItem', T.face);
-  fill(x + w - 27, y + 3, 12, 8, down ? T.sel : lit ? T.hover : T.face);
-  shadowText(S.lang.toUpperCase(), x + w - 21 - (textWidth(S.lang) >> 1), y + 5, down ? T.selInk : T.panelInk);
-  round(x + w - 28, y + 2, 14, 10, T.edge, 'tbs', 'listItem', ...boxTone(down ? T.sel : T.face));
-  region(x + w - 28, y + 2, 14, 10, { id: 'aboutLang', cursor: 'pointer', tip: other === 'ru' ? 'Stories in Russian' : 'Stories in English', click: () => setLang(other) });
-  const k = S.aboutPage = Math.max(0, Math.min(n - 1, S.aboutPage || 0)), p = pages[k];
-  const turn = (d) => { S.aboutPage = (S.aboutPage + d + n) % n; };
-  const px = x + ((w - PIC_W) >> 1), py = y + PANEL_HEAD + 1;
-  if (p.picture) {
-    const im = infoPicture(info.base + p.picture);
-    if (im) g.drawImage(im, px, py, PIC_W, PIC_H); else dither(px, py, PIC_W, PIC_H, T.dim);
-  } else {
-    let ty = py + 3;
-    if (p.title) { shadowText(fitText(p.title, PIC_W - 4), px + 2, ty, T.head); ty += 10; }
-    for (const para of String(p.text || '').split('\n')) {
-      for (const line of wrapText(para, PIC_W - 4)) { if (ty + 5 <= py + PIC_H) shadowText(line, px + 2, ty, T.ink); ty += 7; }
-      ty += 3;
-    }
-  }
-  region(px, py, PIC_W, PIC_H, { id: 'aboutPage', cursor: 'pointer', tip: 'Next page', click: () => turn(1), wheel: (e) => turn(e.deltaY > 0 ? 1 : -1) });
-  // ◀ 2/5 · caption ▶
-  const ny = y + ABOUT_H - PANEL_HEAD;
-  strip(x, ny, [{ id: 'aboutPrev', icon: 'left', tip: 'Previous page', click: () => turn(-1) }], SMALL);
-  strip(x + w - 14, ny, [{ id: 'aboutNext', icon: 'right', tip: 'Next page', click: () => turn(1) }], SMALL);
-  const num = `${k + 1}/${n}`, cap = p.caption || p.title || '';
-  const label = cap ? `${num} · ${fitText(cap, w - 36 - textWidth(num) - 8)}` : num;
-  shadowText(label, x + ((w - textWidth(label)) >> 1), ny + 5, T.dim);
-  panelEnd(x, y, w, ABOUT_H, PANEL_HEAD);
-}
-
 // ---------- Playlist: the songs from the games, folded by game; a click plays one ----------
 const PL_MIN = PANEL_HEAD + 4 * 13 + 1;
 async function playRef(dir) {
@@ -5206,6 +5201,7 @@ window.addEventListener('keydown', (e) => {
     else if (k === 'Enter') { e.preventDefault(); dialogOk(); }
     return;
   }
+  if (S.home) { if (homeKey(e, homeApi())) e.preventDefault(); return; }
   if (S.menu || S.flyout || S.scaleMenu || S.rulerMenu) {
     if (k === 'Escape') { S.menu = false; S.flyout = false; S.scaleMenu = false; S.rulerMenu = null; return; }
     S.menu = false; S.flyout = false; S.scaleMenu = false; S.rulerMenu = null;
@@ -5281,6 +5277,7 @@ const SOUND_ACCEPT = SOUND_EXT.map((x) => '.' + x);
 // Import (menu, Ctrl+I) and files dropped on the window go the same way: sound files (.spsound .spkit) to My sounds
 // as they are, FM patch files through the import list, an audio file through the sample import, a .json is a song.
 function importFiles(files) {
+  S.home = false;
   const parent = S.dlg?.kind === 'track' ? S.dlg : null;
   const sounds = files.filter((f) => isSoundFile(f.name)), patches = files.filter((f) => isPatchFile(f.name)), song = files.find((f) => /\.json$/i.test(f.name));
   const audio = files.find((f) => isSampleFile(f.name));

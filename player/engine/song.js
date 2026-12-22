@@ -154,7 +154,7 @@ function mixSamples(song, bank, tb, muted) {
   });
   evs.sort((a, b) => a.T - b.T);
   const dt = 44100 / song.mixRate;
-  const avg = song.dacMix === 'avg';
+  const avg = song.dacMix === 'avg', own = avg || song.dacMix === 'sum';
   const slots = [null, null, null, null];
   let t = evs.length ? evs[0].T : 0, ei = 0, enabled = false, active = 0, loopMarked = song.loopStart < 0;
   // song.dacStalls { t0, period, len: [...] } (Sonic 3's Z80, from the rip): once a video frame (period, from t0) the
@@ -181,14 +181,14 @@ function mixSamples(song, bank, tb, muted) {
     if (!active) continue;
     if (!enabled) { tb.push(t, KIND_YM0, 0x2b, 0x80); enabled = true; }
     // song.dacMix 'avg' (Ristar's Z80): two voices, out = their mean, a silent one counting as 80; each voice plays
-    // at its own step
+    // at its own step. 'sum' (Contra: Hard Corps' Z80): added up as below, but each voice at its own step too
     let out = avg ? (sum + 0x80 * (2 - Math.min(2, active))) >> 1 : sum - 0x80 * (active - 1);
     out = out < 0 ? 0 : out > 255 ? 255 : out;
     tb.push(t, KIND_YM0, 0x2a, out);
     for (let k = 0; k < 4; k++) {
       const v = slots[k];
       if (!v) continue;
-      v.pos += !avg && active > 1 && k !== lead ? 1 : v.step;
+      v.pos += !own && active > 1 && k !== lead ? 1 : v.step;
       if (v.pos >= v.end) {
         if (v.loop >= 0) v.pos = v.loop + (v.pos - v.end);
         else slots[k] = null;
@@ -378,7 +378,7 @@ export function buildTimeline(song, pcm, muted = new Set()) {
         });
         const macEnd = macroLimit(T, n, end);
         for (const e of mac.ev) {
-          if (T + e[0] >= macEnd) break;
+          if (T + e[0] >= macEnd || e[4]) break;
           if (e[1] === 'f' && own) continue;
           if (e[1] === 'f') {
             const [eb, ef] = fmTranspose(e[2], e[3], k);
@@ -391,6 +391,15 @@ export function buildTimeline(song, pcm, muted = new Set()) {
           }
         }
         if (!held && !(n === carry && end >= songEnd)) tb.push(end, KIND_YM0, 0x28, code);
+        // levels the driver goes on writing while the note dies away (e[4]): only as recorded, not at another length
+        if (!held && (n.md == null || n.md === n.d)) for (const e of mac.ev) {
+          const t = T + e[0];
+          if (!e[4] || t < end) continue;
+          if (t >= Math.min(nextT, songEnd)) break;
+          const reg = e[2] + c3, v = vol(e[2], e[3]);
+          shadow.set(reg, v);
+          tb.push(t, part, reg, v);
+        }
       }
     } else if (L.kind === 'psg' || L.kind === 'noise') {
       const c = L.ch, lat = c << 5;

@@ -1,0 +1,14 @@
+Photographs in this folder. All were cropped, made smaller and redrawn in the colours of the Mega Drive.
+
+cover.png          Yuzo Koshiro, 2006. Photo by Keith Mlynarski, http://gamemusicfreak.blogspot.com/
+                   Free to use with attribution. https://commons.wikimedia.org/wiki/File:Y%C5%ABz%C5%8D_Koshiro.jpg
+hisaishi.png       Joe Hisaishi in Paris, 2011. Photo by citykane, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+                   https://commons.wikimedia.org/wiki/File:Joe_Hisaishi_2011.jpg
+space-harrier.png  Photo by 空練, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); this version is under the same licence
+                   https://commons.wikimedia.org/wiki/File:Spaceharrier.jpg
+pc88.png           Photo by phreakindee, CC BY 1.0 (https://creativecommons.org/licenses/by/1.0/)
+                   https://commons.wikimedia.org/wiki/File:NEC_PC-8801,_Sony_KV-1311CR_and_NEC_PC-6082A_20160816.jpg
+pc88-keys.png      Photo by phreakindee, CC0. https://commons.wikimedia.org/wiki/File:NEC_PC-8801_with_keyboard.jpg
+tb303.png          Photo by Steve Sims, CC0. https://commons.wikimedia.org/wiki/File:Roland_TB-303_Panel.jpg
+
+Screenshots: druaga.png (The Tower of Druaga, Namco), ys.png and ys2.png (Ys and Ys II for the PC-88, Nihon Falcom).
