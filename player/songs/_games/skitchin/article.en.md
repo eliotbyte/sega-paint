@@ -31,7 +31,7 @@ Deep fry, liver, jerky, chicken, tuna. Van Dyck was trying to think of the stran
 ![A photo for the advertising](cover-7.png)
 ## Los Angeles. Varnish | crunchy-bumpkin
 ![Los Angeles](los-angeles.png)
-In other cities the tune belongs to the guitars or the bleeper. In Crunchy Bumpkin an FM voice steps forward, and it is as if the city were being varnished.
+In other cities the tune belongs to the guitars or the bleeper. In Crunchy Bumpkin a glassy synth steps forward, and it is as if the city were being varnished.
 Skates were at the height of fashion. The hospitals had noticed too: 37 thousand injured in a year.
 ## Washington. Chug | chug-wagon
 ![Washington](washington.png)

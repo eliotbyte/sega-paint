@@ -96,9 +96,14 @@ export function addMySounds(recs) {
 }
 export const catOf = (sec) => { const c = loadCatalog(); return [...c.my.filter((x) => x.type === sec), ...c.games.flatMap((g) => g[sec] || [])]; };
 export const allSounds = () => SECTIONS.flatMap((sec) => catOf(sec));
+let byKey = null;
 export function findSound(key) {
-  const all = allSounds();
-  return all.find((x) => x.key === key) || all.find((x) => x.key.toLowerCase() === key.toLowerCase()) || null;
+  const c = loadCatalog();
+  if (byKey?.my !== c.my.length) { // key -> sound, the first of each
+    byKey = { my: c.my.length, exact: new Map(), any: new Map() };
+    for (const x of allSounds()) { const low = x.key.toLowerCase(); if (!byKey.exact.has(x.key)) byKey.exact.set(x.key, x); if (!byKey.any.has(low)) byKey.any.set(low, x); }
+  }
+  return byKey.exact.get(key) || byKey.any.get(key.toLowerCase()) || null;
 }
 
 // ---------- a song as the app loads it ----------

@@ -1,0 +1,68 @@
+{
+  "game": "The Ooze",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L2": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L3": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    }
+  ]
+}

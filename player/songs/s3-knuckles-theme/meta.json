@@ -1,5 +1,5 @@
 {
-  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "game": "Sonic the Hedgehog 3",
   "layers": {
     "L0": {
       "name": "FM 1",
@@ -7,78 +7,28 @@
       "color": "#ffb020"
     },
     "L1": {
-      "name": "FM 2",
-      "role": "lead",
+      "name": "Perc",
+      "role": "bass",
       "color": "#ff5d8f"
     },
     "L2": {
-      "name": "FM 3",
-      "role": "lead",
-      "color": "#a06bff"
-    },
-    "L3": {
-      "name": "FM 4",
-      "role": "lead",
-      "color": "#5a7bff"
-    },
-    "L4": {
-      "name": "FM 5",
-      "role": "lead",
-      "color": "#4cc24c"
-    },
-    "L5": {
-      "name": "PSG 1",
-      "role": "psg",
-      "color": "#ff6a3d"
-    },
-    "L6": {
-      "name": "PSG 2",
-      "role": "psg",
-      "color": "#2fb8e8"
-    },
-    "L7": {
-      "name": "Noise",
-      "role": "noise",
-      "color": "#e6b800"
-    },
-    "L8": {
       "name": "Drums",
       "role": "sample",
-      "color": "#1fbfa5"
+      "color": "#a06bff"
     }
   },
   "samples": [
     {
-      "name": "Cymbal",
-      "sprite": "cymbal"
+      "name": "Snare 1",
+      "sprite": "snare"
     },
     {
-      "name": "Perc 3 d",
-      "sprite": "bolt"
+      "name": "Snare 2",
+      "sprite": "snare"
     },
     {
-      "name": "Perc 2 c",
-      "sprite": "bolt"
-    },
-    {
-      "name": "Crash",
-      "sprite": "cymbal"
+      "name": "Kick",
+      "sprite": "drum"
     }
-  ],
-  "info": {
-    "pages": [
-      {
-        "title": "Knuckles' Theme",
-        "text": "This is Knuckles' theme in Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version. Howard Drossin's album Virtual Sonic credits it to him; Masaru Setsumaru arranged it."
-      },
-      {
-        "title": "Dreds",
-        "text": "Knuckles was designed by Takashi Yuda and named by Pamela Kelly, says Wikipedia. He was planned as \"Dreds\"."
-      },
-      {
-        "title": "Green first",
-        "text": "Knuckles was first green, says Sonic Retro. He was made red after a focus group with children."
-      }
-    ]
-  }
+  ]
 }

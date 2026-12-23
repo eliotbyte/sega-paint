@@ -1,0 +1,36 @@
+{
+  "game": "Zombies Ate My Neighbors",
+  "layers": {
+    "L0": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L1": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L4": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#a06bff"
+    }
+  },
+  "samples": []
+}

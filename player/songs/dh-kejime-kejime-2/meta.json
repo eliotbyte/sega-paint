@@ -1,0 +1,57 @@
+{
+  "game": "Dynamite Headdy",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pad",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 4",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    }
+  ]
+}

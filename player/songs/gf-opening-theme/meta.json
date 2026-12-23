@@ -1,0 +1,41 @@
+{
+  "game": "Garfield: Caught in the Act",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L2": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L3": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L4": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    }
+  ]
+}

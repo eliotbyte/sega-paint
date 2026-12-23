@@ -15,7 +15,7 @@ for (const c of allSounds().filter((x) => x.ins)) {
   const regs = c.ins.regs, v = regsToVoice(regs);
   for (const P of all) {
     const val = getParam(regs, P);
-    if (P.op) { const o = v.ops[SLOT_OF_OP[P.op - 1]], spp = parseSpp(writeSpp(soundRecord(c.key))); assert.equal(getParam(spp.ins.regs, P), val, `${c.key} ${P.name}`); assert.ok(val >= P.lo && val <= P.hi); if (P.field === 'tl') assert.equal(val, o.tl); }
+    if (P.op) { const o = v.ops[SLOT_OF_OP[P.op - 1]], spp = parseSpp(writeSpp(soundRecord(c.key))); assert.equal(getParam(spp.ins.regs, P) + 0, val + 0, `${c.key} ${P.name}`); assert.ok(val >= P.lo && val <= P.hi); if (P.field === 'tl') assert.equal(val, o.tl); }
     else assert.equal(val, v[P.field], `${c.key} ${P.name}`);
     // set to another value and back: only that field changes
     const other = val === P.hi ? P.lo : val + 1, r2 = setParam(regs, P, other);

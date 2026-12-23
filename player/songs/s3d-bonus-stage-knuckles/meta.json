@@ -1,0 +1,64 @@
+{
+  "game": "Sonic 3D Blast",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Perc 4",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Perc 3 a",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 b",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 c",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Perc 3 d",
+      "sprite": "bolt"
+    }
+  ]
+}

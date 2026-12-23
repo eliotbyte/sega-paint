@@ -1,0 +1,46 @@
+{
+  "game": "Garfield: Caught in the Act",
+  "layers": {
+    "L0": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L5": {
+      "name": "FM 6",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#e6b800"
+    }
+  },
+  "samples": []
+}

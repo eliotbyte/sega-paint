@@ -86,20 +86,28 @@ export function linesOf(f, text, room, whole = false) {
 
 // ---------- shading ----------
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-const tones = new Map();
-// A pattern with `n` of every 16 pixels in the colour.
-export function tone(g, color, n) {
-  n = Math.max(0, Math.min(16, Math.round(n)));
-  const key = color + n;
+const tones = new Map(); // key -> pattern
+// A pattern of size x size pixels, those in the colour where on(x, y) says.
+function pattern(g, key, color, size, on) {
   let p = tones.get(key);
   if (!p) {
     // as a plain picture: a pattern from a canvas is copied between memory and graphics card at every fill, 5 ms each
-    const cv = window.OffscreenCanvas ? new OffscreenCanvas(4, 4) : newCanvas(4, 4), c = cv.getContext('2d');
+    const cv = window.OffscreenCanvas ? new OffscreenCanvas(size, size) : newCanvas(size, size), c = cv.getContext('2d');
     c.fillStyle = color;
-    BAYER.forEach((v, i) => { if (v < n) c.fillRect(i & 3, i >> 2, 1, 1); });
+    for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) if (on(x, y)) c.fillRect(x, y, 1, 1);
     tones.set(key, (p = g.createPattern(cv.transferToImageBitmap?.() || cv, 'repeat')));
   }
   return p;
+}
+// A pattern with `n` of every 16 pixels in the colour.
+export function tone(g, color, n) {
+  n = Math.max(0, Math.min(16, Math.round(n)));
+  return pattern(g, color + n, color, 4, (x, y) => BAYER[y * 4 + x] < n);
+}
+// As dark as 6 of 16, for a whole screen. There every other column (and row) of the Bayer pattern has twice the pixels of the
+// one beside it, which shows as stripes, on a small scale most of all. This one has three in every eight of each.
+export function evenTone(g, color) {
+  return pattern(g, color + 'even', color, 8, (x, y) => (x + y) % 2 === 0 && (x + 3 * y) % 8 !== 6);
 }
 export function shade(g, x, y, w, h, color, n) { if (n > 0) { g.fillStyle = tone(g, color, n); g.fillRect(x, y, w, h); } }
 // From the first colour at the top to the last at the bottom, through all of them.

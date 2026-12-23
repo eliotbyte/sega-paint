@@ -1,0 +1,51 @@
+{
+  "game": "The Ooze",
+  "layers": {
+    "L0": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L1": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#e6b800"
+    },
+    "L2": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L3": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L4": {
+      "name": "Organ",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L6": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Closed hat",
+      "sprite": "hihat"
+    }
+  ]
+}

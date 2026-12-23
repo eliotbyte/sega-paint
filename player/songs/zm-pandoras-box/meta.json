@@ -1,0 +1,21 @@
+{
+  "game": "Zombies Ate My Neighbors",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L1": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#ff5d8f"
+    }
+  },
+  "samples": []
+}

@@ -1,0 +1,88 @@
+{
+  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "layers": {
+    "L0": {
+      "name": "FM 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "FM 2",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "FM 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "FM 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "FM 5",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Perc",
+      "sprite": "bolt"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Cymbal",
+      "sprite": "cymbal"
+    }
+  ],
+  "info": {
+    "pages": [
+      {
+        "picture": "../_games/s3/title.png",
+        "caption": "Title screen"
+      },
+      {
+        "title": "Title Screen",
+        "text": "This is the title screen music of Sonic 3 & Knuckles (Sega, 1994), the two games Sonic 3 and Sonic & Knuckles locked together. This version is from Sonic & Knuckles: Howard Drossin's album Virtual Sonic credits it to him, and Masaru Setsumaru arranged it."
+      },
+      {
+        "title": "Two titles",
+        "text": "Sonic 3 has a different title theme, by Tomonori Sawada. His Sonic 3 jingles for the 1-up and invincibility are \"based off\" it, says Sonic Retro."
+      },
+      {
+        "title": "Cut in two",
+        "text": "Sonic 3 and Sonic & Knuckles were planned as one huge game. \"There were so many creative ideas that it would take too much time to develop such a massive project,\" said Roger Hector of Sega Technical Institute."
+      },
+      {
+        "title": "Lock-on",
+        "text": "Sonic & Knuckles came out on October 18, 1994, with a slot on top of the cartridge. With Sonic 3 locked on, the two halves play as one game."
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "game": "Sonic Spinball",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L3": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L4": {
+      "name": "Pad",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Piano 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Closed hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Kick 3",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ]
+}

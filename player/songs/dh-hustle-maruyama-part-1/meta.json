@@ -1,0 +1,124 @@
+{
+  "game": "Dynamite Headdy",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "PSG 3",
+      "role": "psg",
+      "color": "#e6b800"
+    },
+    "L8": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#1fbfa5"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Open hat 1",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Closed hat 1",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 3",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Closed hat 2",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Open hat 2",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 5",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 6",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 7",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 8",
+      "sprite": "snare"
+    },
+    {
+      "name": "Open hat 3",
+      "sprite": "hihat"
+    }
+  ]
+}

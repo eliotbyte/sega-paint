@@ -1,0 +1,47 @@
+{
+ "version": 238,
+ "small": {
+  "close": {
+   "frames": 1
+  },
+  "gear": {
+   "frames": 1
+  }
+ },
+ "cursors": {
+  "arrow": {
+   "frames": 1,
+   "hot": [
+    0,
+    0
+   ]
+  },
+  "pointer": {
+   "frames": 1,
+   "hot": [
+    5,
+    0
+   ]
+  }
+ },
+ "pictures": {
+  "button": {
+   "frames": 1,
+   "slice": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "listItem": {
+   "frames": 1,
+   "slice": [
+    2,
+    2,
+    2,
+    2
+   ]
+  }
+ }
+}

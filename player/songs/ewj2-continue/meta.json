@@ -1,0 +1,64 @@
+{
+  "game": "Earthworm Jim 2",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#5a7bff"
+    },
+    "L1": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#2fb8e8"
+    },
+    "L3": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#ff6a3d"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Voice 1",
+      "sprite": "ghost"
+    },
+    {
+      "name": "Voice 2",
+      "sprite": "ghost"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Open hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    }
+  ]
+}

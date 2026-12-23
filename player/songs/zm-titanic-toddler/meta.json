@@ -1,0 +1,46 @@
+{
+  "game": "Zombies Ate My Neighbors",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L2": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L3": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    }
+  ]
+}

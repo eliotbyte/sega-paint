@@ -1,0 +1,63 @@
+{
+  "game": "ToeJam & Earl in Panic on Funkotron",
+  "layers": {
+    "L0": {
+      "name": "Piano 1",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L1": {
+      "name": "Synth bass 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass 2",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L4": {
+      "name": "Piano 2",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L5": {
+      "name": "Synth bass 3",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "Noise",
+      "role": "noise",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    }
+  ]
+}

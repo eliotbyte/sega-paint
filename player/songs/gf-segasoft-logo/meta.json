@@ -1,0 +1,36 @@
+{
+  "game": "Garfield: Caught in the Act",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L1": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L2": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L3": {
+      "name": "Strings 4",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Strings 5",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    }
+  },
+  "samples": []
+}

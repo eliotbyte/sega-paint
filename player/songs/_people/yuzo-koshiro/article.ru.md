@@ -3,7 +3,6 @@
 % name Юдзо Косиро
 % accent #6a2fa0
 % cover ../_people/yuzo-koshiro/cover
-% credit Фото Косиро: Keith Mlynarski, gamemusicfreak.blogspot.com, Чикаго, 2006. Остальные с Wikimedia Commons: citykane, phreakindee, Steve Sims и другие, см. PHOTOS.txt.
 % plate РОДИЛСЯ В 1967, ТОКИО
 % plate КЛАВИШИ, PC-88, ГРОМКИЕ КЛУБЫ
 ## Ответь мне

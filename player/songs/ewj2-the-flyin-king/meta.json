@@ -1,0 +1,66 @@
+{
+  "game": "Earthworm Jim 2",
+  "layers": {
+    "L0": {
+      "name": "Lead 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L2": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "Lead 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L6": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": [
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ]
+}

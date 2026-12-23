@@ -1,0 +1,11 @@
+{
+  "game": "Zombies Ate My Neighbors",
+  "layers": {
+    "L0": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#ff5d8f"
+    }
+  },
+  "samples": []
+}

@@ -1,0 +1,41 @@
+{
+  "game": "Dynamite Headdy",
+  "layers": {
+    "L0": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L5": {
+      "name": "Perc",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Click",
+      "sprite": "star"
+    }
+  ]
+}

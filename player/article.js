@@ -6,7 +6,6 @@
 //   % accent #0a56c4          the game's colour
 //   % cover title.png         the picture of the opening page (m/cover.png, the title screen, is taken before it)
 //   % plate KONAMI, 1994      a line of facts beside it, up to four
-//   % credit Photos: ...      who took the photographs, in grey at the end
 //   ## Section heading | song-dir song-dir ...
 //   ![Caption](picture.png)   the caption only when it says what cannot be seen; else ![](picture.png)
 //   Paragraphs, one a line.

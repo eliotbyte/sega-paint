@@ -1,0 +1,36 @@
+{
+  "game": "Earthworm Jim 2",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L1": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Pad",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L3": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Synth 3",
+      "role": "lead",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": []
+}

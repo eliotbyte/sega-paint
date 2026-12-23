@@ -1,5 +1,5 @@
 {
-  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "game": "Sonic the Hedgehog 3",
   "layers": {
     "L0": {
       "name": "FM 1",
@@ -37,8 +37,8 @@
       "color": "#2fb8e8"
     },
     "L7": {
-      "name": "PSG 3",
-      "role": "psg",
+      "name": "Noise",
+      "role": "noise",
       "color": "#e6b800"
     },
     "L8": {
@@ -49,32 +49,16 @@
   },
   "samples": [
     {
-      "name": "Perc",
-      "sprite": "bolt"
+      "name": "Snare",
+      "sprite": "snare"
     },
     {
       "name": "Kick",
       "sprite": "drum"
     },
     {
-      "name": "Cymbal",
+      "name": "Crash",
       "sprite": "cymbal"
     }
-  ],
-  "info": {
-    "pages": [
-      {
-        "picture": "../_games/s3/s3-game-complete.png",
-        "caption": "All clear"
-      },
-      {
-        "title": "Game Complete",
-        "text": "This is the All Clear fanfare at the end of Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version by Howard Drossin. He confirmed in 2008 that Masaru Setsumaru arranged it."
-      },
-      {
-        "title": "Not all of it",
-        "text": "\"I wrote a lot music for Sonic 3 but I don't know how much of it got in,\" Howard Drossin said in 2008."
-      }
-    ]
-  }
+  ]
 }

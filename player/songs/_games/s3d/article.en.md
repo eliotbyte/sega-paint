@@ -36,9 +36,10 @@ Maeda warms the music of Diamond Dust as it goes. The console was dying, and he 
 Out of the snow, straight into a volcano. The lifts move only if you spin on them like a top. In the first act the tune waits seven seconds while you work out how.
 ![Volcano Valley, act 2](s3d-volcano-valley-zone-act-2.png)
 And do not say nobody warned you: Tails and Knuckles stand here with their bonus stages for the last time. Leave without all seven emeralds, and there will be no real ending.
-## Knuckles without music | s3d-bonus-stage s3d-emerald
+## Knuckles gets his tune back | s3d-bonus-stage s3d-bonus-stage-knuckles s3d-emerald
 ![The special stage](s3d-bonus-stage.png)
-A bridge, rings, bombs, as in Sonic 2. The cassette had two tunes, one for Tails and one for Knuckles, and the cartridge had room for one. The other did turn up two years later, in the park of Sonic Adventure.
+A bridge, rings, bombs, as in Sonic 2. The cassette had two tunes, one for Tails and one for Knuckles, and the cartridge had room for one.
+Knuckles' tune waited two years and turned up on the Dreamcast. In Sonic Adventure there is an amusement park called Twinkle Park, with a castle in the middle, and in the castle they play this. Here you can hear how it sounded on the Mega Drive, before it lost its place: short, bouncy, with drums tumbling downstairs at the end.
 ![All the emeralds collected](s3d-emerald.png)
 The emerald still rings as it did in the very first game.
 ## Knock knock | s3d-gene-gadget-zone-act-1 s3d-gene-gadget-zone-act-2
@@ -58,6 +59,9 @@ There was to be another boss tune here, but Burton did not like it. Senoue remem
 ![The last fight](s3d-the-final-fight.png)
 Few have seen the eighth zone. Ten hits, six rings on the whole field, and a current through the floor. The Final Fight gathers its courage for seven seconds without drums.
 It is by Masaru Setsumaru, who also helped to make the sound program. His signature lies in the cartridge with a date: Sunday, 1 September 1996, two minutes past five in the afternoon. Somebody spent his day off with you.
+## The man who came back
+Twenty years later Burton opened a channel called GameHut and began to tell how it had all been done: where the film was hidden, and why the cartridge likes to be thumped. He put the cassette there as well, one tune at a time, once Sega had said yes. Knuckles' turn came in October 2019.
+[The game, once more] And at the end of 2017 he did what every author dreams of. He sat down with his own old game and put it right. In the Director's Cut Sonic stopped skidding like a cow on ice, passwords appeared, and races against the clock, and even a level editor. Collect every emerald, and you can turn gold, which nobody had managed here before. He made it at home and gave it away.
 ## Hand-me-downs | s3d-invincibility s3d-1-up s3d-act-complete s3d-continue s3d-game-over
 The end of an act is taken from Sonic 3 and played a little slower. The extra life comes from there too. But the invincibility is new, half a minute of it, and nobody has ever heard it out: the power goes first.
 ## Curtain | s3d-ending s3d-credits

@@ -1,0 +1,36 @@
+{
+  "game": "Vectorman 2",
+  "layers": {
+    "L0": {
+      "name": "Perc 1",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Perc 2",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#e6b800"
+    },
+    "L3": {
+      "name": "Pluck",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Pad 1",
+      "role": "bass",
+      "color": "#ff6a3d"
+    },
+    "L5": {
+      "name": "Pad 2",
+      "role": "bass",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": []
+}

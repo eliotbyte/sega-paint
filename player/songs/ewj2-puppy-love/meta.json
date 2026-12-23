@@ -1,0 +1,36 @@
+{
+  "game": "Earthworm Jim 2",
+  "layers": {
+    "L0": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Lead",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L2": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L4": {
+      "name": "Strings 3",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L5": {
+      "name": "Strings 4",
+      "role": "lead",
+      "color": "#2fb8e8"
+    }
+  },
+  "samples": []
+}

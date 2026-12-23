@@ -29,7 +29,7 @@ export class TimelineBuilder {
     }
     // pack (time bucket, index) into one float key and use the native numeric sort
     const keys = new Float64Array(n);
-    const IDX = 2 ** 22;
+    const IDX = 2 ** Math.max(1, Math.ceil(Math.log2(n))); // (exact up to 20 minutes with 8 million events)
     for (let i = 0; i < n; i++) keys[i] = Math.floor(Math.max(0, t[i]) * 16) * IDX + i;
     keys.sort();
     for (let i = 0; i < n; i++) {

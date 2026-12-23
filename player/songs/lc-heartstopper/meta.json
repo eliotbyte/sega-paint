@@ -1,0 +1,21 @@
+{
+  "game": "Light Crusader",
+  "layers": {
+    "L0": {
+      "name": "Synth bass 1",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth bass 2",
+      "role": "bass",
+      "color": "#a06bff"
+    }
+  },
+  "samples": []
+}

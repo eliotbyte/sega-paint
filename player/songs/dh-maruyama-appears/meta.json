@@ -1,0 +1,193 @@
+{
+  "game": "Dynamite Headdy",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Perc",
+      "role": "bass",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L5": {
+      "name": "Pluck 2",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L3": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": [
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 3",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 4",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 5",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 6",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 7",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 8",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 9",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 10",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 11",
+      "sprite": "snare"
+    },
+    {
+      "name": "Open hat",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 3",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 4",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 5",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 6",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 7",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 8",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 9",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 10",
+      "sprite": "drum"
+    },
+    {
+      "name": "Kick 11",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 12",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 13",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 14",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 15",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 16",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 17",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Snare 18",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick 12",
+      "sprite": "drum"
+    },
+    {
+      "name": "Snare 19",
+      "sprite": "snare"
+    },
+    {
+      "name": "Click",
+      "sprite": "star"
+    },
+    {
+      "name": "Snare 20",
+      "sprite": "snare"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    }
+  ]
+}

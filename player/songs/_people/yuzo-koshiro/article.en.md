@@ -3,7 +3,6 @@
 % name Yuzo Koshiro
 % accent #6a2fa0
 % cover ../_people/yuzo-koshiro/cover
-% credit Photo of Koshiro: Keith Mlynarski, gamemusicfreak.blogspot.com, Chicago, 2006. The others are from Wikimedia Commons: citykane, phreakindee, Steve Sims and others, see PHOTOS.txt.
 % plate BORN 1967, TOKYO
 % plate PIANO, PC-88, LOUD CLUBS
 ## Answer me

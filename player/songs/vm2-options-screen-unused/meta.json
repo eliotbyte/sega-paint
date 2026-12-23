@@ -1,0 +1,36 @@
+{
+  "game": "Vectorman 2",
+  "layers": {
+    "L0": {
+      "name": "Pluck 1",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L1": {
+      "name": "Pluck 2",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Pluck 3",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L4": {
+      "name": "Pluck 4",
+      "role": "bass",
+      "color": "#ff70c8"
+    },
+    "L5": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#4cc24c"
+    }
+  },
+  "samples": []
+}

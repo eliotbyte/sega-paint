@@ -1,0 +1,11 @@
+{
+  "game": "Rocket Knight Adventures",
+  "layers": {
+    "L0": {
+      "name": "Tom",
+      "role": "lead",
+      "color": "#ffb020"
+    }
+  },
+  "samples": []
+}

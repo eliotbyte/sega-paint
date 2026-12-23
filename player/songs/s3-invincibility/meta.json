@@ -1,5 +1,5 @@
 {
-  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "game": "Sonic the Hedgehog 3",
   "layers": {
     "L0": {
       "name": "FM 1",
@@ -8,7 +8,7 @@
     },
     "L1": {
       "name": "FM 2",
-      "role": "bass",
+      "role": "lead",
       "color": "#ff5d8f"
     },
     "L2": {
@@ -17,12 +17,12 @@
       "color": "#a06bff"
     },
     "L3": {
-      "name": "Lead 1",
+      "name": "Pluck 1",
       "role": "lead",
       "color": "#5a7bff"
     },
     "L4": {
-      "name": "Lead 2",
+      "name": "Pluck 2",
       "role": "lead",
       "color": "#4cc24c"
     },
@@ -37,44 +37,15 @@
       "color": "#2fb8e8"
     },
     "L7": {
-      "name": "PSG 3",
-      "role": "psg",
-      "color": "#e6b800"
-    },
-    "L8": {
       "name": "Drums",
       "role": "sample",
-      "color": "#1fbfa5"
+      "color": "#e6b800"
     }
   },
   "samples": [
     {
-      "name": "Perc",
-      "sprite": "bolt"
-    },
-    {
       "name": "Kick",
       "sprite": "drum"
-    },
-    {
-      "name": "Cymbal",
-      "sprite": "cymbal"
     }
-  ],
-  "info": {
-    "pages": [
-      {
-        "title": "Invincibility",
-        "text": "This is the invincibility music of Sonic 3 & Knuckles (Sega, 1994), also played for Super Sonic, in its Sonic & Knuckles version by Howard Drossin, arranged by Masaru Setsumaru."
-      },
-      {
-        "title": "Each half",
-        "text": "Sonic 3 and Sonic & Knuckles each had their own invincibility theme, says Sonic Retro. Locked together, they play the Sonic & Knuckles one."
-      },
-      {
-        "title": "Hired",
-        "text": "Howard Drossin was the in-house composer of Sega Technical Institute, says Sonic Retro. His music went mostly into Sonic & Knuckles; Sonic 3 gave him only a \"Special Thanks\"."
-      }
-    ]
-  }
+  ]
 }

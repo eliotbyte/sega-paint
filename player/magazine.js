@@ -5,7 +5,7 @@
 import { ui, fill, frame, round, region, hot, strip, stripW, shadowText, SMALL } from './gui.js';
 import { newCanvas, md, textWidth, fitText, drawText } from './pixel.js';
 import { loadArticle, loadPeople } from './article.js';
-import { loadPress, capOf, widthOf, print, breaker, linesOf, shade, gradient, snapCss, darker, tint } from './press.js';
+import { loadPress, capOf, widthOf, print, breaker, linesOf, shade, evenTone, gradient, snapCss, darker, tint } from './press.js';
 
 const WORDS = {
   en: { issue: 'In this issue', people: 'The people behind it', close: 'To the main menu · Esc', prev: 'Previous song', next: 'Next song', play: 'Play / pause · Space', home: 'Contents · Home',
@@ -255,8 +255,13 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
       const [cw, ch] = src.includes('/m/') && G.inner - MW >= 100 ? [MW, MH] : [PW, PH];
       float({ w: cw + 4, h: ch + 4, draw: (pg, px, py) => pg.items.push(['pic', src, px + 2, py + 2, cw, ch]) }, true);
     }
-    const [fa, fz] = beside(20);
-    for (const f of facts) y += plates([f], fa, y, fz - fa) + 2;
+    const [fa, fz] = beside(20), long = Math.max(...facts.join(' ').split(' ').map((t) => widthOf('bold', t)));
+    if (long <= fz - fa - 8) for (const f of facts) y += plates([f], fa, y, fz - fa) + 2;
+    else { // a word would break in two beside the picture: in twos under it
+      const half = (G.inner - 4) >> 1;
+      y = clear() + 2;
+      for (let k = 0; k < facts.length; k += 2) y += plates(facts.slice(k, k + 2), L, y, facts[k + 1] ? half : G.inner) + 3;
+    }
   }
   if (!large) y += 3;
   const wide1 = beside(17)[1] - beside(17)[0], word = Math.max(...art.title.split(' ').map((x) => widthOf('h2', x)));
@@ -383,7 +388,6 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
   y = clear();
   p.items.push(['r', R - 6, Math.min(y - 8, G.bottom - 6), 6, 6, accent]);
   const rest = spare.map((i) => pic(i));
-  if (art.credit) { y += 2; write('body', art.credit, LH, GREY); y += 6; } // who took the photographs
   while (rest.length > 1 && G.inner >= 2 * PW + 8 && y + PH + 8 <= G.bottom) wide(pair(rest.shift(), rest.shift()));
   if (rest.length === 1 && y + rest[0].h + 4 <= G.bottom) wide(rest[0]);
 }
@@ -411,7 +415,8 @@ function paintPage(i) {
       paintItem(g, ['band', 0, 0, G.pw, 15, c], issue);
       g.fillStyle = PAPER; g.fillRect(left ? 4 : G.pw - 4 - widthOf('bold', no) - 8, 2, widthOf('bold', no) + 8, 11);
       print(g, 'bold', no, left ? 8 : G.pw - 8 - widthOf('bold', no), 11, INK);
-      const t = p.name || '', tw = widthOf('bold', t);
+      const room = G.pw - 2 * (widthOf('bold', no) + 16), full = p.name || ''; // too long: what follows the colon, "The Hyperstone Heist"
+      const t = clip('bold', widthOf('bold', full) > room ? full.split(': ').pop() : full, room), tw = widthOf('bold', t);
       print(g, 'bold', t, (G.pw - tw) >> 1, 11, WHITE);
     }
     for (const it of p.items) paintItem(g, it, issue);
@@ -530,7 +535,7 @@ export function drawMagazine() {
   const T = ui.T, { W, H } = ui, { api } = mag, st = api.state(), lang = api.lang(), w = WORDS[lang];
   // the desk
   fill(0, 0, W, H, T.bg);
-  shade(ui.g, 0, 0, W, H, BLACK, 6);
+  fill(0, 0, W, H, evenTone(ui.g, BLACK));
   region(0, 0, W, H, { block: true, wheel: onWheel });
   if (mag.lang !== lang) {
     const gen = mag.lang = lang;

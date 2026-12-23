@@ -1,0 +1,31 @@
+{
+  "game": "Sonic Spinball",
+  "layers": {
+    "L0": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#e6b800"
+    },
+    "L1": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L2": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L3": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L4": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    }
+  },
+  "samples": []
+}

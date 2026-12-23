@@ -1,0 +1,11 @@
+{
+  "game": "Garfield: Caught in the Act",
+  "layers": {
+    "L0": {
+      "name": "Pluck",
+      "role": "lead",
+      "color": "#a06bff"
+    }
+  },
+  "samples": []
+}

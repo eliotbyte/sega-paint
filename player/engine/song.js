@@ -28,7 +28,7 @@ export function prepareSong(song) {
   for (const m of song.macros) {
     // pitched noise (m.tone: PSG 3's tone, which clocks noise modes 3 / 7) is transposed like a square
     if (m.noise) m.pitch = m.tone ? Math.round(hzMidi(psgHz(m.tone))) : 60;
-    else if (Array.isArray(m.base)) m.pitch = Math.round(hzMidi(fmHz(m.base[0], m.base[1])));
+    else if (Array.isArray(m.base)) m.pitch = m.base[1] ? Math.round(hzMidi(fmHz(m.base[0], m.base[1]))) : 24; // (no frequency: a noise of feedback alone)
     else m.pitch = Math.round(hzMidi(psgHz(m.base)));
   }
   for (const L of song.layers) {
@@ -153,25 +153,30 @@ function mixSamples(song, bank, tb, muted) {
     }
   });
   evs.sort((a, b) => a.T - b.T);
-  const dt = 44100 / song.mixRate;
   const avg = song.dacMix === 'avg', own = avg || song.dacMix === 'sum';
+  // a driver with one voice and no mixer (Sega's SMPS): every byte goes to the DAC, a faster sample only sends them
+  // sooner; skipping bytes to keep one output rate would dull it
+  const direct = !own && evs.every((e) => e.voice === evs[0].voice && !e.smp.pitched);
+  let dt = 44100 / song.mixRate;
   const slots = [null, null, null, null];
   let t = evs.length ? evs[0].T : 0, ei = 0, enabled = false, active = 0, loopMarked = song.loopStart < 0;
   // song.dacStalls { t0, period, len: [...] } (Sonic 3's Z80, from the rip): once a video frame (period, from t0) the
   // driver's update stops the sample stream for len[frame] samples: the DAC holds its byte, the sample does not move
-  const st = song.dacStalls;
-  let nextStall = Infinity;
-  const stallFrom = (x) => st.t0 + Math.max(0, Math.ceil((x - st.t0) / st.period)) * st.period;
-  if (st) nextStall = stallFrom(t);
+  // (a list: a driver with several clocks, each stopping the stream at its own period, as Konami's)
+  const stalls = [].concat(song.dacStalls || []).map((st) => ({ ...st, next: 0 }));
+  const stallFrom = (st, x) => st.t0 + Math.max(0, Math.ceil((x - st.t0) / st.period)) * st.period;
+  const restall = () => { for (const st of stalls) st.next = stallFrom(st, t); };
+  restall();
   const start = (e) => {
-    slots[e.voice] = { pos: e.smp.off, end: e.smp.off + e.smp.len, loop: e.smp.loop, step: e.step, stop: e.stop };
+    slots[e.voice] = { pos: e.smp.off, end: e.smp.off + e.smp.len, loop: e.smp.loop, step: direct ? 1 : e.step, stop: e.stop };
+    if (direct) dt = 44100 / song.mixRate / e.step;
     // the DAC sounds through FM channel 6's stereo bits: centre them, as GEMS does (an FM note there may have left
     // them on one side; the FM part writes its own pan again at its next note), or the note's own side (n.pan:
     // Ranger X pans its drums)
     tb.push(e.T, 1, 0xb6, e.pan);
   };
   while (ei < evs.length || active) {
-    if (!active && ei < evs.length && evs[ei].T > t) { t = evs[ei].T; if (st) nextStall = stallFrom(t); }
+    if (!active && ei < evs.length && evs[ei].T > t) { t = evs[ei].T; restall(); }
     // after the jump back to the loop start the chip still has the DAC state of the song end: restate it there
     if (!loopMarked && t >= song.loopStart) { loopMarked = true; if (enabled) tb.push(song.loopStart, KIND_YM0, 0x2b, 0x80); }
     while (ei < evs.length && evs[ei].T <= t) start(evs[ei++]);
@@ -197,10 +202,11 @@ function mixSamples(song, bank, tb, muted) {
       if (t >= v.stop || t + 2 * dt >= songEnd) slots[k] = null;
     }
     t += dt;
-    if (t >= nextStall) {
-      const k = Math.round((nextStall - st.t0) / st.period);
+    for (const st of stalls) {
+      if (t < st.next) continue;
+      const k = Math.round((st.next - st.t0) / st.period);
       t += st.len[Math.min(k, st.len.length - 1)] || 0;
-      nextStall = stallFrom(t + 1e-6);
+      st.next = stallFrom(st, t + 1e-6);
     }
     active = slots.filter(Boolean).length;
     // song.dacHold (Streets of Rage 2's Z80): the DAC stays on at the last byte when a sample ends, until the next one
@@ -301,21 +307,40 @@ export function startTime(song) {
   if (song.start == null) return Math.max(0, stepTime(song, 0));
   return Math.max(0, Math.round(stepTime(performSong(song), playedSteps(song, song.start)[0])));
 }
-// A note held across the loop start (Ranger X's pads last 4 s): after the jump the chip should still be playing it.
-// The note sounding at the song end that is the same note (pitch, instrument, macro) is left keyed on there: the chip
-// carries it over the jump, and the held note's own writes after the loop start (its macro, its key-off) go on.
+// The note sounding at the song end goes on over the jump back when the recording has it so: { n, off }, the note that
+// gets no key-off at the end, and where its key-off is then (null: a note held over the loop start brings its own).
+// The two need not be the same recording, nor the same pitch when this one is written longer than the song: some drivers
+// let the last note of the round ring on until the one held over the loop start ends.
 function carriedOver(song, notes, songEnd) {
   const L = song.loopStart;
-  if (!(L > 0)) return null;
-  let a = null, b = null;
+  if (!(L >= 0)) return null;
+  let a = null, b = null, bRest = 0, next = Infinity;
   for (let i = 0; i < notes.length; i++) {
     const n = notes[i], T = noteTime(song, n);
     const nextT = i + 1 < notes.length ? noteTime(song, notes[i + 1]) : Infinity;
     const end = Math.min(T + n.d, nextT);
     if (T < L && end > L) a = n;
-    if (T < songEnd && end >= songEnd) b = n;
+    if (T >= L - 60 && T < next) next = T;
+    if (T < songEnd && end >= songEnd) { b = n; bRest = T + n.d - songEnd; }
   }
-  return a && b && a !== b && a.p === b.p && a.i === b.i && a.m === b.m && (a.vol ?? 15) === (b.vol ?? 15) ? b : null;
+  if (!b || a === b) return null;
+  if (a) return bRest > 60 || (a.p === b.p && a.i === b.i && a.m === b.m && (a.vol ?? 15) === (b.vol ?? 15) && (a.pan ?? '') === (b.pan ?? '')) ? { n: b, off: null } : null;
+  // nothing is held there the first time through: the end of this note is played in the silence before the next one
+  const edited = b.md != null && b.md !== b.d, rest = Math.min(bRest, next - 1 - L);
+  return !edited && rest > 60 ? { n: b, off: Math.round(L + rest) } : null;
+}
+// A recorded note may start a few milliseconds before the loop start it belongs to (a driver sets its channels one after
+// the other). The jump back would leave it out: it gets a copy as far before the song end.
+function upbeats(song) {
+  const L = song.loopStart, D = song.end - L, NEAR = 1000;
+  if (!(L > 0) || D < 4 * NEAR) return song;
+  return { ...song, layers: song.layers.map((lay) => {
+    if (!lay.notes || lay.kind === 'dac') return lay;
+    const more = lay.notes.filter((n) => { const T = noteTime(song, n); return T < L && T >= L - NEAR; })
+      .filter((n) => { const T = noteTime(song, n) + D; return !lay.notes.some((x) => Math.abs(noteTime(song, x) - T) < 3 * NEAR); })
+      .map((n) => { const T = noteTime(song, n) + D, s = n.s + timeToStep(song, song.end) - timeToStep(song, L); return { ...n, s, n: (n.n || 0) + T - noteTime(song, { ...n, s }) }; });
+    return more.length ? { ...lay, notes: lay.notes.concat(more) } : lay;
+  }) };
 }
 export function buildTimeline(song, pcm, muted = new Set()) {
   const start = startTime(song);
@@ -329,6 +354,7 @@ export function buildTimeline(song, pcm, muted = new Set()) {
   song = performSong(withGraces(song));
   // Every song loops: without a loop start of its own (the green repeat) it starts over from the beginning.
   if (song.loopStart < 0) song = { ...song, loopStart: 0 };
+  song = upbeats(song);
   const tb = new TimelineBuilder(1 << 20);
   // Notes are cut 1 sample before the song end: writes at or after it are never played (the renderer
   // jumps back to the loop start first), so a key-off there would leave the note hanging on repeat.
@@ -346,6 +372,7 @@ export function buildTimeline(song, pcm, muted = new Set()) {
       const ch = L.ch, part = ch >= 3 ? 1 : 0, c3 = ch % 3, code = c3 | (ch >= 3 ? 4 : 0);
       const shadow = new Map();
       const carry = carriedOver(song, notes, songEnd);
+      const fourPitch = ch === 2 && notes.some((n) => song.macros[n.m].op);
       let loopMarked = song.loopStart < 0, held = false;
       for (let ni = 0; ni < notes.length; ni++) {
         const n = notes[ni];
@@ -369,18 +396,28 @@ export function buildTimeline(song, pcm, muted = new Set()) {
         const [b, f] = fmTranspose(mac.base[0], mac.base[1], k);
         tb.push(T, part, 0xa4 + c3, (b << 3) | (f >> 8));
         tb.push(T, part, 0xa0 + c3, f & 0xff);
+        // channel 3 with a pitch of its own for each operator (mac.op: registers A8-AA, the fourth has the note's pitch)
+        const opPitch = (t, i, b3, f3, semis) => {
+          const [ob, of] = fmTranspose(b3, f3, semis);
+          tb.push(t, 0, 0xac + i, (ob << 3) | (of >> 8));
+          tb.push(t, 0, 0xa8 + i, of & 0xff);
+        };
+        if (mac.op) for (let i = 0; i < 3; i++) opPitch(T, i, mac.op[2 * i], mac.op[2 * i + 1], k);
+        if (fourPitch && (!mac.op || mac.op[6])) tb.push(T, KIND_YM0, 0x27, mac.op ? 0x40 : 0);
         if (!tied) tb.push(T, KIND_YM0, 0x28, ins.ops | code);
         const own = n.slide != null;
         if (own) glide(T, end, n.slide, (t, semis) => {
           const [gb, gf] = fmTranspose(mac.base[0], mac.base[1], k + semis);
           tb.push(t, part, 0xa4 + c3, (gb << 3) | (gf >> 8));
           tb.push(t, part, 0xa0 + c3, gf & 0xff);
+          if (mac.op) for (let i = 0; i < 3; i++) opPitch(t, i, mac.op[2 * i], mac.op[2 * i + 1], k + semis);
         });
         const macEnd = macroLimit(T, n, end);
         for (const e of mac.ev) {
           if (T + e[0] >= macEnd || e[4]) break;
-          if (e[1] === 'f' && own) continue;
-          if (e[1] === 'f') {
+          if (e[1] !== 'r' && own) continue;
+          if (e[1] === 'o') opPitch(T + e[0], e[2], e[3] >> 11, e[3] & 0x7ff, k);
+          else if (e[1] === 'f') {
             const [eb, ef] = fmTranspose(e[2], e[3], k);
             tb.push(T + e[0], part, 0xa4 + c3, (eb << 3) | (ef >> 8));
             tb.push(T + e[0], part, 0xa0 + c3, ef & 0xff);
@@ -390,13 +427,21 @@ export function buildTimeline(song, pcm, muted = new Set()) {
             tb.push(T + e[0], part, reg, v);
           }
         }
-        if (!held && !(n === carry && end >= songEnd)) tb.push(end, KIND_YM0, 0x28, code);
-        // levels the driver goes on writing while the note dies away (e[4]): only as recorded, not at another length
+        if (n === carry?.n && end >= songEnd) { if (carry.off != null) tb.push(carry.off, KIND_YM0, 0x28, code); }
+        else if (!held) tb.push(end, KIND_YM0, 0x28, code);
+        // what the driver goes on writing while the note dies away (e[4]: levels, or with 2 anything: many load the next
+        // instrument early, or let the pitch run on): only as recorded, not at another length
         if (!held && (n.md == null || n.md === n.d)) for (const e of mac.ev) {
           const t = T + e[0];
           if (!e[4] || t < end) continue;
           if (t >= Math.min(nextT, songEnd)) break;
-          const reg = e[2] + c3, v = vol(e[2], e[3]);
+          if (e[1] === 'f') {
+            const [eb, ef] = fmTranspose(e[2], e[3], k);
+            tb.push(t, part, 0xa4 + c3, (eb << 3) | (ef >> 8));
+            tb.push(t, part, 0xa0 + c3, ef & 0xff);
+            continue;
+          }
+          const reg = e[2] + c3, v = e[4] === 2 ? e[3] : vol(e[2], e[3]);
           shadow.set(reg, v);
           tb.push(t, part, reg, v);
         }
@@ -447,7 +492,8 @@ export function buildTimeline(song, pcm, muted = new Set()) {
           } else if (e[1] === 'v') tb.push(t, KIND_PSG, 0x90 | lat | att(e[2]), 0);
           else if (e[1] === 'n') tb.push(t, KIND_PSG, 0xe0 | (e[2] & 7), 0);
         }
-        if (!legato && !(n === carry && end >= songEnd)) tb.push(end, KIND_PSG, 0x9f | lat, 0);
+        if (n === carry?.n && end >= songEnd) { if (carry.off != null) tb.push(carry.off, KIND_PSG, 0x9f | lat, 0); }
+        else if (!legato) tb.push(end, KIND_PSG, 0x9f | lat, 0);
       }
     } else if (L.kind === 'dac') {
       for (const n of notes) {

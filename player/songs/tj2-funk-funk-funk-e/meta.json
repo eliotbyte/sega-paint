@@ -1,0 +1,36 @@
+{
+  "game": "ToeJam & Earl in Panic on Funkotron",
+  "layers": {
+    "L0": {
+      "name": "Organ 1",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L1": {
+      "name": "Organ 2",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L2": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth bass",
+      "role": "lead",
+      "color": "#ff6a3d"
+    },
+    "L4": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#1fbfa5"
+    },
+    "L5": {
+      "name": "Organ 3",
+      "role": "lead",
+      "color": "#a06bff"
+    }
+  },
+  "samples": []
+}

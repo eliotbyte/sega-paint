@@ -1,0 +1,110 @@
+{
+  "game": "Dynamite Headdy",
+  "layers": {
+    "L0": {
+      "name": "Piano",
+      "role": "lead",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Pluck",
+      "role": "bass",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Synth 1",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Synth 2",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L6": {
+      "name": "Hi-hat",
+      "role": "lead",
+      "color": "#2fb8e8"
+    },
+    "L5": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#ff6a3d"
+    }
+  },
+  "samples": [
+    {
+      "name": "Kick 1",
+      "sprite": "drum"
+    },
+    {
+      "name": "Open hat 1",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Open hat 2",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Kick 2",
+      "sprite": "drum"
+    },
+    {
+      "name": "Crash 1",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Kick 3",
+      "sprite": "drum"
+    },
+    {
+      "name": "Tom 1",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 2",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 3",
+      "sprite": "tom"
+    },
+    {
+      "name": "Tom 4",
+      "sprite": "tom"
+    },
+    {
+      "name": "Open hat 3",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Open hat 4",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Snare 1",
+      "sprite": "snare"
+    },
+    {
+      "name": "Snare 2",
+      "sprite": "snare"
+    },
+    {
+      "name": "Crash 2",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "Open hat 5",
+      "sprite": "hihat"
+    },
+    {
+      "name": "Kick 4",
+      "sprite": "drum"
+    }
+  ]
+}

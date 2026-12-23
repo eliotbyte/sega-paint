@@ -30,7 +30,8 @@ console.log(`voice conversions = patches.js on ${voices.length} patches; carrier
 
 // 2. every FM sound of the library: get -> .spp -> save -> .spsound read by the app (soundfile.js readSoundFile)
 let n = 0, junk = 0;
-for (const c of allSounds().filter((x) => x.ins)) {
+const [part, parts] = (process.env.PART || '0/1').split('/').map(Number); // PART=0/6 .. 5/6: six at once, a minute instead of six
+for (const c of allSounds().filter((x) => x.ins).filter((x, i) => i % parts === part)) {
   const rec = soundRecord(c.key), text = writeSpp(rec);
   const back = parseSpp(text, c.key + '.spp');
   const json = sppToSound(back);
@@ -40,10 +41,12 @@ for (const c of allSounds().filter((x) => x.ins)) {
   assert.equal(app.type, c.type); assert.equal(app.p, c.p); assert.equal(app.gm, c.gm);
   assert.deepEqual(app.mac, c.mac, `${c.key}: macro`);
   assert.equal(app.ins.ops, c.ins.ops);
-  assert.deepEqual(app.ins.regs.map(([r]) => r), c.ins.regs.map(([r]) => r), `${c.key}: register order`);
-  app.ins.regs.forEach(([r, v], i) => {
-    assert.equal(usedBits(r, v), usedBits(r, c.ins.regs[i][1]), `${c.key}: register ${r.toString(16)}`);
-    if (v !== c.ins.regs[i][1]) junk++;
+  const byReg = (regs) => [...regs].sort((x, y) => x[0] - y[0]), was = byReg(c.ins.regs); // the library keeps them by number, .spp by operator
+  assert.deepEqual(byReg(app.ins.regs).map(([r]) => r), was.map(([r]) => r), `${c.key}: registers`);
+  byReg(app.ins.regs).forEach(([r, v], i) => {
+    const heard = (x) => (r >> 4 === 3 && (x & 0x70) === 0x40 ? x & 0x0f : x); // detune 4 is 0 with a minus: no detune
+    assert.equal(usedBits(r, heard(v)), usedBits(r, heard(was[i][1])), `${c.key}: register ${r.toString(16)}`);
+    if (v !== was[i][1]) junk++;
   });
   for (const p of [c.p, c.p + 12, c.p - 12]) assert.equal(maxDiff(renderPatch(app, p, { hold: 0.5, release: 0.3 }), renderPatch(c, p, { hold: 0.5, release: 0.3 })), 0, `${c.key}: sound at ${p}`);
   n++;

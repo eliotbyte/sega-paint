@@ -1,5 +1,5 @@
 {
-  "game": "Sonic the Hedgehog 3 & Knuckles",
+  "game": "Sonic the Hedgehog 3",
   "layers": {
     "L0": {
       "name": "FM 1",
@@ -7,7 +7,7 @@
       "color": "#ffb020"
     },
     "L1": {
-      "name": "Pluck",
+      "name": "Pluck 1",
       "role": "lead",
       "color": "#ff5d8f"
     },
@@ -17,7 +17,7 @@
       "color": "#a06bff"
     },
     "L3": {
-      "name": "FM 4",
+      "name": "Pluck 2",
       "role": "lead",
       "color": "#5a7bff"
     },
@@ -37,8 +37,8 @@
       "color": "#2fb8e8"
     },
     "L7": {
-      "name": "PSG 3",
-      "role": "psg",
+      "name": "Noise",
+      "role": "noise",
       "color": "#e6b800"
     },
     "L8": {
@@ -49,36 +49,12 @@
   },
   "samples": [
     {
-      "name": "Kick",
+      "name": "Kick 1",
       "sprite": "drum"
     },
     {
-      "name": "Perc 5",
-      "sprite": "bolt"
-    },
-    {
-      "name": "Cymbal",
-      "sprite": "cymbal"
-    },
-    {
-      "name": "Boom a",
-      "sprite": "bomb"
-    },
-    {
-      "name": "Boom b",
-      "sprite": "bomb"
+      "name": "Kick 2",
+      "sprite": "drum"
     }
-  ],
-  "info": {
-    "pages": [
-      {
-        "title": "Extra Life",
-        "text": "This is the 1-up jingle of Sonic 3 & Knuckles (Sega, 1994), in its Sonic & Knuckles version: Howard Drossin composed it, and Masaru Setsumaru arranged it. Sonic 3 has its own, by Tomonori Sawada."
-      },
-      {
-        "title": "Fading back",
-        "text": "After the jingle the zone's music slowly fades back in, says Sonic Retro."
-      }
-    ]
-  }
+  ]
 }

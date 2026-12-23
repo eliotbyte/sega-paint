@@ -25,11 +25,14 @@ async function tx(mode, fn, store = STORE) {
 }
 
 export const listRefs = () => fetch('songs/index.json').then((r) => r.json());
+// Sonic & Knuckles' songs lay among Sonic 3's (s3-...) before 2026-12-23: a copy saved then still finds its sounds.
+const SK = /^s3-(mushroom-hill|flying-battery|sandopolis|lava-reef|sky-sanctuary|death-egg|the-doomsday|final-boss|bonus-stage-[12]|credits-s3-k|((title-screen|knuckles-theme|robotnik-1|extra-life|invincibility|game-complete)$))/;
+const baseOf = ({ base, updated }) => { const m = SK.exec(base || ''); return m && (!m[2] || updated < Date.UTC(2026, 11, 24)) ? 'snk' + base.slice(2) : base; };
 export async function listMine() {
   const all = await tx('readonly', (s) => s.getAll());
-  return all.map(({ id, name, base, updated }) => ({ id, name, base, updated })).sort((a, b) => b.updated - a.updated);
+  return all.map((r) => ({ id: r.id, name: r.name, base: baseOf(r), updated: r.updated })).sort((a, b) => b.updated - a.updated);
 }
-export const getMine = (id) => tx('readonly', (s) => s.get(id));
+export const getMine = async (id) => { const rec = await tx('readonly', (s) => s.get(id)); return rec && { ...rec, base: baseOf(rec) }; };
 export const putMine = (rec) => tx('readwrite', (s) => s.put({ ...rec, updated: Date.now() }));
 export const deleteMine = (id) => tx('readwrite', (s) => s.delete(id));
 

@@ -1,0 +1,95 @@
+{
+  "game": "Teenage Mutant Ninja Turtles: The Hyperstone Heist",
+  "layers": {
+    "L0": {
+      "name": "Bass",
+      "role": "bass",
+      "color": "#ffb020"
+    },
+    "L1": {
+      "name": "Strings 1",
+      "role": "lead",
+      "color": "#ff5d8f"
+    },
+    "L2": {
+      "name": "Synth",
+      "role": "lead",
+      "color": "#a06bff"
+    },
+    "L3": {
+      "name": "Strings 2",
+      "role": "lead",
+      "color": "#5a7bff"
+    },
+    "L4": {
+      "name": "Bell",
+      "role": "lead",
+      "color": "#4cc24c"
+    },
+    "L5": {
+      "name": "PSG 1",
+      "role": "psg",
+      "color": "#ff6a3d"
+    },
+    "L6": {
+      "name": "PSG 2",
+      "role": "psg",
+      "color": "#2fb8e8"
+    },
+    "L7": {
+      "name": "Drums",
+      "role": "sample",
+      "color": "#e6b800"
+    }
+  },
+  "samples": [
+    {
+      "name": "Crash",
+      "sprite": "cymbal"
+    },
+    {
+      "name": "High tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Mid tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Low tom",
+      "sprite": "tom"
+    },
+    {
+      "name": "Kick",
+      "sprite": "drum"
+    },
+    {
+      "name": "Hit 10",
+      "sprite": "star"
+    },
+    {
+      "name": "Hit 8",
+      "sprite": "star"
+    },
+    {
+      "name": "Hit 12",
+      "sprite": "star"
+    },
+    {
+      "name": "Snare",
+      "sprite": "snare"
+    },
+    {
+      "name": "Hit 1",
+      "sprite": "star"
+    },
+    {
+      "name": "Hit 3",
+      "sprite": "star"
+    },
+    {
+      "name": "Hit 6",
+      "sprite": "star"
+    }
+  ]
+}
