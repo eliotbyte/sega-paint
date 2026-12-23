@@ -312,10 +312,9 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
     if (!opening) y += y > G.top ? 7 : 0;
     if (y + ls.length * 17 + 8 + 2 * LH > G.bottom) newPage();
     pageOf.set(s, pages.length - 1);
-    const [ha] = beside(17);
-    p.items.push(['r', ha, y, 26, 3, accent]); y += 4;
     write('h2', s.title, 17, INK, { up: 4 });
-    y += 3;
+    const [ra, rz] = beside(4); // a line under it, as wide as the text, that falls apart into dots like the strip at the top
+    p.items.push(['rule', ra, y + 1, rz - ra, 4, accent]); y += 9;
     // the songs: under the first picture when the text beside is long enough for both, else under the text
     const NW = Math.min(MW + 4, G.inner), side = G.inner - NW - 9;
     const tall = side < 84 ? 0 : texts.reduce((n, i) => n + Math.ceil(widthOf('body', mean(i.text, true)) * 1.12 / side) * LH + 2, 0);
@@ -413,16 +412,22 @@ function paintPage(i) {
     }
     for (const it of p.items) paintItem(g, it, issue);
     for (const s of p.songs) playerFace(g, s, s.x, s.y, p.q?.accent || MAIN, null, false);
-    if (G.two) for (let d = 0; d < 8; d++) shade(g, spine ? G.pw - 1 - d : d, 0, 1, G.ph, FOLD, 9 - d * 1.1);
+    if (G.two) for (let d = 0; d < 8; d++) { // the strip at the top gets its own dark, or the fold would be lighter than it
+      const x = spine ? G.pw - 1 - d : d, { h, dark } = stripOf(p), k = 9 - d * 1.1;
+      shade(g, x, 0, 1, h, dark, k); shade(g, x, h, 1, G.ph - h, FOLD, k);
+    }
   }
   mag.pages.set(i, cv);
   if (mag.pages.size > 12) mag.pages.delete(mag.pages.keys().next().value);
   return cv;
 }
+// The coloured strip at the top of a page: how high it is, and its colour in the fold.
+const stripOf = (p) => ({ h: p.opens ? p.items.find((it) => it[0] === 'band')?.[4] || 0 : 15, dark: darker(p.q?.accent || MAIN, 0.3) });
 function paintItem(g, it, issue) {
   const [k, a, b, c, d, e, f] = it;
   if (k === 't') print(g, a, b, c, d, e, f);
   else if (k === 'r') { g.fillStyle = e; g.fillRect(a, b, c, d); }
+  else if (k === 'rule') for (let i = 0; i < c; i += 4) shade(g, a + i, b, Math.min(4, c - i), d, e, 16 * (1 - i / c));
   else if (k === 'band') { gradient(g, a, b, c, d, [darker(e, 1), darker(e, 0.6)]); g.fillStyle = BLACK; g.fillRect(a, b + d - 1, c, 1); }
   else if (k === 'pic') { // a screenshot in a black frame with round corners
     g.fillStyle = BLACK; soft(g, b - 2, c - 2, d + 4, e + 4, 5);
@@ -595,6 +600,7 @@ function drawBook(st, w) {
   if (G.two) {
     sheet(low, bx); sheet(high + 1, spine);
     if (!f || low >= 0) { fill(spine - 1, by, 1, G.ph, low >= 0 ? FOLD : BLACK); }
+    if (low >= 0 && mag.issue.pages[low]) { const { h, dark } = stripOf(mag.issue.pages[low]); fill(spine - 1, by, 1, h, dark); }
     if (f) drawLeaf(paintPage(low + 1), paintPage(high), spine, by, on ? t : 1 - t);
   } else { sheet(f ? high : at, bx); if (f) drawLeaf(paintPage(low), null, bx, by, on ? t : 1 - t); }
   if (f) return;

@@ -701,6 +701,7 @@
   {"dir": "s3d-game-over", "title": "Game Over", "game": "Sonic 3D Blast", "track": 26, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-ending", "title": "Ending", "game": "Sonic 3D Blast", "track": 27, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-credits", "title": "Credits", "game": "Sonic 3D Blast", "track": 28, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
+  {"dir": "s3d-bonus-stage-knuckles", "title": "Bonus Stage (Knuckles)", "game": "Sonic 3D Blast", "track": 29, "composer": "Jun Senoue"},
   {"dir": "ewj2-title-screen", "title": "Title Screen", "game": "Earthworm Jim 2", "track": 1, "composer": "Tommy Tallarico"},
   {"dir": "ewj2-anything-but-tangerines", "title": "Anything But Tangerines", "game": "Earthworm Jim 2", "track": 2, "composer": "Tommy Tallarico"},
   {"dir": "ewj2-bonus", "title": "Bonus", "game": "Earthworm Jim 2", "track": 3, "composer": "Tommy Tallarico"},
