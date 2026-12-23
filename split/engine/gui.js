@@ -6,6 +6,7 @@ export const ui = {
   cv: null, g: null, W: 0, H: 0, SC: 1, dpr: 1, T: THEMES.dark,
   regions: [], hover: null, capture: null, mouse: { x: -1, y: -1, inside: false, buttons: 0 },
   scale: 3, fit: 1, // chosen scale (x3 until one is chosen in Settings); the biggest one the window allows
+  pick: null, book: 0, // the magazine's own scale: pick(width, height in screen pixels) says it, from `book` chosen in Settings (0: by itself)
   focus: null, // { id, opts } of the text field being edited
   input: null, frame: 0, onResize: null, pressedId: null,
 };
@@ -48,7 +49,7 @@ export function resizeScreen() {
   const dpr = window.devicePixelRatio || 1;
   const dw = Math.floor(window.innerWidth * dpr), dh = Math.floor(window.innerHeight * dpr);
   ui.fit = Math.max(1, Math.min(Math.floor(dw / MIN_W), Math.floor(dh / MIN_H)));
-  const SC = Math.min(ui.scale, ui.fit);
+  const SC = ui.pick ? ui.pick(dw, dh) : Math.min(ui.scale, ui.fit);
   const W = Math.floor(dw / SC), H = Math.floor(dh / SC);
   Object.assign(ui, { dpr, SC, W, H });
   ui.cv.width = W; ui.cv.height = H;

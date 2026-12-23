@@ -3,7 +3,7 @@
 import { ui, fill, region, hot, shadowText } from './gui.js';
 import { md, textWidth, fitText, picture } from './pixel.js';
 import { loadPress, widthOf, print, linesOf, shade, gradient } from './press.js';
-import { flag, langBox, langOpen } from './magazine.js';
+import { flag, langBox, langOpen } from './lang.js';
 
 const WORDS = {
   en: { mag: 'Magazine', magText: 'The stories behind the music, with the music in them', ed: 'Editor', edText: 'See how the songs are made, and write your own', count: (n, s) => `${n} games · ${s} tunes` },

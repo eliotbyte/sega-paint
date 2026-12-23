@@ -4,14 +4,14 @@ import { textWidth, THEMES } from './pixel.js';
 import { dialogBox } from './dialog.js';
 import { S, SOUND_PRESETS, setPreset, setSound, setOutput, loadSound } from './playback.js';
 
-const THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale';
+const THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', BOOK_KEY = 'segapaint:book';
 const SCALES = [2, 3, 4, 5, 6];
 const WORDS = {
-  en: { title: 'SETTINGS', close: 'Close · Esc', size: 'SCREEN SIZE', big: 'Too big for this window: shown smaller', px: 'Pixels x', small: 'WINDOW TOO SMALL: x', sound: 'SOUND', done: 'DONE', version: 'VERSION',
+  en: { title: 'SETTINGS', auto: ['AUTO', 'As large as the window allows'], close: 'Close · Esc', size: 'SCREEN SIZE', big: 'Too big for this window: shown smaller', px: 'Pixels x', small: 'WINDOW TOO SMALL: x', sound: 'SOUND', done: 'DONE', version: 'VERSION',
     sega: ['ANALOG SEGA', 'A Mega Drive 2 through its amp, as the console sounds'], digital: ['DIGITAL CLEAN', 'The chips as they are, notes fade out smoothly'], custom: ['CUSTOM', 'Choose the chip and the output'],
     chip: 'CHIP', model1: ['MODEL 1', 'First Mega Drive, gritty DAC'], model2: ['MODEL 2', 'Mega Drive 2: fading notes turn metallic'], clean: ['CLEAN', 'No grit, notes fade out smoothly'],
     output: 'OUTPUT', dig: ['DIGITAL', 'The chips as they are'], ana: ['ANALOG', 'Through a console amp: warmer, a little hiss'] },
-  ru: { title: 'НАСТРОЙКИ', close: 'Закрыть · Esc', size: 'РАЗМЕР ЭКРАНА', big: 'Слишком крупно для этого окна: показано мельче', px: 'Пиксели x', small: 'ОКНО СЛИШКОМ МАЛО: x', sound: 'ЗВУК', done: 'ГОТОВО', version: 'ВЕРСИЯ',
+  ru: { title: 'НАСТРОЙКИ', auto: ['САМ', 'Так крупно, как позволяет окно'], close: 'Закрыть · Esc', size: 'РАЗМЕР ЭКРАНА', big: 'Слишком крупно для этого окна: показано мельче', px: 'Пиксели x', small: 'ОКНО СЛИШКОМ МАЛО: x', sound: 'ЗВУК', done: 'ГОТОВО', version: 'ВЕРСИЯ',
     sega: ['АНАЛОГ SEGA', 'Mega Drive 2 через её усилитель, как звучит приставка'], digital: ['ЧИСТАЯ ЦИФРА', 'Чипы как есть, ноты затихают плавно'], custom: ['СВОЙ', 'Выбрать чип и выход'],
     chip: 'ЧИП', model1: ['МОДЕЛЬ 1', 'Первая Mega Drive, шершавый ЦАП'], model2: ['МОДЕЛЬ 2', 'Mega Drive 2: затихающие ноты звенят металлом'], clean: ['ЧИСТЫЙ', 'Без шероховатостей, ноты затихают плавно'],
     output: 'ВЫХОД', dig: ['ЦИФРОВОЙ', 'Чипы как есть'], ana: ['АНАЛОГОВЫЙ', 'Через усилитель приставки: теплее, с лёгким шипением'] },
@@ -20,7 +20,7 @@ const WORDS = {
 // Before the screen is made (initScreen): the theme, the pixels and the sound as they were left.
 export function loadSettings() {
   setTheme('dark'); // the only theme
-  try { const k = +localStorage.getItem(SCALE_KEY); if (SCALES.includes(k)) ui.scale = k; } catch (e) { /* ignore */ }
+  try { const k = +localStorage.getItem(SCALE_KEY); if (SCALES.includes(k)) ui.scale = k; const b = +localStorage.getItem(BOOK_KEY); if (SCALES.includes(b)) ui.book = b; } catch (e) { /* ignore */ }
   loadSound();
 }
 function setTheme(name) {
@@ -30,8 +30,8 @@ function setTheme(name) {
   try { localStorage.setItem(THEME_KEY, name); } catch (e) { /* ignore */ }
 }
 function setPixelScale(k) {
-  ui.scale = k;
-  try { localStorage.setItem(SCALE_KEY, String(k)); } catch (e) { /* ignore */ }
+  if (ui.pick) ui.book = k; else ui.scale = k;
+  try { localStorage.setItem(ui.pick ? BOOK_KEY : SCALE_KEY, String(k)); } catch (e) { /* ignore */ }
   resizeScreen();
 }
 export function drawSettings(lang, version, close) {
@@ -40,10 +40,12 @@ export function drawSettings(lang, version, close) {
   const r = dialogBox(200, 14 + (custom ? 164 : 108), w.title, close, w.close);
   text(w.size, r.x + 8, r.y + 7, T.dim);
   let x = r.x + 8;
+  if (ui.pick) x += button(x, r.y + 15, w.auto[0], { id: 'scale0', primary: !ui.book, tip: w.auto[1], click: () => setPixelScale(0) }) + 3;
+  const now = ui.pick ? ui.book : ui.scale;
   for (const k of SCALES) {
-    x += button(x, r.y + 15, 'x' + k, { id: 'scale' + k, w: 23, primary: ui.scale === k, tip: k > ui.fit ? w.big : w.px + k, click: () => setPixelScale(k) }) + 3;
+    x += button(x, r.y + 15, 'x' + k, { id: 'scale' + k, w: 23, primary: now === k, tip: !ui.pick && k > ui.fit ? w.big : w.px + k, click: () => setPixelScale(k) }) + 3;
   }
-  if (ui.scale > ui.fit) text(w.small + ui.SC, r.x + 8, r.y + 31, T.red);
+  if (!ui.pick && ui.scale > ui.fit) text(w.small + ui.SC, r.x + 8, r.y + 31, T.red);
   text(w.sound, r.x + 8, r.y + 43, T.dim);
   const pick = (by, id, [label, tip], primary, click) => { x += button(x, by, label, { id, primary, tip, click }) + 3; };
   x = r.x + 8;

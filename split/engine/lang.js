@@ -6,7 +6,7 @@ import { md } from './pixel.js';
 // article.<lang>.md files.
 export const LANGS = { en: 'English', ru: 'Русский' };
 const LANG_KEY = 'segapaint:lang';
-let now = (() => { try { const l = localStorage.getItem(LANG_KEY); return Object.hasOwn(LANGS, l) ? l : 'en'; } catch { return 'en'; } })();
+let now = (() => { try { const l = localStorage.getItem(LANG_KEY); return Object.hasOwn(LANGS, l) ? l : Object.keys(LANGS).find((k) => navigator.language?.startsWith(k)) || 'en'; } catch { return 'en'; } })();
 export const getLang = () => now;
 export function setLang(lang) {
   now = lang;

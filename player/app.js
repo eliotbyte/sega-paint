@@ -12,7 +12,8 @@ import { clone as fmClone, TYPES as FM_TYPES, BLANK as FM_BLANK, KNOBS as FM_KNO
 import { BUDGETS as SMP_BUDGETS, SONG_BUDGET_KB, budgetsFor, STEPS as SMP_STEPS, decodeAudio, trimSilence, guessPitch, peaks as wavePeaks, bytesFor, render as renderSample, fitOptions } from './sampler.js';
 import { drawVis, VIS_MODES } from './vis.js';
 import { drawHome, homeKey } from './home.js';
-import { LANGS, openMagazine, magazineOpen, drawMagazine, magazineNext, preloadMagazine } from './magazine.js';
+import { openMagazine, closeMagazine, magazineOpen, drawMagazine, magazineNext } from './magazine.js';
+import { getLang, setLang as keepLang } from './lang.js';
 import { ui, initScreen, resizeScreen, beginFrame, endFrame, region, hot, pressed, fill, frame, round, boxTone, text, shadowText, bevel, dither, ants, strip, stripW, BIG, SMALL, button, field, focusField, blurField } from './gui.js';
 
 const LAST_KEY = 'segapaint:last', THEME_KEY = 'segapaint:theme', SCALE_KEY = 'segapaint:scale', SOUND_KEY = 'segapaint:chip', OLD_SOUND_KEY = 'segapaint:sound', OUTPUT_KEY = 'segapaint:output',
@@ -4508,7 +4509,6 @@ function draw() {
   beginFrame();
   fill(0, 0, W, H, T.bg);
   if (!S.song) { endFrame(); requestAnimationFrame(draw); return; }
-  if (!S.magAsked && S.refs?.length && performance.now() > 4000) { S.magAsked = true; preloadMagazine({ refs: () => S.refs, prefix: gamePrefix, lang: () => S.lang }); }
   if (magazineOpen()) {
     drawMagazine();
     if (S.dlg) { drawDialog(); drawDialogTip(); }
@@ -4879,7 +4879,7 @@ async function rustle() {
 function readMagazine() {
   S.home = false;
   openMagazine({
-    closed: goHome, volume: () => ({ v: S.volume / 3, silent: S.silent }), setVolume: (v) => setVolume(v * 3), mute: toggleMute,
+    close: () => { closeMagazine(); goHome(); }, at: () => S.doc.dir, volume: () => ({ v: S.volume / 3, silent: S.silent }), setVolume: (v) => setVolume(v * 3), mute: toggleMute,
     refs: () => S.refs, prefix: gamePrefix, lang: () => S.lang, setLang, busy: () => !!S.dlg,
     state: () => ({ dir: S.doc.kind === 'ref' ? S.doc.dir : null, playing: S.playing, pos: listenOn() ? playedSeconds() : displayPos() / RATE, len: playedLength() / RATE }),
     play: playRef, toggle: togglePlay,
@@ -4897,11 +4897,9 @@ const homeApi = () => ({
   song: S.doc?.kind === 'ref' ? S.refs.find((r) => r.dir === S.doc.dir) : null, playing: S.playing, toggle: togglePlay, prefix: gamePrefix,
 });
 // The language of the magazine and the main menu.
-const LANG_KEY = 'segapaint:lang';
-S.lang = (() => { try { const l = localStorage.getItem(LANG_KEY); return Object.hasOwn(LANGS, l) ? l : 'en'; } catch { return 'en'; } })();
+S.lang = getLang();
 function setLang(lang) {
-  S.lang = lang;
-  try { localStorage.setItem(LANG_KEY, lang); } catch { /* remembered only for now */ }
+  S.lang = lang; keepLang(lang);
 }
 // ---------- Playlist: the songs from the games, folded by game; a click plays one ----------
 const PL_MIN = PANEL_HEAD + 4 * 13 + 1;

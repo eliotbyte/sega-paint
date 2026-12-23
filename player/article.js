@@ -1,4 +1,4 @@
-// The article about a game: songs/_games/<prefix>/article.en.md and article.ru.md, one story in sections. A section
+// The article about a game: _games/<prefix>/article.en.md and article.ru.md, one story in sections. A section
 // names the songs it is about; the magazine (magazine.js) sets them beside its text.
 //
 //   # Headline
@@ -8,9 +8,12 @@
 //   % plate KONAMI, 1994      a line of facts beside it, up to four
 //   ## Section heading | song-dir song-dir ...
 //   ![Caption](picture.png)   the caption only when it says what cannot be seen; else ![](picture.png)
+//   ![](*mug)                 a sticker of the issue (_issues/<no>/art/st-mug.png) that the text runs round
 //   Paragraphs, one a line.
 //   [Box heading] text        a box beside the story
 //   >> Words of a quote -- who said them
+import { SONGS } from './songs.js';
+
 export function parseArticle(md) {
   const a = { title: '', deck: '', accent: '#3a4f8c', cover: null, plates: [], sections: [] };
   let sec = null;
@@ -23,6 +26,7 @@ export function parseArticle(md) {
     else if ((m = /^% (\w+) (.+)/.exec(l))) { if (m[1] === 'plate') a.plates.push(m[2]); else a[m[1]] = m[2]; }
     else if ((m = /^## ([^|]+)(?:\|(.*))?$/.exec(l))) a.sections.push(sec = { title: m[1].trim(), songs: (m[2] || '').trim().split(/\s+/).filter(Boolean), items: [] });
     else if (!sec) continue;
+    else if ((m = /^!\[(.*)\]\(\*(.+)\)$/.exec(l))) sec.items.push({ kind: 'stick', caption: m[1], name: m[2] });
     else if ((m = /^!\[(.*)\]\((.+)\)$/.exec(l))) sec.items.push({ kind: 'pic', caption: m[1], src: m[2] });
     else if ((m = /^\[([^\]]+)\] (.+)/.exec(l))) sec.items.push({ kind: 'box', title: m[1], text: m[2] });
     else if ((m = /^>> (.+?)(?: -- (.+))?$/.exec(l))) sec.items.push({ kind: 'quote', text: m[1], by: m[2] || '' });
@@ -37,9 +41,9 @@ export function loadArticle(prefix, lang) {
   const key = prefix + '/' + lang;
   if (!waits.has(key)) {
     articles.set(key, null);
-    waits.set(key, fetch(`songs/_games/${prefix}/article.${lang}.md`).then((r) => (r.ok ? r.text() : null)).then((t) => {
+    waits.set(key, fetch(`${SONGS}_games/${prefix}/article.${lang}.md`).then((r) => (r.ok ? r.text() : null)).then((t) => {
       const a = t && t.startsWith('#') ? parseArticle(t) : null;
-      if (a) a.base = `songs/_games/${prefix}/`;
+      if (a) a.base = `${SONGS}_games/${prefix}/`;
       articles.set(key, a);
       return a;
     }).catch(() => { waits.delete(key); return null; }));
@@ -47,17 +51,12 @@ export function loadArticle(prefix, lang) {
   return waits.get(key);
 }
 
-// The people of the magazine: songs/_people/index.json lists their folders, each with article.en.md and article.ru.md; the
-// same format, with '% name Yuzo Koshiro', songs of any game and pictures of the games (sor1/sor1-round-1.png).
-let people = null;
-export async function loadPeople(lang) {
-  people ??= fetch('songs/_people/index.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
-  return (await Promise.all((await people).map(async (slug) => {
-    const base = `songs/_people/${slug}/`;
-    for (const l of [lang, 'en']) {
-      const r = await fetch(`${base}article.${l}.md`).catch(() => null), t = r?.ok ? await r.text() : '';
-      if (t.startsWith('#')) return Object.assign(parseArticle(t), { base: 'songs/_games/' });
-    }
-    return null;
-  }))).filter(Boolean);
+// A story that is not in a game's folder: about a person (_people/<slug>/, with '% name Yuzo Koshiro') or one of an issue's own
+// pages (_issues/<no>/<page>.<lang>.md). Its songs are of any game, its pictures are named from the games' folder: sor1/sor1-round-1.png.
+const others = new Map();
+function loadOther(url) {
+  if (!others.has(url)) others.set(url, fetch(url).then((r) => (r.ok ? r.text() : '')).then((t) => (t.startsWith('#') ? Object.assign(parseArticle(t), { base: SONGS + '_games/' }) : null)).catch(() => { others.delete(url); return null; }));
+  return others.get(url);
 }
+export const loadPerson = (slug, lang) => loadOther(`${SONGS}_people/${slug}/article.${lang}.md`);
+export const loadRubric = (no, page, lang) => loadOther(`${SONGS}_issues/${no}/${page}.${lang}.md`);

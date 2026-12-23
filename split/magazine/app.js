@@ -1,4 +1,4 @@
-// The magazine as an application: it opens on the contents and plays its songs; the editor is not needed for it.
+// The magazine as an application: it opens on a cover, or where the address says, and plays its songs; the editor is not needed for it.
 import { prepareSong, buildTimeline } from 'engine/song.js';
 import { S, on, RATE, rememberDoc, lastDoc, baseRef, ensureAudio, startSong, displayPos, playedSeconds, playedLength, togglePlay, seekTo, listenOn, sendLoop, outVolume, setVolume, toggleMute } from 'engine/playback.js';
 import { listRefs, fetchRef, fetchBank } from 'engine/songs.js';
@@ -7,7 +7,7 @@ import { initScreen, beginFrame, endFrame, nextFrame, drawPointer } from 'engine
 import { drawDialogTip, drawMessage } from 'engine/dialog.js';
 import { loadSettings, drawSettings } from 'engine/settings.js';
 import { getLang, setLang } from 'engine/lang.js';
-import { openMagazine, drawMagazine, magazineNext } from './magazine.js';
+import { openMagazine, drawMagazine, magazineNext, hiddenName, moving } from './magazine.js';
 
 const VERSION = 'BETA 5';
 let dlg = null; // the dialog open: 'settings' or a message (drawMessage)
@@ -29,7 +29,7 @@ async function openSong(dir) {
   }
   startSong();
   sendLoop(true); // its own count of repeats (and once: no repeat)
-  document.title = `${S.song.title} · Sega Paint`;
+  document.title = `${hiddenName(dir) || S.song.title} · Sega Paint`;
   return true;
 }
 async function play(dir) {
@@ -80,7 +80,7 @@ const api = {
   close: () => { location.href = import.meta.resolve('editor/') + '#menu'; },
   volume: () => ({ v: S.volume / 3, silent: S.silent }), setVolume: (v) => setVolume(v * 3), mute: toggleMute,
   state: () => (S.song ? { dir: S.doc.dir, playing: S.playing, pos: listenOn() ? playedSeconds() : displayPos() / RATE, len: playedLength() / RATE } : { dir: null, playing: false, pos: 0, len: 0 }),
-  play, toggle: () => { if (S.song) togglePlay(); }, open: switchTo, rustle,
+  links: true, play, toggle: () => { if (S.song) togglePlay(); }, open: switchTo, rustle,
   seek: (f) => {
     if (!S.song) return;
     const t = f * playedLength(), end = S.modelTl.end;
@@ -96,7 +96,7 @@ function draw() {
   drawMagazine();
   if (dlg === 'settings') drawSettings(getLang(), VERSION, closeDialog); else if (dlg) drawMessage(dlg, closeDialog);
   if (dlg) drawDialogTip();
-  endFrame(); drawPointer(); nextFrame(draw, S.playing);
+  endFrame(); drawPointer(); nextFrame(draw, S.playing || moving());
 }
 
 async function init() {

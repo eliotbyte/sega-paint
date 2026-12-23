@@ -1,0 +1,125 @@
+{
+ "issues": [
+  {
+   "no": 1,
+   "released": true,
+   "date": "2026-12-24",
+   "title": {
+    "en": "Snow, toys and a lost tape",
+    "ru": "Снег, игрушки и найденная плёнка"
+   },
+   "color": [
+    1,
+    2,
+    5
+   ],
+   "games": [
+    "s3d",
+    "rs",
+    "cz",
+    "bm",
+    "skitchin",
+    "dh"
+   ],
+   "people": [
+    "jun-senoue"
+   ]
+  },
+  {
+   "no": 2,
+   "title": {
+    "en": "After dark",
+    "ru": "После заката"
+   },
+   "color": [
+    5,
+    1,
+    3
+   ],
+   "games": [
+    "sor1",
+    "s1",
+    "bo",
+    "vm",
+    "hh",
+    "oz",
+    "zm"
+   ],
+   "people": [
+    "yuzo-koshiro"
+   ]
+  },
+  {
+   "no": 3,
+   "title": {
+    "en": "Stars",
+    "ru": "Звёзды"
+   },
+   "color": [
+    2,
+    1,
+    5
+   ]
+  },
+  {
+   "no": 4,
+   "title": {
+    "en": "Tales with swords",
+    "ru": "Сказки с мечами"
+   },
+   "color": [
+    5,
+    3,
+    0
+   ]
+  },
+  {
+   "no": 5,
+   "title": {
+    "en": "Fists and throwing stars",
+    "ru": "Кулаки и сюрикены"
+   },
+   "color": [
+    6,
+    1,
+    0
+   ]
+  },
+  {
+   "no": 6,
+   "title": {
+    "en": "Animals",
+    "ru": "Звери"
+   },
+   "color": [
+    1,
+    4,
+    1
+   ]
+  },
+  {
+   "no": 7,
+   "title": {
+    "en": "Machines",
+    "ru": "Машины"
+   },
+   "color": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "no": 8,
+   "title": {
+    "en": "The last ones",
+    "ru": "Последние"
+   },
+   "color": [
+    3,
+    1,
+    1
+   ]
+  }
+ ]
+}

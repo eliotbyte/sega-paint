@@ -1,0 +1,627 @@
+{
+ "cover": {
+  "song": {
+   "dir": "s3d-bonus-stage-knuckles",
+   "x": 14,
+   "y": 372,
+   "w": 128,
+   "label": {
+    "en": "Hear the tune",
+    "ru": "Слушать"
+   }
+  },
+  "lines": [
+   {
+    "text": {
+     "en": [
+      "No. 1 · Christmas 2026"
+     ],
+     "ru": [
+      "№ 1 · Рождество 2026"
+     ]
+    },
+    "x": 150,
+    "y": 74,
+    "align": "mid",
+    "color": [
+     7,
+     7,
+     7
+    ]
+   },
+   {
+    "text": {
+     "en": [
+      "THE TUNE",
+      "THAT GOT LOST"
+     ],
+     "ru": [
+      "ПОТЕРЯННАЯ",
+      "МЕЛОДИЯ"
+     ]
+    },
+    "face": "h2",
+    "step": 17,
+    "x": 12,
+    "y": 100,
+    "color": [
+     7,
+     6,
+     1
+    ],
+    "to": "sonic-3d-blast/knuckles-comes-home"
+   },
+   {
+    "text": {
+     "en": [
+      "Knuckles comes home",
+      "30 years later"
+     ],
+     "ru": [
+      "Наклз вернулся домой",
+      "через 30 лет"
+     ]
+    },
+    "x": 12,
+    "y": 132,
+    "color": [
+     7,
+     7,
+     7
+    ],
+    "to": "sonic-3d-blast/knuckles-comes-home"
+   },
+   {
+    "text": {
+     "en": [
+      "Comix Zone",
+      "Skitchin'",
+      "Ristar",
+      "Batman",
+      "Headdy"
+     ],
+     "ru": [
+      "Comix Zone",
+      "Skitchin'",
+      "Ristar",
+      "Batman",
+      "Headdy"
+     ]
+    },
+    "x": 12,
+    "y": 166,
+    "step": 13,
+    "color": [
+     6,
+     7,
+     7
+    ],
+    "to": "contents"
+   },
+   {
+    "text": {
+     "en": [
+      "24 doors, stickers",
+      "and a quiz"
+     ],
+     "ru": [
+      "24 дверцы, наклейки",
+      "и викторина"
+     ]
+    },
+    "x": 290,
+    "y": 375,
+    "align": "right",
+    "plain": true,
+    "color": [
+     5,
+     0,
+     1
+    ],
+    "to": "doors"
+   }
+  ]
+ },
+ "contents": {
+  "paper": "snow",
+  "paper2": "gift"
+ },
+ "flow": [
+  {
+   "contents": 1
+  },
+  {
+   "page": "letter"
+  },
+  {
+   "game": "s3d"
+  },
+  {
+   "person": "jun-senoue"
+  },
+  {
+   "page": "winter"
+  },
+  {
+   "game": "rs"
+  },
+  {
+   "page": "time-machine"
+  },
+  {
+   "game": "cz"
+  },
+  {
+   "page": "cocoa"
+  },
+  {
+   "page": "quiz"
+  },
+  {
+   "game": "bm"
+  },
+  {
+   "page": "hands"
+  },
+  {
+   "game": "skitchin"
+  },
+  {
+   "page": "museum"
+  },
+  {
+   "game": "dh"
+  },
+  {
+   "doors": [
+    [
+     "s3d-diamond-dust-zone-act-1",
+     "snowman"
+    ],
+    [
+     "rs-ring-rink",
+     "ristar-small"
+    ],
+    [
+     "s3-icecap-zone-act-1",
+     "sonic-run"
+    ],
+    [
+     "dh-nutcracker",
+     "headdy"
+    ],
+    [
+     "ecco-ice-zone",
+     "ecco-dive"
+    ],
+    [
+     "bm-final-boss",
+     "batman"
+    ],
+    [
+     "s3d-title",
+     "flicky-blue"
+    ],
+    [
+     "cz-episode-1-page-1-1",
+     "rat"
+    ],
+    [
+     "rs-shooting-ristar",
+     "flake"
+    ],
+    [
+     "title-screen",
+     "pad"
+    ],
+    [
+     "s3d-green-grove-zone-act-1",
+     "sonic"
+    ],
+    [
+     "dh-good-job-headdy",
+     "gift"
+    ],
+    [
+     "ecco-opening-theme",
+     "ecco-friend"
+    ],
+    [
+     "rs-dancing-leaves",
+     "tree"
+    ],
+    [
+     "bm-jokers-theme",
+     "joker"
+    ],
+    [
+     "s3d-invincibility",
+     "sonic-yay"
+    ],
+    [
+     "psycho-deep-fry",
+     "cassette"
+    ],
+    [
+     "cz-ending-theme",
+     "sketch"
+    ],
+    [
+     "dh-crosswalk-of-love",
+     "mug"
+    ],
+    [
+     "s3d-emerald",
+     "flicky-red"
+    ],
+    [
+     "rs-star-humming",
+     "mandarin"
+    ],
+    [
+     "s3d-act-complete",
+     "cane"
+    ],
+    [
+     "dh-its-good-if-it-ends-happily-isnt-it",
+     "gift-red"
+    ],
+    [
+     "s3d-bonus-stage-knuckles",
+     "knuckles-small"
+    ]
+   ],
+   "paper": "night"
+  },
+  {
+   "sheet": [
+    "sonic-yay",
+    "flicky",
+    "headdy",
+    "snowman",
+    "ecco-dive",
+    "rat",
+    "cassette",
+    "tree",
+    "knuckles-small",
+    "ristar-small",
+    "mandarin",
+    "mug",
+    "batman",
+    "flake",
+    "gift",
+    "cane",
+    "skater",
+    "flicky-pink",
+    "ecco-friend",
+    "pad",
+    "gift-red",
+    "insomnis",
+    "sonic",
+    "sonic-side"
+   ],
+   "paper": "museum"
+  },
+  {
+   "page": "answers"
+  },
+  {
+   "back": 1,
+   "fill": [
+    "gift",
+    "tree",
+    "gift-red"
+   ]
+  }
+ ],
+ "looks": {
+  "letter": {
+   "paper": "snow",
+   "head": "snow",
+   "accent": "#b01828",
+   "stickers": [
+    "snowman",
+    "tree",
+    "gift",
+    "gift-red"
+   ]
+  },
+  "s3d": {
+   "paper": "grove",
+   "head": "ribbon",
+   "poster": "poster-s3d",
+   "stickers": [
+    "sonic-yay",
+    "flicky-blue",
+    "flicky-red",
+    "flicky-green",
+    "sonic-run",
+    "flicky-pink"
+   ],
+   "lone": [
+    "flicky-blue",
+    "flicky-pink",
+    "sonic-side",
+    "flicky-green"
+   ],
+   "sections": {
+    "two-snowmen": {
+     "paper": "night",
+     "head": "snow",
+     "stickers": [
+      "snowman",
+      "tree",
+      "flake"
+     ]
+    },
+    "the-man-who-came-back": {
+     "paper": "night",
+     "head": "snow",
+     "stickers": [
+      "snowman",
+      "tree"
+     ]
+    },
+    "knuckles-comes-home": {
+     "paper": "night",
+     "head": "snow",
+     "stickers": [
+      "knuckles",
+      "cassette"
+     ],
+     "lone": [
+      "knuckles"
+     ]
+    }
+   },
+   "big": [
+    "eggman",
+    "knuckles"
+   ]
+  },
+  "jun-senoue": {
+   "paper": "concert",
+   "head": "deco",
+   "stickers": [
+    "cassette",
+    "sonic-side",
+    "flicky"
+   ],
+   "big": [
+    "eggman"
+   ]
+  },
+  "winter": {
+   "paper": "tape",
+   "head": "card",
+   "accent": "#1c4a8c",
+   "stickers": [
+    "cassette",
+    "flake",
+    "mandarin"
+   ]
+  },
+  "rs": {
+   "paper": "stars",
+   "head": "stars",
+   "poster": "poster-rs",
+   "stickers": [
+    "ristar",
+    "ristar-small",
+    "riho"
+   ],
+   "lone": [
+    "ristar-small",
+    "riho"
+   ],
+   "sections": {
+    "the-hawk-cannot-sing": "stars",
+    "another-hand": {
+     "paper": "space",
+     "stickers": [
+      "ristar-oh",
+      "greedy"
+     ]
+    },
+    "it-struts": {
+     "paper": "space",
+     "stickers": [
+      "greedy",
+      "ristar-oh"
+     ]
+    },
+    "do-not-let-go": {
+     "paper": "space",
+     "stickers": [
+      "greedy",
+      "ristar-oh"
+     ]
+    }
+   },
+   "big": [
+    "ristar-title",
+    "ristar-wave",
+    "ristar-oh"
+   ]
+  },
+  "time-machine": {
+   "paper": "machine",
+   "head": "card",
+   "accent": "#1c6a3c",
+   "stickers": [
+    "pad",
+    "gift",
+    "cassette"
+   ]
+  },
+  "cz": {
+   "paper": "comic",
+   "head": "comic",
+   "poster": "poster-cz",
+   "stickers": [
+    "sketch",
+    "rat",
+    "punk",
+    "alissa"
+   ],
+   "lone": [
+    "rat",
+    "sketch",
+    "alissa",
+    "punk"
+   ],
+   "sections": {
+    "heavy-pages": {
+     "paper": "comicnight",
+     "stickers": [
+      "punk",
+      "sketch"
+     ]
+    },
+    "win-first-or-rescue": "comicnight"
+   },
+   "big": []
+  },
+  "cocoa": {
+   "paper": "kitchen",
+   "head": "card",
+   "accent": "#8c3410",
+   "stickers": [
+    "mug",
+    "mandarin",
+    "cane"
+   ]
+  },
+  "quiz": {
+   "paper": "gift",
+   "head": "ribbon",
+   "accent": "#1c6a3c",
+   "stickers": [
+    "gift",
+    "insomnis",
+    "gift-red"
+   ]
+  },
+  "bm": {
+   "paper": "smog",
+   "head": "deco",
+   "poster": "poster-bm",
+   "stickers": [
+    "bat",
+    "batman",
+    "robin"
+   ],
+   "lone": [
+    "robin",
+    "joker"
+   ],
+   "sections": {
+    "wings": {
+     "paper": "gotham",
+     "stickers": [
+      "batman",
+      "bat"
+     ]
+    },
+    "time-for-tea": "gotham",
+    "inside-the-hat": "gotham",
+    "tick-tock": "gotham",
+    "cold": {
+     "paper": "night",
+     "head": "snow",
+     "stickers": [
+      "batman",
+      "robin"
+     ]
+    },
+    "good-night-gotham": {
+     "paper": "night",
+     "head": "snow",
+     "stickers": [
+      "bat",
+      "batman"
+     ]
+    }
+   },
+   "short": "Batman & Robin"
+  },
+  "hands": {
+   "paper": "concert",
+   "head": "bubble",
+   "accent": "#2a3a8c",
+   "stickers": [
+    "cassette",
+    "flicky"
+   ]
+  },
+  "skitchin": {
+   "paper": "street",
+   "head": "spray",
+   "stickers": [
+    "skater",
+    "pad",
+    "cassette"
+   ],
+   "lone": [
+    "skater",
+    "pad"
+   ],
+   "sections": {
+    "beware-of-the-grandmother": {
+     "paper": "streetnight",
+     "stickers": [
+      "cassette",
+      "pad"
+     ]
+    }
+   },
+   "big": []
+  },
+  "museum": {
+   "paper": "museum",
+   "head": "card",
+   "accent": "#24608c",
+   "stickers": [
+    "snowman",
+    "flake",
+    "tree"
+   ]
+  },
+  "dh": {
+   "paper": "stage",
+   "head": "bubble",
+   "poster": "poster-dh",
+   "stickers": [
+    "headdy",
+    "insomnis",
+    "hopper"
+   ],
+   "lone": [
+    "headdy",
+    "hopper",
+    "insomnis"
+   ],
+   "sections": {
+    "who-came-up-with-these-titles": "backstage",
+    "the-nutcracker": "backstage",
+    "the-director-is-angry": "backstage",
+    "applause": "stage"
+   },
+   "big": [
+    "headdy-tall",
+    "headdy-art"
+   ]
+  },
+  "answers": {
+   "paper": "snow",
+   "head": "snow",
+   "accent": "#b01828",
+   "stickers": [
+    "snowman",
+    "gift",
+    "tree",
+    "gift-red"
+   ]
+  }
+ }
+}

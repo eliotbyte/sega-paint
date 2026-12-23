@@ -105,7 +105,7 @@ const GLYPHS = {
   // Cyrillic capitals
   'А': '.o.|o.o|ooo|o.o|o.o', 'Б': 'ooo|o..|oo.|o.o|oo.', 'В': 'oo.|o.o|oo.|o.o|oo.', 'Г': 'ooo|o..|o..|o..|o..',
   'Д': '.oo.|.o.o|.o.o|oooo|o..o', 'Е': 'ooo|o..|oo.|o..|ooo', 'Ё': 'o.o|ooo|oo.|o..|ooo', 'Ж': 'o.o.o|o.o.o|.ooo.|o.o.o|o.o.o',
-  'З': 'oo.|..o|.o.|..o|oo.', 'И': 'o..o|o..o|o.oo|oo.o|o..o', 'Й': '.oo.|o..o|o.oo|oo.o|o..o', 'К': 'o.o|o.o|oo.|o.o|o.o',
+  'З': 'oo.|..o|.o.|..o|oo.', 'И': 'o..o|o..o|o.oo|oo.o|o..o', 'Й': '.oo.|....|o..o|o.oo|oo.o', 'К': 'o.o|o.o|oo.|o.o|o.o',
   'Л': '.oo|o.o|o.o|o.o|o.o', 'М': 'o...o|oo.oo|o.o.o|o...o|o...o', 'Н': 'o.o|o.o|ooo|o.o|o.o', 'О': '.o.|o.o|o.o|o.o|.o.',
   'П': 'ooo|o.o|o.o|o.o|o.o', 'Р': 'oo.|o.o|oo.|o..|o..', 'С': '.oo|o..|o..|o..|.oo', 'Т': 'ooo|.o.|.o.|.o.|.o.',
   'У': 'o.o|o.o|.oo|..o|oo.', 'Ф': '.ooo.|o.o.o|o.o.o|.ooo.|..o..', 'Х': 'o.o|o.o|.o.|o.o|o.o', 'Ц': 'o.o.|o.o.|o.o.|oooo|...o',
