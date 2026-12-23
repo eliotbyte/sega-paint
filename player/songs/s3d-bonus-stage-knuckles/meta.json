@@ -2,47 +2,42 @@
   "game": "Sonic 3D Blast",
   "layers": {
     "L0": {
-      "name": "Octave bass",
+      "name": "Round bass",
       "role": "bass",
       "color": "#ffaf33"
     },
     "L1": {
-      "name": "Knuckles",
+      "name": "Lead",
       "role": "lead",
       "color": "#fd5e67"
     },
     "L2": {
-      "name": "Chops L",
+      "name": "Second voice & bells",
       "role": "lead",
       "color": "#12cbb9"
     },
     "L3": {
-      "name": "Chops R",
+      "name": "Left hand & echo",
       "role": "lead",
       "color": "#23abf4"
     },
     "L4": {
-      "name": "Middle & replies",
+      "name": "Right hand & echo",
       "role": "lead",
       "color": "#c08cf4"
     },
     "L5": {
-      "name": "Chimes",
+      "name": "Square 1",
       "role": "psg",
       "color": "#f4e058"
     },
     "L6": {
-      "name": "Answer",
+      "name": "Square 2",
       "role": "psg",
       "color": "#a9dc51"
     },
-    "L7": {
-      "name": "After-ring",
-      "role": "psg",
-      "color": "#4bd5e7"
-    },
     "L8": {
-      "name": "Hats & splashes",
+      "name": "Hats & crashes",
       "role": "noise",
       "color": "#f8844c"
     },
@@ -54,19 +49,15 @@
   },
   "samples": [
     {
-      "name": "Cymbal",
-      "sprite": "cymbal"
-    },
-    {
       "name": "Kick",
       "sprite": "drum"
     },
     {
-      "name": "Perc 4",
+      "name": "Perc",
       "sprite": "bolt"
     },
     {
-      "name": "Perc",
+      "name": "Perc 4",
       "sprite": "bolt"
     },
     {
@@ -74,11 +65,11 @@
       "sprite": "tom"
     },
     {
-      "name": "Tom c",
+      "name": "Tom b",
       "sprite": "tom"
     },
     {
-      "name": "Tom b",
+      "name": "Tom c",
       "sprite": "tom"
     },
     {

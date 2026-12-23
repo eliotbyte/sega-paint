@@ -67,7 +67,7 @@ Twenty years later Burton opened a channel called GameHut and began to tell how 
 ![Knuckles, Sonic and Tails](s3d-bonus-stage-knuckles.png)
 Knuckles' tune was recorded at Sega for one listener: Burton had to say whether it would do. It stayed with him for more than twenty years. In the autumn of 2019 the forests nearby were burning again, and he put the recording online while there still was one.
 It is a studio sketch, with a piano and a bass. In the game it never got to sing in the console's own voice. We decided to put that right.
-The melody and the bass were copied from the recording note for note. For manners we went to the neighbours on the cartridge. In Green Grove two voices carry the main theme, so we gave Knuckles a partner. In Spring Stadium the bells strike in pairs, and now they do here. And from Bonus Stage came the chords that snap on the left and on the right.
+The melody and the bass were copied from the recording note for note. For manners we went to the neighbours on the cartridge. In Green Grove two voices carry the main theme, so we gave Knuckles a partner. The bells came from there too, and so did the chords that snap on the left and on the right. The title screen lent its echo, and Bonus Stage its drums.
 [What never was] There is no such track in the game. It is our guess at how it would have sounded, had there been room for two.
 ## Hand-me-downs | s3d-invincibility s3d-1-up s3d-act-complete s3d-continue s3d-game-over
 The end of an act is taken from Sonic 3 and played a little slower. The extra life comes from there too. But the invincibility is new, half a minute of it, and nobody has ever heard it out: the power goes first.
