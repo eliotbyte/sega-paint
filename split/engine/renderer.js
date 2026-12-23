@@ -13,6 +13,15 @@ const PSG_SCALE = 4200 / 11 * FM_SCALE;
 // the hiss's two low-pass corners (Hz): the recording's silences, -69 dBFS, nearly all of it below 300 Hz
 const ANALOG_LP = 5000, ANALOG_BASS = 200, ANALOG_BASS_GAIN = 10 ** (2.5 / 20) - 1, ANALOG_HISS = 10 ** (-69 / 20);
 const HISS_LP = [200, 2000];
+const HELD_MAX = 15 * 44100; // seek: a note held for longer than this starts so long before the place
+
+// About how long a channel is heard after its key-off (44.1 kHz samples), from the slowest release rate of the operators
+// that reach the output in its algorithm.
+const CARRIERS = [[12], [12], [12], [12], [8, 12], [4, 8, 12], [4, 8, 12], [0, 4, 8, 12]];
+function releaseTime(regs, ch) {
+  const c = (ch >> 2 & 1) << 8 | ch & 3;
+  return 44100 * 55 / 2 ** (Math.min(...CARRIERS[regs[0xb0 + c] & 7].map((o) => regs[0x80 + o + c] & 15)) - 0.5);
+}
 
 // The compiled ym2612.wasm, once someone hands it over (the worklet gets it from the page); until then, and where
 // WebAssembly fails, the chip runs as JavaScript. Both sound the same.
@@ -34,6 +43,7 @@ export class Renderer {
     this.loop = true;
     // listening mode: at most `passes` jumps back to the loop start, the last time through fading out over `fade` samples
     this.passes = Infinity; this.jumps = 0; this.fade = 0;
+    this.behind = null;     // after a seek into held notes: [next event, its last one, position], see catchUp
     this.frac = 0;          // resampler phase in chip samples
     this.prev = [0, 0]; this.cur = [0, 0];
     this.tmp = new Int32Array(2);
@@ -72,24 +82,56 @@ export class Renderer {
     const tl = this.tl;
     // Replay all non-note register state up to pos so the chips are in the right mode (fast-forward without audio).
     // The PSG has no key-on: its tone and volume latches are replayed as they are.
-    // FM key-ons are not replayed on the way; notes still held at pos are keyed on again once the channel is set up,
-    // so a long note started before pos sounds from pos (from the start of its envelope).
+    // FM key-ons are not replayed on the way, but for the notes still held at pos: from the first of them on the chip
+    // really plays, unheard (catchUp), so that a slow chord has swelled as far at pos as it does in the song.
     let i = 0;
+    this.behind = null;
     if (tl) {
-      const keys = new Map(); // channel (0x28 low bits) -> [kind, operators on]
+      const keys = new Map(); // channel (0x28 low bits) -> [when its note began, when it has died away after its end]
+      const regs = new Uint8Array(512);
       for (; i < tl.n && tl.t[i] < pos; i++) {
-        const k = tl.k[i], r = tl.r[i];
+        const k = tl.k[i], r = tl.r[i], v = tl.v[i];
+        if (k === KIND_PSG) continue;
+        if (r !== 0x28) { regs[(k & 1) << 8 | r] = v; continue; }
+        const ch = v & 7, a = keys.get(ch);
+        if (v & 0xf0) { if (!a || a[1] < Infinity) keys.set(ch, [tl.t[i], Infinity]); }
+        else if (a && a[1] === Infinity) a[1] = tl.t[i] + releaseTime(regs, ch);
+      }
+      const from = Math.max(pos - HELD_MAX, Math.min(pos, ...[...keys.values()].filter((a) => a[1] > pos).map((a) => a[0]))), held = new Map();
+      let j = 0;
+      for (; j < i && tl.t[j] < from; j++) {
+        const k = tl.k[j], r = tl.r[j];
         if (k === KIND_PSG) { this.psg.write(r); continue; }
-        if (r === 0x28) { keys.set(tl.v[i] & 7, [k, tl.v[i] & 0xf0]); continue; }
+        if (r === 0x28) { held.set(tl.v[j] & 7, [k, tl.v[j] & 0xf0]); continue; }
         if (r === 0x2a) continue;
-        this.ym.writeReg(k, r, tl.v[i]);
+        this.ym.writeReg(k, r, tl.v[j]);
         // drain queue quickly so it never overflows
         if (this.ym.qLen > 3000) this.flushQueue();
       }
-      for (const [ch, [k, ops]] of keys) if (ops) this.ym.writeReg(k, 0x28, ops | ch);
+      for (const [ch, [k, ops]] of held) if (ops) this.ym.writeReg(k, 0x28, ops | ch);
       this.flushQueue();
+      if (from < pos) this.behind = [j, i, from];
     }
     this.idx = i;
+    this.settle();
+  }
+
+  // Plays up to n chip samples of what comes before the place of the last seek, unheard. The worklet does it in pieces,
+  // so the audio thread is never kept waiting; process() does what is left.
+  catchUp(n = Infinity) {
+    const b = this.behind, tl = this.tl, step = 44100 / CHIP_RATE;
+    if (!b) return;
+    for (; b[2] < this.pos && n > 0; n--) {
+      for (; b[0] < b[1] && tl.t[b[0]] <= b[2]; b[0]++) {
+        const i = b[0];
+        if (tl.k[i] === KIND_PSG) this.psg.write(tl.r[i]); else if (tl.r[i] !== 0x2a) this.ym.writeReg(tl.k[i], tl.r[i], tl.v[i]);
+      }
+      this.ym.render(this.tmp);
+      b[2] += step;
+    }
+    if (b[2] < this.pos) return;
+    for (; b[0] < b[1]; b[0]++) if (tl.k[b[0]] === KIND_PSG) this.psg.write(tl.r[b[0]]); else if (tl.r[b[0]] !== 0x2a) this.ym.writeReg(tl.k[b[0]], tl.r[b[0]], tl.v[b[0]]);
+    this.behind = null;
     this.settle();
   }
 
@@ -143,6 +185,7 @@ export class Renderer {
 
   // Fill Float32 L/R buffers at outRate.
   process(L, R) {
+    this.catchUp();
     const ratio = CHIP_RATE / this.outRate;
     let g = this.gain;
     // the last time through in listening mode: down to silence at the end (the gain is set per block, 128 samples)

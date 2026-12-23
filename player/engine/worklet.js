@@ -1,6 +1,8 @@
 // AudioWorklet: runs the chip emulators in the audio thread.
 import { Renderer, useWasm } from './renderer.js';
 
+const CATCH_UP = 4096; // chip samples per block of 128: about 25 times as fast as they sound
+
 class SegaPlayer extends AudioWorkletProcessor {
   constructor() {
     super();
@@ -64,7 +66,10 @@ class SegaPlayer extends AudioWorkletProcessor {
   process(inputs, outputs) {
     const out = outputs[0];
     const L = out[0], R = out[1] || out[0];
-    if (this.playing && this.main.tl) {
+    if (this.main.behind) { // after a jump into held notes: silence until the chip has got there (some ms, half a second at most)
+      this.main.catchUp(CATCH_UP);
+      L.fill(0); if (R !== L) R.fill(0);
+    } else if (this.playing && this.main.tl) {
       this.main.process(L, R);
       if (this.main.done()) {
         this.playing = false;

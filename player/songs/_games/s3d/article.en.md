@@ -36,10 +36,11 @@ Maeda warms the music of Diamond Dust as it goes. The console was dying, and he 
 Out of the snow, straight into a volcano. The lifts move only if you spin on them like a top. In the first act the tune waits seven seconds while you work out how.
 ![Volcano Valley, act 2](s3d-volcano-valley-zone-act-2.png)
 And do not say nobody warned you: Tails and Knuckles stand here with their bonus stages for the last time. Leave without all seven emeralds, and there will be no real ending.
-## Knuckles gets his tune back | s3d-bonus-stage s3d-bonus-stage-knuckles s3d-emerald
+## Music for two | s3d-bonus-stage s3d-bonus-stage-prototype s3d-emerald
 ![The special stage](s3d-bonus-stage.png)
 A bridge, rings, bombs, as in Sonic 2. The cassette had two tunes, one for Tails and one for Knuckles, and the cartridge had room for one.
-Knuckles' tune waited two years and turned up on the Dreamcast. In Sonic Adventure there is an amusement park called Twinkle Park, with a castle in the middle, and in the castle they play this. Here you can hear how it sounded on the Mega Drive, before it lost its place: short, bouncy, with drums tumbling downstairs at the end.
+Knuckles' tune waited two years and turned up on the Dreamcast. In Sonic Adventure there is an amusement park called Twinkle Park, with a castle in the middle, and in the castle they play it.
+Tails' tune stayed at home, but it was not itself at once either. Bonus Stage (Prototype) played in a prototype of the game. The run-up is the same, only lower and faster, and after twenty-odd seconds it all starts again, as if they meant to finish it after lunch.
 ![All the emeralds collected](s3d-emerald.png)
 The emerald still rings as it did in the very first game.
 ## Knock knock | s3d-gene-gadget-zone-act-1 s3d-gene-gadget-zone-act-2

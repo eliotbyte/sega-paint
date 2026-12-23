@@ -128,7 +128,7 @@ function meanings(art, songs, lang) {
   for (const r of songs) {
     const m = names[r.dir];
     if (!m || m === r.title) continue;
-    for (const [n, v] of [[r.title, m], [r.title.replace(/ \(.*\)$/, ''), m], [r.title.replace(/ Zone.*$/, ''), m.replace(/, акт \d$/, '')], [r.title.replace(/ Act \d$/, ''), m.replace(/, акт \d$/, '')]]) if (n.length > 2 && !left.has(n)) left.set(n, v);
+    for (const [n, v] of [[r.title, m], [r.title.replace(/ \(.*\)$/, ''), m.replace(/ \(.*\)$/, '')], [r.title.replace(/ Zone.*$/, ''), m.replace(/, акт \d$/, '')], [r.title.replace(/ Act \d$/, ''), m.replace(/, акт \d$/, '')]]) if (n.length > 2 && !left.has(n)) left.set(n, v);
   }
   const list = [...left].sort((a, b) => b[0].length - a[0].length), said = new Set();
   return (t, dry) => { // dry: only to measure
@@ -141,7 +141,7 @@ function meanings(art, songs, lang) {
         if (/[\p{L}\p{N}]/u.test(t[i - 1] || ' ') || /[\p{L}\p{N}]/u.test(t[e] || ' ') || taken.some(([a, b]) => i < b && e > a)) continue;
         const close = /^[»”"]/.test(t.slice(e)) ? 1 : 0;
         let end = e + close + (/^\.\s+\p{Ll}/u.test(t.slice(e + close)) ? 1 : 0); // the dot of 'Blvd.'
-        if (!said.has(m) && !/^\s*\(/.test(t.slice(end))) {
+        if (!said.has(m) && !/^\s*\(/.test(t.slice(end)) && !/^, «\p{Script=Cyrillic}/u.test(t.slice(end))) { // unless the story says it itself
           const add = ` («${m}»)${title.endsWith('.') && !close && /^(\s+\p{Lu}|\s*$)/u.test(t.slice(end)) ? '.' : ''}`; // 'R.A.V.E.' at the end of a sentence
           t = t.slice(0, end) + add + t.slice(end);
           for (const q of taken) if (q[0] >= e) { q[0] += add.length; q[1] += add.length; }
@@ -231,7 +231,7 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
     ls.forEach((l, i) => {
       const x = px + i * (pw2 + 4);
       p.items.push(['plate', x, py, pw2, h]);
-      l.forEach((t, k) => p.items.push(['t', 'bold', t, x + ((pw2 - widthOf('bold', t)) >> 1), py + 10 + k * LH + (((n - l.length) * LH) >> 1), INK]));
+      l.forEach((t, k) => p.items.push(['t', 'bold', t, x + ((pw2 - widthOf('bold', t)) >> 1), py + 12 + k * LH + (((n - l.length) * LH) >> 1), INK]));
     });
     return h;
   };
@@ -264,19 +264,20 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
   // the players of a section: one block, narrow under a picture or as wide as the page
   const note = (r, px, py, pw2, h, look) => { p.songs.push({ r, x: px, y: py, w: pw2, h, look, tr: tr(r) }); if (!q.person) songAt.set(r.dir, pages.length - 1); };
   const tr = (r) => (lang === 'ru' && names[r.dir] !== r.title && names[r.dir]) || '';
+  const fits = (r, wd) => widthOf('bold', r.title) + widthOf('body', tr(r)) + 8 <= wd - 23 - timeW(); // on one line with what it means and the time
   const block = (list, wd) => {
     if (list.length === 1) {
-      const [r] = list, flat = wd > MW + 4 && widthOf('bold', r.title) + widthOf('body', tr(r)) < wd - 40, h = tr(r) && !flat ? 30 : 19;
+      const [r] = list, flat = wd > MW + 4 && fits(r, wd), h = tr(r) && !flat ? 30 : 19;
       return { w: wd, h, songs: list, draw: (pg, px, py) => { pg.items.push(['box', px, py, wd, h, accent]); note(r, px, py, wd, h, flat ? 'line' : 'one'); } };
     }
-    const full = wd > MW + 60, two = lang === 'ru' && !full && list.some(tr), rh = two ? 22 : 13, cols = full && lang !== 'ru' && list.length > 3 && wd >= 250 ? 2 : 1, rows = Math.ceil(list.length / cols), h = 15 + rows * rh + 3;
+    const full = wd > MW + 60, two = lang === 'ru' && list.some(tr) && !(full && list.every((r) => fits(r, wd - 4))), rh = two ? 24 : 13, cols = full && lang !== 'ru' && list.length > 3 && wd >= 250 ? 2 : 1, rows = Math.ceil(list.length / cols), h = 15 + rows * rh + 3;
     return { w: wd, h, songs: list, draw: (pg, px, py) => {
       pg.items.push(['box', px, py, wd, h, accent], ['r', px + 1, py + 1, wd - 2, 13, accent], ['t', 'bold', w.listen, px + 7, py + 11, WHITE]);
       list.forEach((r, k) => note(r, px + 2 + Math.floor(k / rows) * ((wd - 4) / cols | 0), py + 15 + (k % rows) * rh, (wd - 4) / cols | 0, rh, two ? 'two' : full && lang === 'ru' ? 'long' : 'row'));
     } };
   };
   const card = (title, text, wd) => { // facts beside the story
-    const hd = linesOf('bold', title, () => wd - 14), bl = linesOf('body', text, () => wd - 14), h = 9 + hd.length * 12 + bl.length * LH + 5;
+    const hd = linesOf('bold', title, () => wd - 14), bl = linesOf('body', text, () => wd - 14), h = 5 + hd.length * 12 + bl.length * LH + 5;
     return { w: wd, h, wide: () => card(title, text, G.inner), draw: (pg, px, py) => {
       pg.items.push(['box', px, py, wd, h, accent]);
       hd.forEach((l, k) => pg.items.push(['t', 'bold', l, px + 7, py + 14 + k * 12, accent]));
@@ -329,7 +330,8 @@ function story(q, G, page, pages, pageOf, startOf, songAt, lang) {
     const pics2 = (twin ? pics.slice(2, most) : pics.slice(0, most)).map((i) => pic(i));
     if (stack) pics2[0] = stack;
     const items = []; // a box stands beside the paragraph before it, so it waits from that one's start
-    for (const i of s.items) if (i.kind === 'box' && items.at(-1)?.kind === 'text') items.splice(-1, 0, i); else items.push(i);
+    const tooWide = (i) => { const w = Math.min(MW + 4, G.inner); return widthOf('body', mean(i.text, true)) > 9 * (w - 14) || G.inner - w < 84; }; // it stands across the page, after its paragraph
+    for (const i of s.items) if (i.kind === 'box' && items.at(-1)?.kind === 'text' && !tooWide(i)) items.splice(-1, 0, i); else items.push(i);
     items.forEach((i) => {
       if (i.kind === 'pic') { if (pics2.length && !(twin && pics.indexOf(i) < 2)) queue.push(pics2.shift()); }
       else if (i.kind === 'text') {
@@ -635,6 +637,7 @@ function songPlayer(s, x, y, accent, st, w) {
   region(x, y, s.w, s.h, { id, cursor: 'pointer', tip: cur ? w.play : `${w.listen} · ${r.title}${s.tr ? ` (${s.tr})` : ''}`, click, wheel: onWheel });
   if (cur) seekRegion(id + 's', x + 18, y + s.h - 5, s.w - 22, 5, w);
 }
+const timeW = () => widthOf('body', '0:00') + 5; // the place of the time in a song's line
 const short = (t) => t.replace(/^(?!Stage )(.+) \([^)]*\)$/, '$1'); // 'Space Walk (Stage 2A)' where there is no room for the stage
 const clip = (f, t, max) => { if (widthOf(f, t) <= max) return t; while (t && widthOf(f, t + '…') > max) t = t.slice(0, -1); return t.trimEnd() + '…'; };
 function playerFace(g, { r, w: wd, h, look, tr }, x, y, accent, st, over) {
@@ -642,12 +645,15 @@ function playerFace(g, { r, w: wd, h, look, tr }, x, y, accent, st, over) {
   if (st || over) { g.fillStyle = st ? WHITE : pale; if (single) g.fillRect(x + 2, y + 2, wd - 4, h - 4); else g.fillRect(x, y, wd - 1, h); }
   g.fillStyle = over ? accent : dark; soft(g, x + 3, by, 12, 11, 2);
   g.fillStyle = WHITE; rows.forEach((l, j) => [...l].forEach((c, i) => { if (c === 'o') g.fillRect(x + 7 + i, by + 3 + j, 1, 1); }));
-  const tx = x + 19, room = wd - 23, time = st ? mmss(Math.min(st.pos, st.len)) : '', tw = time ? widthOf('body', time) + 5 : 0, ty = y + (single ? 12 : 10);
+  const tx = x + 19, room = wd - 23, time = st ? mmss(Math.min(st.pos, st.len)) : '', tw = time ? widthOf('body', time) + 5 : 0, keep = Math.max(tw, timeW()), ty = y + (single ? 12 : 10);
   let name = room - tw;
-  if ((look === 'long' || look === 'line') && tr && !time) { const m = clip('body', tr, room - Math.min(widthOf('bold', short(r.title)), room * 0.6) - 8), mw = widthOf('body', m); name = room - mw - 8; print(g, 'body', m, tx + room - mw, ty, GREY); }
+  if ((look === 'long' || look === 'line') && tr) { // the time has its place at the right whether it is there or not: nothing moves when the song starts
+    const wide = room - keep, m = clip('body', tr, wide - Math.min(widthOf('bold', short(r.title)), wide * 0.6) - 8), mw = widthOf('body', m);
+    name = wide - mw - 8; print(g, 'body', m, tx + wide - mw, ty, GREY);
+  }
   print(g, 'bold', clip('bold', widthOf('bold', r.title) > name ? short(r.title) : r.title, name), tx, ty, over || st ? accent : INK);
   if (time) print(g, 'body', time, tx + room - tw + 5, ty, INK);
-  if (tr && (look === 'one' || (look === 'two' && !st?.len))) print(g, 'body', clip('body', tr, room), tx, ty + 10, GREY);
+  if (tr && (look === 'one' || look === 'two')) print(g, 'body', clip('body', tr, room), tx, ty + 10, GREY);
   if (st?.len) { const ly = y + h - (single ? 4 : 1), k = Math.round(room * Math.min(1, mag.seek ?? st.pos / st.len)); g.fillStyle = md(5, 5, 5); g.fillRect(tx, ly, room, 1); g.fillStyle = accent; g.fillRect(tx, ly, k, 1); g.fillRect(tx + Math.min(room - 2, k), ly - 1, 2, single ? 3 : 2); }
 }
 function seekRegion(id, x, y, wd, h, w) {
@@ -679,7 +685,7 @@ function drawBar(st, w) {
   dots(x + 5, y + 10, wd - 10, T.lcdDim); fill(x + 5, y + 10, Math.round((wd - 10) * f), 1, hot('magSeek') ? T.white : T.lcdInk);
   round(x, y, wd, h);
   seekRegion('magSeek', x + 5, y + 1, wd - 10, h - 2, w);
-  if (ref && !tip) region(x + 4, y + 1, Math.min(wd - tw - 14, textWidth(`${ref.title} · ${ref.game}`)) + 2, 8, { id: 'magSong', cursor: 'pointer', click: () => go(songPage(ref.dir) ?? 1), wheel: onWheel });
+  if (ref && !tip && !(mag.issue && norm(songPage(ref.dir) ?? 1) === mag.at)) region(x + 4, y + 1, Math.min(wd - tw - 14, textWidth(`${ref.title} · ${ref.game}`)) + 2, 8, { id: 'magSong', cursor: 'pointer', click: () => go(songPage(ref.dir) ?? 1), wheel: onWheel });
   volumeBox(W - 2 - rw, y, vol, louder, w);
   langBox('magLang', W - 2 - rw + 2 * (SMALL.w + 1), y, lang, api.setLang);
 }

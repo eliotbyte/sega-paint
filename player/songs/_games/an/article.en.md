@@ -12,12 +12,15 @@ After that the song from the cartoon is almost soothing.
 The Warners are locked in the studio's water tower. Naturally, the door does not hold.
 There are three heroes; you lead one and the others tag along. Yakko pushes crates, Wakko swings a mallet, Dot blows kisses. Guess which is the most powerful.
 ## Choose a stage | an-studio-select an-password
+![Four studios to choose from](an-studio-select.png)
 Four studios, in any order. Each one has a genre, and every genre has something lying about. Studio Select does not rush you. One should borrow calmly.
 ## Studio one | an-studio-1-intro an-studio-1-part-1 an-studio-1-part-2 an-studio-1-part-3
 ![A jungle on props](an-studio-1-part-1.png)
 Each part lasts half a minute and starts over at once, like a take. Camera, action, once more.
 Look closely at the jungle: below it you can see the scaffolding it stands on.
 ## Studio two | an-studio-2-intro an-studio-2-part-1 an-studio-2-part-2 an-studio-2-part-3
+![Ralph outside the tavern](an-studio-2-part-1.png)
+The Wild West. In place of a sheriff there is Ralph the guard, and he would very much like the Warners back in their tower.
 The tunes hop from genre to genre, as in a real cartoon, where the music trips over whenever the hero does.
 ## Studio three | an-studio-3-intro an-studio-3-part-1 an-studio-3-part-2 an-studio-3-part-3
 ![A graveyard, and Death with a scythe](an-studio-3-part-1.png)
@@ -30,7 +33,10 @@ Stars can be gambled away. You place a bet, start the game and wait. The celebra
 ## Time, time! | an-time-up-warning an-boss-theme an-stage-clear an-stage-clear-score
 The Warners are on the clock too. Time Up Warning spends forty-eight seconds saying a single thing: faster.
 ## Pinky and the Brain | an-studio-5-intro an-studio-5-part-1 an-studio-5-part-2 an-studio-5-part-3 an-studio-5-part-4 an-studio-5-clear
+![A red sky and bricks](an-studio-5-part-1.png)
 The props are gathered, the shop is open, and then everything is stolen. Two mice, one a genius. What are they going to do tonight? The same thing they do every night.
+![Lifts and an iron ball](an-studio-5-part-2.png)
+The last film is an action movie called Once There Was a Man Named Oscar. There is more action in it than Oscar.
 It is the longest part of the game, and its music has a little of every mood before it.
 ## The last take | an-final-boss-intro an-final-boss
 Final Boss Intro clears its throat for seventeen seconds. Final Boss waits for nobody.

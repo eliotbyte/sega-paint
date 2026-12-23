@@ -692,7 +692,7 @@
   {"dir": "s3d-robotnik", "title": "Robotnik", "game": "Sonic 3D Blast", "track": 17, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-the-final-fight", "title": "The Final Fight", "game": "Sonic 3D Blast", "track": 18, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-bonus-stage", "title": "Bonus Stage", "game": "Sonic 3D Blast", "track": 19, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
-  {"dir": "s3d-bonus-stage-knuckles", "title": "Bonus Stage (Knuckles)", "game": "Sonic 3D Blast", "track": 20, "composer": "Jun Senoue"},
+  {"dir": "s3d-bonus-stage-prototype", "title": "Bonus Stage (Prototype)", "game": "Sonic 3D Blast", "track": 20, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-invincibility", "title": "Invincibility", "game": "Sonic 3D Blast", "track": 21, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-1-up", "title": "1-Up", "game": "Sonic 3D Blast", "track": 22, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},
   {"dir": "s3d-act-complete", "title": "Act Complete", "game": "Sonic 3D Blast", "track": 23, "composer": "Jun Senoue, Tatsuyuki Maeda, Masaru Setsumaru, Seirou Okamoto"},

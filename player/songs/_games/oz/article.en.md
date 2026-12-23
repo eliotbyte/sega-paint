@@ -5,6 +5,7 @@
 % plate SEGA, 1995
 % plate REVENGE OF A PUDDLE
 ## Operation Omega | oz-opening-theme oz-title-theme
+![Caine reads too much](oz-opening-theme.png)
 Doctor Daniel Caine sat late at his computer and came across a file nobody had shown him. Operation Omega: the owners of the laboratory mean to make everybody ill and then sell the cure.
 By morning he was being poured down the drain.
 ![They have come for the doctor](oz-title-theme.png)
@@ -19,11 +20,14 @@ Somewhere about there is a laboratory rabbit. Catch it and you get a prize. It h
 A puddle's worst enemy is not the guard but the drain. Flow the wrong way and goodbye. Fire dries you, gates cut you in two, and it is the half with the head that goes on living.
 Waste Plant keeps an even step, like a conveyor belt. In part three voices go on arriving until the forty-fourth second, as if a tank were filling up.
 ## Genetics | oz-genetics-lab-parts-i-ii oz-toxic-dump-genetics-lab-part-iii oz-dna-display-ending-theme
+![The puddle in the laboratory](oz-genetics-lab-parts-i-ii.png)
 Strands of DNA are scattered through the levels, exactly fifty of them. Collect them all and you become human again. Miss one and you stay what you are.
 One and the same tune plays for your progress and for the ending. A delicate hint.
 ## Power | oz-power-core-parts-i-ii oz-power-core-plague-factory-part-iii
+![Among the wires](oz-power-core-parts-i-ii.png)
 A reactor, lasers, floors that bite. Power Core stands on bass and patience. The last voice arrives in the fortieth second.
 ## The plague factory | oz-plague-factory-parts-i-ii
+![Gratings in the floor](oz-plague-factory-parts-i-ii.png)
 This is where they brew the stuff. The music is unexpectedly in a major key: at the factory everybody is very pleased with the plan.
 ## Bottled up | oz-options-menu oz-game-over
 Howard Drossin also wrote for Sonic at the pinball table. There he bounced, here he spreads. The options menu alone runs on for almost a minute.
