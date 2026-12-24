@@ -35,4 +35,4 @@ To be fair, the chaos sometimes trips over itself. You rely on a helper flashing
 [Weekend rate] America got a harsher cut because cartridges went out on weekend rentals, and beating a game in two days looked impolite.
 ## Curtain Call | dh-good-job-headdy dh-good-for-you dh-why-figgy dh-next-stage dh-its-good-if-it-ends-happily-isnt-it
 ![Headdy takes a bow](dh-good-job-headdy.png)
-After the chases, the costume changes, and one remarkably persistent cat, Figgy sighs and Headdy takes his bow. The finale asks It's Good if it Ends Happily, Isn't It, which sounds rather cheeky from a lead who opened the evening destined for the furnace. Still, yes, it is. Enter the secret number, though, and you are not quite done: the theatre's owner is waiting to meet you after the show.
+After the chases, the costume changes, and one remarkably persistent cat, Headdy takes his bow. The finale asks It's Good if it Ends Happily, Isn't It, which sounds rather cheeky from a lead who opened the evening destined for the furnace. Still, yes, it is. Enter the secret number, though, and you are not quite done: the theatre's owner is waiting to meet you after the show.

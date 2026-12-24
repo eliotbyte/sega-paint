@@ -98,27 +98,30 @@ function contents(issue, page) {
   }
   if (!rest.length) return;
   p = page({ name: w.more, look: look.paper2 || look.paper || 'cream', opens: true, contents: true }); head(w.more);
-  const list = [...rest];
-  for (const q of list) {
-    const l = linesOf('body', q.rubric || q.person ? q.art.title : q.art.title, () => 1e4, true);
-    l[0] = cutTo('body', l[0], G.inner - 36);
-    if (y + 24 > G.bottom - (lookOf(p.look).foot || 0)) break;
-    p.links.push({ q, x: G.pad - 4, y: y - 1, w: G.inner + 8, h: 24 });
-    p.items.push(['t', 'bold', q.name, G.pad, y + 10, 'ink'], ...l.map((t) => ['t', 'body', t, G.pad, y + 21, 'grey']), ['no', q, G.pad + G.inner, y + 17]);
-    y += 25;
+  const low = G.bottom - (lookOf(p.look).foot || 0), step = Math.max(25, Math.min(42, Math.floor((low - y - 90) / rest.length))), deep = step > 36 ? 2 : 1; // a few stand wider apart, their titles whole
+  for (const q of rest) {
+    let l = linesOf('body', q.art.title, () => (deep > 1 ? G.inner - 36 : 1e4), true).slice(0, deep); if (deep < 2) l = [cutTo('body', l[0], G.inner - 36)];
+    if (y + 24 > low) break;
+    p.links.push({ q, x: G.pad - 4, y: y - 1, w: G.inner + 8, h: step - 1 });
+    p.items.push(['t', 'bold', q.name, G.pad, y + 10, 'ink'], ...l.map((t, k) => ['t', 'body', t, G.pad, y + 21 + k * LH, 'grey']), ['no', q, G.pad + G.inner, y + 17]);
+    y += step;
   }
+  p.end = y; p.fill = look.stickers || [];
 }
 const cutTo = (f, t, max) => { if (widthOf(f, t) <= max) return t; while (t && widthOf(f, t + '…') > max) t = t.slice(0, -1); return t.trimEnd() + '…'; };
 
 const stock = (look) => [look, ...Object.values(look.sections || {})].filter((l) => typeof l === 'object').flatMap((l) => [...(l.stickers || []), ...(l.lone || []), ...(l.big || [])]); // all the stickers of a story
-// What is left empty at the foot of a page: its stickers stand there.
+const who = (n) => /^(headdy|sonic|ristar|knuckles|ecco(?!-friend))/.exec(n)?.[0] || n; // the same hero drawn in another way is still the same hero
+const heroes = (p) => (p?.items || []).map((i) => /\/st-([^/]+)\.png$/.exec(typeof i[1] === 'string' ? i[1] : '')?.[1]).filter(Boolean).map(who);
+// What is left empty at the foot of a page: its stickers stand there, nobody twice on two facing pages.
 function fillUp(p, issue) {
-  const { cut, G } = issue, foot = lookOf(p.look).foot || 0, floor = G.bottom - foot, rest = floor - p.end, list = [...new Set([...p.fill, ...(p.q ? stock(p.q.look) : [])])].filter((n) => cut['st-' + n] && !issue.placed.has(n));
+  const { cut, G, pages } = issue, k = pages.indexOf(p), here = new Set([...heroes(p), ...heroes(pages[k % 2 ? k + 1 : k - 1])]);
+  const foot = lookOf(p.look).foot || 0, floor = G.bottom - foot, rest = floor - p.end, list = [...new Set([...p.fill, ...(p.q ? stock(p.q.look) : [])])].filter((n) => cut['st-' + n] && !issue.placed.has(n) && !here.has(who(n)));
   if (rest < 34 || !list.length) return;
   const base = floor + Math.min(9, foot >> 1), room = base - p.end - 6;
-  let sum = 0; const row = [], big = room > 125 && p.big?.find((n) => cut['st-' + n]?.[1] <= room && !issue.placed.has(n));
-  if (big) { row.push([big, ...cut['st-' + big]]); sum = row[0][1]; }
-  for (const n of list) { const [w, h] = cut['st-' + n]; if (h <= room && sum + w + 14 <= G.inner && row.length < (room > 90 ? 3 : 4) && n !== big) { if (big && row.length % 2) row.push([n, w, h]); else if (big) row.unshift([n, w, h]); else row.push([n, w, h]); sum += w; } }
+  let sum = 0; const row = [], big = room > 125 && p.big?.find((n) => cut['st-' + n]?.[1] <= room && !issue.placed.has(n) && !here.has(who(n)));
+  if (big) { row.push([big, ...cut['st-' + big]]); sum = row[0][1]; here.add(who(big)); }
+  for (const n of list) { const [w, h] = cut['st-' + n]; if (h <= room && sum + w + 14 <= G.inner && row.length < (room > 90 ? 3 : 4) && !here.has(who(n))) { here.add(who(n)); if (big && row.length % 2) row.push([n, w, h]); else if (big) row.unshift([n, w, h]); else row.push([n, w, h]); sum += w; } }
   for (const [n] of row) issue.placed.add(n);
   let x = G.pad + (G.inner - sum) / (row.length + 1);
   for (const [n, w, h] of row) { p.items.push(['st', issue.art('st-' + n), Math.round(x), base - h, w, h]); x += w + (G.inner - sum) / (row.length + 1); }

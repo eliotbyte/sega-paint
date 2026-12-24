@@ -4,7 +4,7 @@ import { capOf, widthOf, print, shade, gradient, darker, tint, dimPixels } from 
 import { SONGS } from 'engine/songs.js';
 import { MAIN, timeW, coverOf } from './layout.js';
 import { paintTop } from './tops.js';
-import { PAPER, INK, GREY, BLACK, WHITE, GOLD, paper, inkOf, lookOf, paintHead, snowOn, dice, R, stamp, FLAKE } from './looks.js';
+import { PAPER, INK, GREY, BLACK, WHITE, GOLD, paper, inkOf, lookOf, paintHead, snowOn, dice, R } from './looks.js';
 
 const KEEP = 48, printed = new Map(), images = new Map(); // page number -> canvas, the one used last at the end; address -> image, drawn once it is there
 export const forget = (i) => { if (i === undefined) { printed.clear(); waits.clear(); } else printed.delete(i); };
@@ -32,6 +32,7 @@ export async function warm(issue, from) {
   for (let k = 0; k < n; k++) {
     const p = issue.pages[(from + k) % n];
     if (p.full) urls.add(p.full);
+    if (p.back) urls.add(issue.art('back'));
     if (lookOf(p.look).scene) urls.add(sceneOf(p.look));
     for (const it of p.items) if (it[0] === 'pic' || it[0] === 'st' || it[0] === 'boxed') urls.add(it[1]);
   }
@@ -129,26 +130,12 @@ function paintCover(g, issue) {
     if (l.plain) print(g, f, t, x, y, l.color ? md(...l.color) : INK); else outlined(g, f, t, x, y, l.color ? md(...l.color) : WHITE);
   });
 }
-function paintBack(g, issue) { // the last page: wrapping paper, a bar code
-  const { G, lang, set } = issue, r = dice(31);
-  R(g, 0, 0, G.pw, G.ph, md(6, 1, 1));
-  for (let y = 6, k = 0; y < G.ph; y += 22, k++) for (let x = (k % 2) * 16 - 6; x < G.pw; x += 32) stamp(g, FLAKE.flatMap((q) => { const l = [...q].map((c) => c + c).join(''); return [l, l]; }), x, y, md(7, 3, 3));
-  R(g, 128, 0, 44, G.ph, md(7, 6, 1)); R(g, 126, 0, 2, G.ph, md(5, 4, 0)); R(g, 172, 0, 2, G.ph, md(5, 4, 0)); R(g, 0, 128, G.pw, 44, md(7, 6, 1)); R(g, 0, 126, G.pw, 2, md(5, 4, 0)); R(g, 0, 172, G.pw, 2, md(5, 4, 0));
-  const lit = md(7, 7, 3), gold = md(7, 6, 1), deep = md(5, 4, 0), dim = md(7, 5, 0); // the bow: two tails, two loops, a knot
-  for (const s of [-1, 1]) {
-    for (let k = 0; k < 62; k++) { const cx = 150 + s * Math.round(k * 0.62 + 3 * Math.sin(k / 9)), n = 8 + (k >> 3), cut = k > 50 ? (k - 50) : 0; for (let i = -n - 1; i <= n + 1; i++) { if (cut && Math.abs(i) < cut) continue; R(g, cx + i, 152 + k, 1, 1, Math.abs(i) > n || (cut && Math.abs(i) < cut + 2) ? deep : i * s < -n / 2 ? dim : gold); } }
-    const a = -0.42 * s, ca = Math.cos(a), sa = Math.sin(a), ox = 150 + s * 36, oy = 136;
-    for (let y = -34; y <= 34; y++) for (let x = -44; x <= 44; x++) {
-      const u = (x * ca + y * sa) / 38, v = (-x * sa + y * ca) / (12 + 9 * (0.5 + s * (x * ca + y * sa) / 76)), q = u * u + v * v; if (q > 1) continue; // a loop, wider away from the knot
-      const hole = ((u - s * 0.12) / 0.62) ** 2 + (v / 0.5) ** 2;
-      R(g, ox + x, oy + y, 1, 1, q > 0.9 ? deep : hole < 0.85 ? md(4, 3, 0) : hole < 1.05 ? deep : v < -0.45 ? lit : v > 0.6 ? dim : gold);
-    }
-  }
-  for (let j = 0; j < 28; j++) { const n = 13 - (Math.abs(j - 14) >> 2); R(g, 150 - n, 136 + j, 2 * n, 1, j === 0 || j === 27 ? deep : j < 7 ? lit : j > 21 ? dim : gold); R(g, 150 - n - 1, 136 + j, 1, 1, deep); R(g, 150 + n, 136 + j, 1, 1, deep); }
-  const x = 86, y = 270, w = 128, h = 58;
-  R(g, x + 3, y + 3, w, h, md(3, 0, 0)); R(g, x, y, w, h, PAPER); R(g, x + 3, y + 3, w - 6, h - 6, md(6, 1, 1)); R(g, x + 4, y + 4, w - 8, h - 8, PAPER);
-  let bx = x + 12; while (bx < x + w - 14) { const n = 1 + r(3); R(g, bx, y + 11, n, 26, BLACK); bx += n + 1 + r(3); }
-  const no = `4 1996 1225 ${set.no}`; print(g, 'body', no, x + ((w - widthOf('body', no)) >> 1), y + 48, INK);
+function paintBack(g, issue) { // the last page: a present, and on its tag the price and a bar code
+  const { G, set } = issue, r = dice(31), im = picture(issue.art('back')), mid = (f, l, y) => print(g, f, l, 150 - (widthOf(f, l) >> 1), y, INK);
+  R(g, 0, 0, G.pw, G.ph, md(5, 1, 1)); if (!im) return;
+  g.drawImage(im, 0, 0); mid('h2', set.words.price, 264);
+  for (let x = 98; x < 200;) { const n = 1 + r(3); R(g, x, 274, n, 28, BLACK); x += n + 1 + r(3); }
+  mid('body', `4 1996 1225 ${set.no}`, 317);
 }
 
 // ---------- players ----------

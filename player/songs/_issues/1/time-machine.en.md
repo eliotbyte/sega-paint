@@ -18,5 +18,5 @@ Sega kept a neat trick up its sleeve by giving away a disc called Christmas NiGH
 The people who made it had to listen to Jingle Bells in the office at the height of summer, when it was far too hot for reindeer. As a secret extra on the disc, Sonic runs around on foot until an inflatable Robotnik waits for him at the end.
 ## Meanwhile, under the tree | s3d-diamond-dust-zone-act-1
 ![The Sega Online greeting card, 1996](../_issues/1/pic/xmas.png)
-The old Mega Drive was eight years old that Christmas, and in November it received one last Sonic game. Inside it waits a snowy level packed with snowmen, one of them politely hiding a little bird inside.
+The old Mega Drive was eight years old that Christmas, and in November it received one last Sonic game. Inside it waits a snowy level, just in time for the holidays.
 [Not in the papers yet] Over in Scotland, a five-month-old lamb named Dolly is quietly eating hay. Nobody has been told yet that she is a copy. The newspapers will find out in February.

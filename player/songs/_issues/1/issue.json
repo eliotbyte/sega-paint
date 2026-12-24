@@ -62,7 +62,12 @@
  },
  "contents": {
   "paper": "snow",
-  "paper2": "gift"
+  "paper2": "gift",
+  "stickers": [
+   "mug",
+   "mandarin",
+   "cane"
+  ]
  },
  "flow": [
   {
@@ -78,9 +83,6 @@
    "person": "jun-senoue"
   },
   {
-   "page": "winter"
-  },
-  {
    "game": "rs"
   },
   {
@@ -90,16 +92,7 @@
    "game": "cz"
   },
   {
-   "page": "cocoa"
-  },
-  {
-   "page": "quiz"
-  },
-  {
    "game": "bm"
-  },
-  {
-   "page": "hands"
   },
   {
    "game": "skitchin"
@@ -114,7 +107,7 @@
    "poster": "poster-dh-2"
   },
   {
-   "page": "answers"
+   "page": "next"
   },
   {
    "back": 1,
@@ -198,16 +191,6 @@
     "eggman"
    ]
   },
-  "winter": {
-   "paper": "tape",
-   "head": "card",
-   "accent": "#1c4a8c",
-   "stickers": [
-    "cassette",
-    "flake",
-    "mandarin"
-   ]
-  },
   "rs": {
    "paper": "stars",
    "head": "stars",
@@ -289,26 +272,6 @@
    },
    "big": []
   },
-  "cocoa": {
-   "paper": "kitchen",
-   "head": "card",
-   "accent": "#8c3410",
-   "stickers": [
-    "mug",
-    "mandarin",
-    "cane"
-   ]
-  },
-  "quiz": {
-   "paper": "gift",
-   "head": "ribbon",
-   "accent": "#1c6a3c",
-   "stickers": [
-    "gift",
-    "insomnis",
-    "gift-red"
-   ]
-  },
   "bm": {
    "paper": "smog",
    "head": "deco",
@@ -351,15 +314,6 @@
     }
    },
    "short": "Batman & Robin"
-  },
-  "hands": {
-   "paper": "concert",
-   "head": "bubble",
-   "accent": "#2a3a8c",
-   "stickers": [
-    "cassette",
-    "flicky"
-   ]
   },
   "skitchin": {
    "paper": "street",
@@ -451,7 +405,7 @@
     "headdy-art"
    ]
   },
-  "answers": {
+  "next": {
    "paper": "snow",
    "head": "snow",
    "accent": "#b01828",

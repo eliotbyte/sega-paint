@@ -7,7 +7,7 @@
 ## Do Not Press Start | bm-main-title
 Most title screens want thirty seconds. Main Title takes nine minutes, rising out of a hum, finding a beat, tossing it aside and finding a better one. Leave the game alone and you get a techno record for nothing.
 The people who first copied it for an archive stopped after two minutes. Who expects seven spare minutes behind a logo? A Danish composer, apparently, had nowhere to rush off to.
-[On the box] The Adventures of Batman & Robin, SEGA, 1995, run and gun. You keep moving, keep throwing, and hope your credits outlast the screen.
+[All the rules] You keep moving, keep throwing, and hope your credits outlast the screen.
 ## Gotham's Worst Birthday | bm-gotham-by-night
 ![Gotham](bm-gotham-by-night.png)
 Mr. Freeze wants to ice Gotham, and for a bit of peace he lets three other madmen out first. It is a bold plan for a quiet night. The Joker takes it as a birthday present and fills the streets with boxes for Batman, while Robin deals with the clowns.
@@ -51,4 +51,7 @@ Mr. Freeze fights without leaving his invention, fitting for a man who freed thr
 ## Too Long to Say Goodbye | bm-ending bm-continue
 ![](bm-ending.png)
 You will probably know the Continue screen far better than the finale. Stay anyway, because Ending lasts nine and a half minutes, outlasting even the title screen. The Dane did not like saying goodbye.
-His name was Jesper Kyd, who later scored Hitman and Assassin's Creed. In the summer of 1995, a magazine called this music monotonous. You can say that of the sea, too.
+His name was Jesper Kyd. At fourteen he owned a Commodore 64 and had zero interest in going to bed. He and his friends put together demos, tiny films built out of pure code whose main job was to make other boys gasp, and eventually they all moved to America together.
+![Jesper Kyd](kyd.png)
+For Batman he had six voices to work with. By the time Hitman 2 came around, he was handed an orchestra and a choir in Budapest numbering a hundred and ten people. He adjusted fairly well, and Assassin's Creed followed.
+In the summer of 1995, a magazine called this music monotonous. You can say that of the sea, too.
