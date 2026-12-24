@@ -1,22 +1,49 @@
 // The pages of an issue (layout.js) as pictures, and the players printed on them.
 import { newCanvas, md } from 'engine/pixel.js';
-import { capOf, widthOf, print, shade, gradient, darker, tint } from 'engine/press.js';
+import { capOf, widthOf, print, shade, gradient, darker, tint, dimPixels } from 'engine/press.js';
+import { SONGS } from 'engine/songs.js';
 import { MAIN, timeW, coverOf } from './layout.js';
-import { paintTop, topHeight } from './tops.js';
+import { paintTop } from './tops.js';
 import { PAPER, INK, GREY, BLACK, WHITE, GOLD, paper, inkOf, lookOf, paintHead, snowOn, dice, R, stamp, FLAKE } from './looks.js';
 
-const FOLD = md(5, 5, 4), printed = new Map(), images = new Map(); // page number -> canvas; address -> image, drawn once it is there
-export const forget = (i) => { if (i === undefined) printed.clear(); else printed.delete(i); };
+const KEEP = 48, printed = new Map(), images = new Map(); // page number -> canvas, the one used last at the end; address -> image, drawn once it is there
+export const forget = (i) => { if (i === undefined) { printed.clear(); waits.clear(); } else printed.delete(i); };
 export const isPrinted = (i) => printed.has(i);
 export function picture(url) {
   let im = images.get(url);
-  if (!im) { im = new Image(); im.onload = () => forget(); im.src = url; images.set(url, im); }
-  return im.complete && im.naturalWidth ? im : null;
+  if (!im) {
+    im = new Image(); images.set(url, im); im.ready = 0;
+    im.there = new Promise((done) => { im.onload = () => done(1); im.onerror = () => done(2); im.src = url; }).then((r) => { im.ready = r; arrived(url); });
+  }
+  if (!im.ready && asking !== null) { let s = waits.get(asking); if (!s) waits.set(asking, s = new Set()); s.add(url); }
+  return im.ready === 1 ? im : null;
+}
+// A page printed without all of its pictures is printed again when the last of them has come, not at every one.
+const waits = new Map(); // page number -> the addresses it waits for
+let asking = null; // the page being printed
+function arrived(url) {
+  for (const [i, s] of waits) if (s.delete(url) && !s.size) { waits.delete(i); printed.delete(i); }
+  window.dispatchEvent(new Event('focus')); // the screen may be resting
+}
+// The pictures of an issue fetched ahead, a few at a time, beginning at the open page.
+let warming = 0;
+export async function warm(issue, from) {
+  const mine = ++warming, urls = new Set(), n = issue.pages.length;
+  for (let k = 0; k < n; k++) {
+    const p = issue.pages[(from + k) % n];
+    if (p.full) urls.add(p.full);
+    if (lookOf(p.look).scene) urls.add(sceneOf(p.look));
+    for (const it of p.items) if (it[0] === 'pic' || it[0] === 'st' || it[0] === 'boxed') urls.add(it[1]);
+  }
+  const list = [...urls].filter((u) => u && !images.has(u)), one = async () => { while (list.length && mine === warming) { const u = list.shift(); picture(u); await images.get(u).there; } };
+  await Promise.all([one(), one(), one(), one()]);
 }
 export function paintPage(issue, i, two) {
   const { G } = issue, p = issue.pages[i];
   let cv = printed.get(i);
+  if (cv) { printed.delete(i); printed.set(i, cv); }
   if (cv || !p) return cv || null;
+  asking = i; waits.delete(i);
   cv = newCanvas(G.pw, G.ph);
   const g = cv.getContext('2d', { willReadFrequently: true });
   g.imageSmoothingEnabled = false;
@@ -26,24 +53,31 @@ export function paintPage(issue, i, two) {
   else {
     const left = i % 2 === 1, accent = p.q?.accent || MAIN;
     paper(g, p.look, G.pw, G.ph, i * 7 + issue.set.no, left);
+    if (lookOf(p.look).scene && !p.flat) scene(g, p.look, i, G);
     if (!p.opens && !p.bare) paintTop(g, p.look, G.pw, p.q?.look.short || p.name || '', String(i + 1), !two || !left, accent, i, lookOf(p.look).dark);
     for (const it of p.items) paintItem(g, it, p, issue);
-    for (const d of p.doors || []) paintDoor(g, d, issue);
-    for (const s of p.sheet || []) { const im = picture(issue.art('st-' + s.n)); if (im) g.drawImage(im, s.x, s.y); }
     for (const s of p.songs) playerFace(g, s, s.x, s.y, accent, null, false);
   }
-  for (const s of issue.stuck || []) if (s.p === p.key) { const im = picture(issue.art('st-' + s.n)); if (im) g.drawImage(im, s.x - (im.naturalWidth >> 1), s.y - (im.naturalHeight >> 1)); }
-  if (two && !p.cover) { // the fold: the strip at the top gets its own dark, or it would be lighter than the strip
-    const spine = i % 2 ? G.pw : 0, dark = p.full || p.back || lookOf(p.look).dark ? BLACK : FOLD, st = stripOf(p);
-    for (let d = 0; d < 8; d++) { const x = spine ? G.pw - 1 - d : d, k = 9 - d * 1.1; if (st.h) shade(g, x, 0, 1, st.h, st.dark, k); shade(g, x, st.h, 1, G.ph - st.h, dark, k); }
+  asking = null;
+  if (two && !p.cover) { // the light goes out towards the fold, over pictures as over paper
+    const x0 = i % 2 ? G.pw - 40 : 0, im = g.getImageData(x0, 0, 40, G.ph), fall = new Uint8Array(40).map((_, d) => Math.round(16 - 8.5 * Math.exp(-d / 4.5) - 5 * Math.exp(-d / 15)));
+    dimPixels(new Uint32Array(im.data.buffer), 40, 0, 0, 40, G.ph, i % 2 ? (x) => fall[39 - x] : (x) => fall[x]);
+    g.putImageData(im, x0, 0);
   }
   printed.set(i, cv);
-  if (printed.size > 14) printed.delete(printed.keys().next().value);
+  if (printed.size > KEEP) printed.delete(printed.keys().next().value);
   return cv;
 }
-// The coloured strip at the top of a page: how high it is, and its colour in the fold.
-export const stripOf = (p) => (p.full || p.back || p.bare || p.cover ? { h: 0, dark: BLACK } : p.opens ? { h: p.items.find((it) => it[0] === 'band')?.[4] || 0, dark: darker(p.q?.accent || MAIN, 0.3) } : { h: topHeight(p.look), dark: BLACK });
-export const foldOf = (p) => (p.full || p.back || lookOf(p.look).dark ? BLACK : FOLD);
+// The scene along the foot: a picture and its mirror image by turns, running on from page to page.
+const sceneOf = (look) => `${SONGS}_issues/scenes/${lookOf(look).scene}.png`;
+function scene(g, look, i, G) {
+  const im = picture(sceneOf(look));
+  if (!im) return;
+  const w = im.naturalWidth, h = im.naturalHeight, from = (((i + 1) >> 1) * 2 + (i % 2 ? 0 : 1)) * G.pw;
+  for (let k = Math.floor(from / w); k * w < from + G.pw; k++) {
+    if (k % 2) { g.save(); g.translate((k + 1) * w - from, 0); g.scale(-1, 1); g.drawImage(im, 0, G.ph - h); g.restore(); } else g.drawImage(im, k * w - from, G.ph - h);
+  }
+}
 
 function paintItem(g, it, p, issue) {
   const [k, a, b, c, d, e, f] = it, look = lookOf(p.look), accent = p.q?.accent || MAIN;
@@ -95,25 +129,7 @@ function paintCover(g, issue) {
     if (l.plain) print(g, f, t, x, y, l.color ? md(...l.color) : INK); else outlined(g, f, t, x, y, l.color ? md(...l.color) : WHITE);
   });
 }
-const DOORS = [md(6, 1, 1), md(1, 4, 2), md(1, 2, 5), md(7, 5, 0), md(4, 1, 4), md(0, 4, 5)];
-function paintDoor(g, { no, x, y, w, h, st }, issue) {
-  const c = DOORS[(no * 5) % 6];
-  R(g, x - 1, y - 1, w + 2, h + 2, BLACK);
-  if (issue.open?.has(no)) { // a lit room behind it, the door at its left
-    gradient(g, x, y, w, h, [md(7, 6, 3), md(7, 5, 2)]); R(g, x, y + h - 6, w, 6, md(5, 3, 1));
-    const im = picture(issue.art('st-' + st));
-    if (im) { const iw = im.naturalWidth, ih = im.naturalHeight, sw = Math.min(iw, w - 8), sh = Math.min(ih, h - 3); g.drawImage(im, (iw - sw) >> 1, 0, sw, sh, x + 6 + ((w - 6 - sw) >> 1), y + h - 1 - sh, sw, sh); }
-    for (let i = 0; i < 6; i++) R(g, x + i, y + (i >> 1), 1, h - i, darker(c, i ? 0.7 : 0.4));
-    return;
-  }
-  R(g, x, y, w, h, c); R(g, x, y, w, 2, darker(c, 1.3)); R(g, x, y, 2, h, darker(c, 1.3)); R(g, x, y + h - 2, w, 2, darker(c, 0.6)); R(g, x + w - 2, y, 2, h, darker(c, 0.6));
-  for (const i of [0, 1]) { const px = x + 7 + i * 26; R(g, px, y + 6, 22, h - 13, darker(c, 0.7)); R(g, px + 1, y + 7, 21, h - 14, darker(c, 0.9)); }
-  const n = String(no); outlined(g, 'h2', n, x + ((w - widthOf('h2', n)) >> 1), y + 31, WHITE);
-  R(g, x + w - 7, y + 24, 4, 4, BLACK); R(g, x + w - 7, y + 24, 3, 3, GOLD);
-  if (no % 3 === 0) { R(g, x + 25, y + 38, 12, 4, md(1, 4, 1)); R(g, x + 28, y + 37, 6, 6, md(2, 5, 2)); R(g, x + 30, y + 39, 2, 2, md(7, 1, 1)); } // a little wreath
-  if (no % 2) snowOn(g, x, y, w, dice(no));
-}
-function paintBack(g, issue) { // the last page: wrapping paper, a label, a bar code
+function paintBack(g, issue) { // the last page: wrapping paper, a bar code
   const { G, lang, set } = issue, r = dice(31);
   R(g, 0, 0, G.pw, G.ph, md(6, 1, 1));
   for (let y = 6, k = 0; y < G.ph; y += 22, k++) for (let x = (k % 2) * 16 - 6; x < G.pw; x += 32) stamp(g, FLAKE.flatMap((q) => { const l = [...q].map((c) => c + c).join(''); return [l, l]; }), x, y, md(7, 3, 3));
@@ -129,11 +145,10 @@ function paintBack(g, issue) { // the last page: wrapping paper, a label, a bar 
     }
   }
   for (let j = 0; j < 28; j++) { const n = 13 - (Math.abs(j - 14) >> 2); R(g, 150 - n, 136 + j, 2 * n, 1, j === 0 || j === 27 ? deep : j < 7 ? lit : j > 21 ? dim : gold); R(g, 150 - n - 1, 136 + j, 1, 1, deep); R(g, 150 + n, 136 + j, 1, 1, deep); }
-  const lines = set.words.backText, x = 40, y = 246, w = 220, h = 106;
+  const x = 86, y = 270, w = 128, h = 58;
   R(g, x + 3, y + 3, w, h, md(3, 0, 0)); R(g, x, y, w, h, PAPER); R(g, x + 3, y + 3, w - 6, h - 6, md(6, 1, 1)); R(g, x + 4, y + 4, w - 8, h - 8, PAPER);
-  lines.forEach((l, k) => print(g, 'body', l, x + ((w - widthOf('body', l)) >> 1), y + 20 + k * 14, INK));
-  let bx = x + 58; while (bx < x + w - 58) { const n = 1 + r(3); R(g, bx, y + 60, n, 26, BLACK); bx += n + 1 + r(3); }
-  const no = `4 1996 1225 ${set.no}`; print(g, 'body', no, x + ((w - widthOf('body', no)) >> 1), y + 97, INK);
+  let bx = x + 12; while (bx < x + w - 14) { const n = 1 + r(3); R(g, bx, y + 11, n, 26, BLACK); bx += n + 1 + r(3); }
+  const no = `4 1996 1225 ${set.no}`; print(g, 'body', no, x + ((w - widthOf('body', no)) >> 1), y + 48, INK);
 }
 
 // ---------- players ----------

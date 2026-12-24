@@ -4,14 +4,14 @@
 import { md } from 'engine/pixel.js';
 import { widthOf, breaker, linesOf, snapCss, loadPress } from 'engine/press.js';
 import { SONGS } from 'engine/songs.js';
-import { loadArticle, loadPerson, loadRubric } from './article.js';
+import { ask, loadArticle, loadPerson, loadRubric } from './article.js';
 import { WORDS } from './words.js';
-import { INK, GREY, BLACK, WHITE, HEADS, headHeight, lookOf, dice } from './looks.js';
+import { INK, GREY, BLACK, WHITE, HEADS, headHeight, lookOf } from './looks.js';
 
 export const PAGE = { pw: 300, ph: 400, pad: 18, gap: 12, inner: 264, cols: 2, cw: 126, top: 24, bottom: 390 };
 export const MAIN = md(1, 2, 5); // the contents' own colour: a story has its game's
 export const LH = 12, PW = 124, PH = 86, MW = 150, MH = 104; // a line of text, a small picture and a middle one
-const json = (url, none = {}) => fetch(url).then((r) => (r.ok ? r.json() : none)).catch(() => none);
+const json = (url, none = {}) => ask(url).then((r) => (r.ok ? r.json() : none)).catch(() => none);
 export const slugOf = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f'’]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
 
 let sizes = {}, names = {}; // which pictures there are in the middle size; the songs' names in Russian
@@ -57,6 +57,8 @@ export function layout(set) {
   const { lang, stories, flow, own, base, cut } = set, G = PAGE, w = WORDS[lang], pages = [], pageOf = new Map(), startOf = new Map(), at = new Map(); // section -> page, story -> page, song -> page
   const page = (o = {}) => { const p = { items: [], songs: [], links: [], heads: [], look: 'cream', ...o }; pages.push(p); return p; };
   const issue = { G, lang, set, stories, pages, pageOf, startOf, at, art: (name) => `${base}art/${name}.png`, cut };
+  issue.stand = new Set();
+  issue.placed = new Set(stories.flatMap((q) => q.art.sections.flatMap((s) => s.items.filter((i) => i.kind === 'stick').map((i) => i.name)))); // a sticker stands in the issue once; those the texts ask for have their places
   const front = page({ cover: true, name: w.no(set.no) });
   if (own.cover) { // its lines lead to their stories, its tune plays
     for (const l of own.cover.lines) if (l.to) { const ls = l.text[lang] || l.text.en, f = l.face || 'bold', lw = Math.max(...ls.map((t) => widthOf(f, t))), up = f === 'h1' ? 22 : f === 'h2' ? 15 : 10; const [story, sec] = l.to.split('/'); front.links.push({ to: { story, sec }, x: l.align === 'right' ? l.x - lw : l.align === 'mid' ? l.x - (lw >> 1) : l.x, y: l.y - up, w: lw, h: up + (ls.length - 1) * (l.step || 12) + 3 }); }
@@ -68,11 +70,10 @@ export function layout(set) {
     if (q) story(q, issue, page);
     else if (f.contents) contents(issue, page);
     else if (f.poster) page({ full: issue.art(f.poster), name: w.poster });
-    else if (f.doors) doors(issue, page, f);
-    else if (f.sheet) sheet(issue, page, f);
-    else if (f.back) { if (pages.length % 2 === 0) page({ look: 'gift', name: '', bare: true, blank: true, stickers: f.fill }); page({ back: true, bare: true, name: '' }); } // the last page is a left one
+    else if (f.back) { if (pages.length % 2 === 0) page({ full: issue.art(f.fill), name: '' }); page({ back: true, bare: true, name: '' }); } // the last page is a left one
   }
-  for (const p of pages) if (p.fill) fillUp(p, issue);
+  issue.placed = issue.stand; // one that found no room beside its text may stand below
+  pages.filter((p) => p.fill).sort((a, b) => a.end - b.end).forEach((p) => fillUp(p, issue)); // the emptiest page chooses first
   issue.order = stories.filter((q) => q.prefix).flatMap((q) => songsOf(q));
   return issue;
 }
@@ -84,9 +85,9 @@ function contents(issue, page) {
   let p = page({ name: w.issue, look: look.paper || 'cream', opens: true, contents: true }), y = 0;
   const head = (t) => { p.items.push(['band', 0, 0, G.pw, 40, MAIN], ['t', 'h1', t, (G.pw - widthOf('h1', t)) / 2 + 2 | 0, 31, BLACK], ['t', 'h1', t, (G.pw - widthOf('h1', t)) / 2 | 0, 29, WHITE]); p.band = 40; y = 47; };
   head(w.issue);
-  const row = Math.min(54, Math.floor((G.bottom - 47) / Math.max(1, games.length)));
+  const floor = G.bottom - (lookOf(look.paper).foot || 0) + 6, row = Math.max(38, Math.min(54, Math.floor((floor - 47) / Math.max(1, games.length))));
   for (const q of games) {
-    if (y + 40 > G.bottom) { p = page({ name: w.issue, look: look.paper || 'cream', contents: true }); y = G.top; }
+    if (y + 40 > floor) { p = page({ name: w.issue, look: look.paper || 'cream', contents: true }); y = G.top; }
     const box = 'thumb-' + q.prefix, x = G.pad + 46, room = G.inner - 46 - 30, title = linesOf('body', q.art.title, () => room, true).slice(0, 2);
     p.links.push({ q, x: G.pad - 4, y: y - 1, w: G.inner + 8, h: row - 1 });
     if (cut[box] && row > 46) p.items.push(['pic', art(box), G.pad + 2, y + 1, 33, 46]); else p.items.push(['pic', coverOf(q.art), G.pad + 2, y + 2, 42, 29]);
@@ -98,60 +99,27 @@ function contents(issue, page) {
   if (!rest.length) return;
   p = page({ name: w.more, look: look.paper2 || look.paper || 'cream', opens: true, contents: true }); head(w.more);
   const list = [...rest];
-  for (const e of issue.set.flow) if (e.doors) list.push({ doors: true, name: w.doors, art: { title: w.doorsSub } }); else if (e.sheet) list.push({ sheet: true, name: w.sheet, art: { title: w.sheetSub } });
   for (const q of list) {
     const l = linesOf('body', q.rubric || q.person ? q.art.title : q.art.title, () => 1e4, true);
     l[0] = cutTo('body', l[0], G.inner - 36);
-    if (y + 24 > G.bottom - 80) break;
-    const to = q.doors || q.sheet ? { special: q.doors ? 'doors' : 'sheet' } : { q };
-    p.links.push({ ...to, x: G.pad - 4, y: y - 1, w: G.inner + 8, h: 24 });
-    p.items.push(['t', 'bold', q.name, G.pad, y + 10, 'ink'], ...l.map((t) => ['t', 'body', t, G.pad, y + 21, 'grey']), ['no', to.special || q, G.pad + G.inner, y + 17]);
+    if (y + 24 > G.bottom - (lookOf(p.look).foot || 0)) break;
+    p.links.push({ q, x: G.pad - 4, y: y - 1, w: G.inner + 8, h: 24 });
+    p.items.push(['t', 'bold', q.name, G.pad, y + 10, 'ink'], ...l.map((t) => ['t', 'body', t, G.pad, y + 21, 'grey']), ['no', q, G.pad + G.inner, y + 17]);
     y += 25;
   }
-  const help = linesOf('body', w.help, () => G.inner - 14), h = 20 + help.length * LH + 5;
-  y = Math.max(y + 2, G.bottom - h - (lookOf(p.look).foot || 0) - 4);
-  p.items.push(['box', G.pad, y, G.inner, h, MAIN], ['t', 'bold', w.how, G.pad + 7, y + 13, MAIN], ...help.map((l, k) => ['t', 'body', l, G.pad + 7, y + 25 + k * LH, INK]));
 }
 const cutTo = (f, t, max) => { if (widthOf(f, t) <= max) return t; while (t && widthOf(f, t + '…') > max) t = t.slice(0, -1); return t.trimEnd() + '…'; };
 
-// ---------- pages one plays with ----------
-function doors(issue, page, f) { // twenty-four doors, 4 x 6, a tune behind each: [[song, sticker], ...]
-  const { G, startOf, pages, lang } = issue, w = WORDS[lang], p = page({ name: w.doors, look: f.paper || 'night', opens: true, special: 'doors' });
-  startOf.set('doors', pages.length - 1);
-  titled(p, G, w.doors, w.doorsSub, 'h2');
-  const r = dice(24), left = f.doors.map((d, k) => k), mix = [];
-  while (left.length) mix.push(left.splice(r(left.length), 1)[0]);
-  p.doors = mix.map((k, i) => ({ no: k + 1, song: f.doors[k][0], st: f.doors[k][1], x: G.pad + 1 + (i % 4) * 66, y: 64 + (i / 4 | 0) * 54, w: 62, h: 50 }));
-}
-function sheet(issue, page, f) { // stickers to take
-  const { G, startOf, pages, lang, cut } = issue, w = WORDS[lang], p = page({ name: w.sheet, look: f.paper || 'cream', opens: true, special: 'sheet' });
-  startOf.set('sheet', pages.length - 1);
-  titled(p, G, w.sheet, w.sheetSub, 'h2');
-  p.sheet = [];
-  let x = 12, y = 66, row = [];
-  const flush = () => { const h = Math.max(...row.map((s) => s.h)), gap = (G.pw - 24 - row.reduce((n, s) => n + s.w, 0)) / Math.max(1, row.length); row.forEach((s) => { s.x += Math.round(gap * (s.k + 0.5)); s.y = y + ((h - s.h) >> 1); p.sheet.push(s); }); y += h + 5; row = []; x = 12; };
-  for (const n of f.sheet) {
-    const [sw, sh] = cut['st-' + n] || [0, 0];
-    if (!sw) continue;
-    if (x + sw > G.pw - 12 && row.length) flush();
-    if (y + sh > G.ph - 8) continue;
-    row.push({ n, w: sw, h: sh, x, k: row.length }); x += sw;
-  }
-  if (row.length && y + Math.max(...row.map((s) => s.h)) <= G.ph - 4) flush();
-}
-function titled(p, G, title, sub, face) {
-  p.items.push(['t', face, title, (G.pw - widthOf(face, title)) >> 1, 32, 'acc']);
-  linesOf('body', sub, () => G.inner, true).forEach((l, k) => p.items.push(['t', 'body', l, (G.pw - widthOf('body', l)) >> 1, 45 + k * 11, 'grey']));
-}
-
+const stock = (look) => [look, ...Object.values(look.sections || {})].filter((l) => typeof l === 'object').flatMap((l) => [...(l.stickers || []), ...(l.lone || []), ...(l.big || [])]); // all the stickers of a story
 // What is left empty at the foot of a page: its stickers stand there.
 function fillUp(p, issue) {
-  const { cut, G } = issue, foot = lookOf(p.look).foot || 0, floor = G.bottom - foot, rest = floor - p.end, list = p.fill.filter((n) => cut['st-' + n]);
+  const { cut, G } = issue, foot = lookOf(p.look).foot || 0, floor = G.bottom - foot, rest = floor - p.end, list = [...new Set([...p.fill, ...(p.q ? stock(p.q.look) : [])])].filter((n) => cut['st-' + n] && !issue.placed.has(n));
   if (rest < 34 || !list.length) return;
   const base = floor + Math.min(9, foot >> 1), room = base - p.end - 6;
-  let sum = 0; const row = [], big = room > 125 && p.big?.find((n) => cut['st-' + n]?.[1] <= room);
+  let sum = 0; const row = [], big = room > 125 && p.big?.find((n) => cut['st-' + n]?.[1] <= room && !issue.placed.has(n));
   if (big) { row.push([big, ...cut['st-' + big]]); sum = row[0][1]; }
   for (const n of list) { const [w, h] = cut['st-' + n]; if (h <= room && sum + w + 14 <= G.inner && row.length < (room > 90 ? 3 : 4) && n !== big) { if (big && row.length % 2) row.push([n, w, h]); else if (big) row.unshift([n, w, h]); else row.push([n, w, h]); sum += w; } }
+  for (const [n] of row) issue.placed.add(n);
   let x = G.pad + (G.inner - sum) / (row.length + 1);
   for (const [n, w, h] of row) { p.items.push(['st', issue.art('st-' + n), Math.round(x), base - h, w, h]); x += w + (G.inner - sum) / (row.length + 1); }
 }
@@ -205,6 +173,7 @@ function story(q, issue, page) {
     tight[k] = lv; const r = again();
     if (sizeOf() < size) { runs = r; size = sizeOf(); } else { delete tight[k]; runs = again(); }
   }
+  for (const p of pages.slice(n0)) for (const i of p.items) { const n = i[0] === 'st' && /\/st-([^/]+)\.png$/.exec(i[1])?.[1]; if (n) { issue.placed.add(n); issue.stand.add(n); } }
 }
 function tell(q, issue, page, tight) {
   const { lang, cut, pages, pageOf, startOf, at: songAt } = issue, G = { ...issue.G }, { art, look } = q, w = WORDS[lang], quiz = !!art.quiz, loose = q.person || q.rubric; // loose: its songs are of any game
@@ -217,10 +186,13 @@ function tell(q, issue, page, tight) {
   if (look.poster && cut[look.poster]) page({ full: issue.art(look.poster), q, name: q.name });
   let p = page({ q, name: q.name, opens: true, look: cur.paper }), y = 0;
   startOf.set(q, pages.length - 1);
+  const first0 = pages.length - 1;
   let floats = [], queue = [], side = false; // what stands beside the text; what waits for its place there; whether the next one stands on the left
   const clear = () => Math.max(y, ...floats.map((f) => f.y1));
   const leave = () => { p.end = clear(); p.fill = turnList(cur.stickers || look.stickers, sheets * 2); p.big = turnList(cur.big || look.big, sheets++); };
-  const newPage = () => { leave(); p = page({ q, name: q.name, look: cur.paper }); y = G.top; floats = []; };
+  let spread = look.spread; // a picture across two pages, put in at the first left page after the story has begun
+  const across = () => { if (spread && pages.length % 2 && pages.length > first0 + 1) { for (const n of spread) page({ full: issue.art(n), q, name: q.name }); spread = null; } };
+  const newPage = () => { leave(); across(); if (p.flat) wear(cur); p = page({ q, name: q.name, look: cur.paper }); y = G.top; floats = []; };
   const beside = (h) => { // from where to where a line may run
     let a = L, b = R;
     for (const f of floats) if (f.y0 < y + h && f.y1 > y) { if (f.left) a = Math.max(a, f.x1 + 9); else b = Math.min(b, f.x0 - 9); }
@@ -292,7 +264,9 @@ function tell(q, issue, page, tight) {
     band(title.length * nl + 12);
     title.forEach((l, k) => { const tx = (G.pw - widthOf(nf, l)) >> 1, ty = 6 + (k + 1) * nl - (nf === 'h1' ? 4 : 3); p.items.push(['t', nf, l, tx + 2, ty + 2, BLACK], ['t', nf, l, tx, ty, WHITE]); });
   };
-  const headline = () => { write('h2', art.title, 17, 'acc', { up: 4 }); y += 2; write('body', art.deck, LH + 1, 'grey'); y += 6; };
+  const headline = () => { // it stays whole: where it would not fit, the page goes without its scene
+    if (y + linesOf('h2', art.title, () => G.inner, true).length * 17 + 2 + linesOf('body', art.deck, () => G.inner - 8, true).length * (LH + 1) > G.bottom) { p.flat = true; G.bottom = issue.G.bottom; }
+    write('h2', art.title, 17, 'acc', { up: 4 }); y += 2; write('body', art.deck, LH + 1, 'grey'); y += 6; };
 
   // ---------- the opening
   if (q.rubric) { // what the page is called on a small tag, the headline across, the standfirst in the middle
@@ -351,10 +325,10 @@ function tell(q, issue, page, tight) {
       const [r] = list, flat = wd > MW + 4 && fits(r, wd), h = tr(r) && !flat ? 30 : 19;
       return { w: wd, h, songs: list, draw: (pg, px, py) => { pg.items.push(['box', px, py, wd, h, q.accent]); note(r, px, py, wd, h, flat ? 'line' : 'one'); } };
     }
-    const full = wd > MW + 60, two = lang === 'ru' && list.some(tr) && !(full && list.every((r) => fits(r, wd - 4))), rh = two ? 24 : 13, cols = full && lang !== 'ru' && list.length > 3 && wd >= 250 ? 2 : 1, rows = Math.ceil(list.length / cols), h = 15 + rows * rh + 3;
+    const full = wd > MW + 60, two = lang === 'ru' && list.some(tr) && !(full && list.every((r) => fits(r, wd - 4))), rh = two ? 24 : 13, cols = full && lang !== 'ru' && list.length > 3 && wd >= 250 ? 2 : 1, rows = Math.ceil(list.length / cols), h = rows * rh + 4;
     return { w: wd, h, songs: list, draw: (pg, px, py) => {
-      pg.items.push(['box', px, py, wd, h, q.accent], ['r', px + 1, py + 1, wd - 2, 13, q.accent], ['t', 'bold', quiz ? w.secret : w.listen, px + 7, py + 11, WHITE]);
-      list.forEach((r, k) => note(r, px + 2 + Math.floor(k / rows) * ((wd - 4) / cols | 0), py + 15 + (k % rows) * rh, (wd - 4) / cols | 0, rh, two ? 'two' : full && lang === 'ru' ? 'long' : 'row'));
+      pg.items.push(['box', px, py, wd, h, q.accent]);
+      list.forEach((r, k) => note(r, px + 2 + Math.floor(k / rows) * ((wd - 4) / cols | 0), py + 2 + (k % rows) * rh, (wd - 4) / cols | 0, rh, two ? 'two' : full && lang === 'ru' ? 'long' : 'row'));
     } };
   };
   const card = (title, text, wd) => { // facts beside the story
@@ -377,14 +351,15 @@ function tell(q, issue, page, tight) {
       caps[k].forEach((l, j) => pg.items.push(['t', 'body', l, at - 1, py + PH + 13 + j * LH, 'grey']));
     }); } };
   };
-  const loner = (name, caption) => { // a sticker the text runs round
-    const [sw, sh] = cut['st-' + name], cap = caption ? linesOf('body', caption, () => Math.max(sw, 96), true) : [], bw = cap.length ? Math.max(sw, 96) : sw, b = { w: bw, h: sh + (cap.length ? cap.length * LH + 3 : 0), stick: true, wide: () => b, draw: (pg, px, py) => { pg.items.push(['st', issue.art('st-' + name), px + ((bw - sw) >> 1), py, sw, sh]); cap.forEach((l, k) => pg.items.push(['t', 'body', l, px, py + sh + 10 + k * LH, 'grey'])); } };
+  const loner = (name, caption, whole) => { // a sticker the text runs round
+    const [sw, sh] = cut['st-' + name], cap = caption ? linesOf('body', caption, () => Math.max(sw, 96), true) : [], bw = cap.length ? Math.max(sw, 96) : sw, b = { w: bw, h: sh + (cap.length ? cap.length * LH + 3 : 0), stick: true, whole, wide: () => b, draw: (pg, px, py) => { pg.items.push(['st', issue.art('st-' + name), px + ((bw - sw) >> 1), py, sw, sh]); cap.forEach((l, k) => pg.items.push(['t', 'body', l, px, py + sh + 10 + k * LH, 'grey'])); } };
     return b;
   };
 
   // ---------- the sections
   const spare = [];
-  let opening = true, lone = 0;
+  let opening = true;
+  const lones = new Set(), free = (n) => cut['st-' + n] && !issue.placed.has(n) && !lones.has(n);
   art.sections.forEach((s, si) => {
     const own = look.sections?.[q.slugs[si]], next = own ? { ...look, ...(typeof own === 'string' ? { paper: own } : own) } : look;
     const songs = s.songs.map((d) => q.songs.find((r) => r.dir === d)).filter(Boolean), texts = s.items.filter((i) => i.kind === 'text'), pics = s.items.filter((i) => i.kind === 'pic');
@@ -392,7 +367,7 @@ function tell(q, issue, page, tight) {
     spare.push(...pics.slice(most));
     if (next.paper !== cur.paper) { // another paper: another page
       y = clear();
-      if (opening) wear(next); else { leave(); runs.push({ from: runStart, to: pages.length, end: p.end, foot: G.bottom }); runStart = pages.length; wear(next); p = page({ q, name: q.name, look: cur.paper }); y = G.top; floats = []; }
+      if (opening) wear(next); else { leave(); runs.push({ from: runStart, to: pages.length, end: p.end, foot: G.bottom }); runStart = pages.length; wear(next); across(); p = page({ q, name: q.name, look: cur.paper }); y = G.top; floats = []; }
     } else cur = next;
     // the heading, with at least three lines under it; beside a picture that is still going on when there is room
     const kind = cur.head, H = HEADS[kind] || HEADS.rule, max = (wd) => wd - H.l - H.r;
@@ -413,7 +388,7 @@ function tell(q, issue, page, tight) {
     const first = pics.length ? pic(pics[0]) : null, list = songs.length ? block(songs, NW) : null;
     tail = null;
     let stack = null;
-    const twin = pics.length > 1 && first.h + pic(pics[1]).h + 12 > tall; // too little text for both: they stand side by side
+    const twin = pics.length > 1 && most > 1 && first.h + pic(pics[1]).h + 12 > tall; // too little text for both: they stand side by side
     if (twin) queue.push(...pics.slice(0, 2).map((i) => pic(i)));
     if (list && first && !twin && songs.length < 7 && first.h + 5 + list.h <= tall + 14) stack = { w: NW, h: first.h + 5 + list.h, parts: [first, list], draw: (pg, px, py) => { first.draw(pg, px, py); list.draw(pg, px, py + first.h + 5); } };
     else if (list && (!first || twin) && list.h <= tall - LH) { if (twin) queue.push(list); else queue.unshift(list); }
@@ -423,13 +398,13 @@ function tell(q, issue, page, tight) {
     const items = []; // a box stands beside the paragraph before it, so it waits from that one's start
     const tooWide = (i) => widthOf('body', mean(i.text, true)) > 9 * (NW - 14); // it stands across the page, after its paragraph
     for (const i of s.items) if (i.kind === 'box' && items.at(-1)?.kind === 'text' && !tooWide(i)) items.splice(-1, 0, i); else items.push(i);
-    if (!pics.length && !s.items.some((i) => i.kind === 'stick' || i.kind === 'box') && !loose && cur.lone?.length && tall > 70) { // no picture at all: somebody from the game keeps the text company
-      const n = cur.lone[lone++ % cur.lone.length], at = texts.length > 1 ? items.indexOf(texts[1]) : 0;
-      if (cut['st-' + n]) items.splice(Math.max(0, at), 0, { kind: 'stick', name: n, caption: '' });
+    if (!pics.length && !s.items.some((i) => i.kind === 'stick' || i.kind === 'box') && !loose && cur.lone?.some(free) && tall > 70) { // no picture at all: somebody from the game keeps the text company
+      const n = cur.lone.find(free), at = texts.length > 1 ? items.indexOf(texts[1]) : 0;
+      lones.add(n); items.splice(Math.max(0, at), 0, { kind: 'stick', name: n, caption: '' });
     }
     items.forEach((i) => {
       if (i.kind === 'pic') { if (pics2.length && !(twin && pics.indexOf(i) < 2)) queue.push(pics2.shift()); }
-      else if (i.kind === 'stick') { if (cut['st-' + i.name]) queue.push(loner(i.name, i.caption)); }
+      else if (i.kind === 'stick') { if (cut['st-' + i.name]) queue.push(loner(i.name, i.caption, i.whole)); }
       else if (i.kind === 'text') {
         write('body', mean(i.text), LH, 'ink', { drop: opening, just: true });
         opening = false;
@@ -450,7 +425,7 @@ function tell(q, issue, page, tight) {
     // the songs and the pictures stay in their own section
     for (let k = 0; k < queue.length;) {
       if (queue[k].parts) { tail = queue[k].parts[1]; queue[k] = queue[k].parts[0]; } else if (queue[k].songs) tail = queue.splice(k, 1)[0];
-      else if (queue[k].stick) { const b = queue.splice(k, 1)[0]; if (clear() + b.h + 8 <= G.bottom && G.bottom - clear() < 190) wide(b); } // the page has few stickers' worth of room left, or it goes without
+      else if (queue[k].stick) { const b = queue.splice(k, 1)[0]; if (b.whole || (clear() + b.h + 8 <= G.bottom && G.bottom - clear() < 190)) wide(b); } // the page has few stickers' worth of room left, or it goes without
       else if (!queue[k].pic) wide(queue.splice(k, 1)[0].wide()); else k++;
     }
     if (queue.length > 1) { // two pictures still waiting: here, unless that leaves much of the page empty
@@ -480,6 +455,6 @@ function tell(q, issue, page, tight) {
   const rest = spare.map((i) => pic(i));
   while (rest.length > 1 && y + PH + 8 <= G.bottom) wide(pair(rest.shift(), rest.shift()));
   if (rest.length === 1 && y + rest[0].h + 4 <= G.bottom) wide(rest[0]);
-  leave(); runs.push({ from: runStart, to: pages.length, end: p.end, foot: G.bottom });
+  leave(); runs.push({ from: runStart, to: pages.length, end: p.end, foot: G.bottom }); across();
   return runs;
 }

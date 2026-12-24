@@ -1,78 +1,75 @@
-# The Last Hedgehog of the Old Guard
-> It is 1996 and the console has been written off. And yet it gets one more Sonic: with a cartoon inside, and a secret that opens when you hit it with your fist.
+# The Sonic That Refused to Call It a Night
+> In 1996 Sega had already moved on from the Mega Drive, so Traveller's Tales snuck a cartoon inside, filled the cartridge with birds and stubborn tunes, and watched the music keep slipping out the back door for decades.
 % accent #3a3ac0
 % cover title.png
 % plate TRAVELLER'S TALES, 1996
 % plate PLATFORMS FROM ABOVE
-## Twelve seconds of film | s3d-title
-You switch it on, and Sonic runs at you out of a cartoon. In 1996 people bought a console with a disc drive for that sort of thing. The studio, Traveller's Tales, kept the film secret and showed it to Sega two weeks before the deadline.
-Twelve seconds ate a sixth of the cartridge. No level was given as much, and neither was any tune.
-[How it fits] Fifteen pictures a second, sixteen colours, and each picture is kept squashed; the console stretches it right on the screen.
-## No, thank you. Oh, it is Sonic? | s3d-green-grove-zone-act-1
+## Two weeks to hide a cartoon | s3d-title
+Press power and Sonic runs at you out of a cartoon. In 1996 people bought a console with a disc drive for that, not an aging box bound for the loft. Traveller's Tales kept the film secret until two weeks before deadline, a bold way to greet a publisher holding the cheque.
+Twelve seconds swallowed a sixth of the cartridge. No level got as much, and no tune did either. Robbed in broad daylight, and the thief looks pleased.
+[How it fits] Fifteen pictures a second, sixteen colours, stored squashed until the console stretches each one on the screen.
+## The game Sega almost lost at the door | s3d-green-grove-zone-act-1
 ![Green Grove](s3d-green-grove-zone-act-1.png)
-Sega offered the British studio a game to make. The studio said no: enough of old consoles. Then Sega mentioned which game it was.
-Green Grove is the first to meet you, to a tune by Jun Senoue. The Mega Drive game never came out in Japan, so he took the tune home. Two years later it was heard again, in Sonic Adventure on the Dreamcast.
-## The long way round | s3d-green-grove-zone-act-2
-![Green Grove, with Flickies](s3d-green-grove-zone-act-2.png)
-There is no point in running fast here. Robotnik has locked little birds, the Flickies, inside his robots, and you have to gather them by fives and lead them to a ring. One knock, and the whole party scatters.
-The music of the second act understands this and takes its time: more than four minutes before it repeats. One collector, recording it for an archive, missed a whole piece of it and had to go back.
-## A cassette for England | s3d-rusty-ruin-zone-act-1 s3d-rusty-ruin-zone-act-2
+Sega asked Traveller's Tales to make a Mega Drive game, and the British studio said no. Enough of old consoles. Then Sega named the game, and old consoles looked charming again.
+Here you look down on Sonic from above, landing first in Green Grove to a tune by Jun Senoue. Because this version never reached Japan, he took the melody home. Two years later it resurfaced in Sonic Adventure on the Dreamcast.
+## Herding birds at high speed | s3d-green-grove-zone-act-2
+![The Flickies](s3d-green-grove-zone-act-2.png)
+Arriving for speed? Green Grove cures that fast. Robotnik has trapped little birds called Flickies inside his robots, and you have to gather them in fives and lead the flock to a ring. One careless knock and the whole party scatters, leaving Sonic looking like a stressed crossing guard.
+The second act's music understands and refuses to hurry, running past four minutes before repeating. One collector recording it for an archive missed a whole piece and had to go back, which feels deeply fair.
+## Posted from Japan on a cassette | s3d-rusty-ruin-zone-act-1 s3d-rusty-ruin-zone-act-2
 ![Rusty Ruin](s3d-rusty-ruin-zone-act-1.png)
-In May 1996 a cassette arrived in England, with sketches played by Senoue. The programmer, Jon Burton, kept it for twenty years and then let everybody hear it.
-![Rusty Ruin, act 2](s3d-rusty-ruin-zone-act-2.png)
-Rusty Ruin is by the other half of the duo, Tatsuyuki Maeda. Listen to how it walks: Senoue marches evenly, and Maeda rolls along in threes, like a boat.
-## Pinball without flippers | s3d-spring-stadium-zone-act-1 s3d-spring-stadium-zone-act-2
+In May 1996 a cassette reached England with sketches Jun Senoue played for the game. Jon Burton, the programmer, kept it twenty years before sharing it. Imagine spare Sonic tunes sleeping in a drawer for two decades.
+![](s3d-rusty-ruin-zone-act-2.png)
+Rusty Ruin is by Tatsuyuki Maeda, the other half of the pair. Put it beside Senoue's tune and listen: Senoue marches evenly, like a man with business to finish, while Maeda rolls along in threes, like a boat.
+## Pinball without the mercy | s3d-spring-stadium-zone-act-1 s3d-spring-stadium-zone-act-2
 ![Spring Stadium](s3d-spring-stadium-zone-act-1.png)
-Take the casino from the second Sonic, stand it on its corner and throw the flippers away. Nobody knows where you will bounce. That is Spring Stadium, and the second act is faster than the first.
-![Spring Stadium, act 2](s3d-spring-stadium-zone-act-2.png)
-Some magazines shouted that the Mega Drive had not had a game like this for years. Others grumbled about running in circles. Even the grumblers liked the music.
-## Two snowmen | s3d-diamond-dust-zone-act-1 s3d-diamond-dust-zone-act-2
-![Diamond Dust](s3d-diamond-dust-zone-act-1.png)
-Cannons freeze Sonic into a block, and a river of meltwater carries it off. There are two kinds of snowman: one has a bird in it, the other a bomb.
-![Diamond Dust, act 2](s3d-diamond-dust-zone-act-2.png)
-Maeda warms the music of Diamond Dust as it goes. The console was dying, and he had just learned it by heart.
-## Last chance for an emerald | s3d-volcano-valley-zone-act-1 s3d-volcano-valley-zone-act-2
+Take the second Sonic's casino, stand it on a corner, and throw the flippers away. Nobody knows where you will bounce, least of all Sonic. Act two simply runs faster than act one.
+![](s3d-spring-stadium-zone-act-2.png)
+Magazines split sharply. Some shouted the Mega Drive had not seen a game like this in years; others grumbled about running in circles. Even the grumblers liked the music.
+## Warm tunes in a cold box | s3d-diamond-dust-zone-act-1 s3d-diamond-dust-zone-act-2
+Diamond Dust is the winter holiday nobody recommends. Cannons freeze Sonic into a block, and a river of meltwater carries the parcel politely downstream. Snowmen come in two flavours: crack the right one for a bird, or the wrong one for a bomb in the face.
+![Diamond Dust](s3d-diamond-dust-zone-act-2.png)
+Maeda warms the music of Diamond Dust as it goes. The timing feels almost cruel. The Mega Drive was dying, and he had just learned it by heart.
+## Wait seven seconds and spin | s3d-volcano-valley-zone-act-1 s3d-volcano-valley-zone-act-2
 ![Volcano Valley](s3d-volcano-valley-zone-act-1.png)
-Out of the snow, straight into a volcano. The lifts move only if you spin on them like a top. In the first act the tune waits seven seconds while you work out how.
-![Volcano Valley, act 2](s3d-volcano-valley-zone-act-2.png)
-And do not say nobody warned you: Tails and Knuckles stand here with their bonus stages for the last time. Leave without all seven emeralds, and there will be no real ending.
-## Music for two | s3d-bonus-stage s3d-bonus-stage-prototype s3d-emerald
-![The special stage](s3d-bonus-stage.png)
-A bridge, rings, bombs, as in Sonic 2. The cassette had two tunes, one for Tails and one for Knuckles, and the cartridge had room for one.
-Knuckles' tune waited two years and turned up on the Dreamcast. In Sonic Adventure there is an amusement park called Twinkle Park, with a castle in the middle, and in the castle they play it. It has reached the Mega Drive too, but that comes at the end.
-Tails' tune stayed at home, but it was not itself at once either. Bonus Stage (Prototype) played in a prototype of the game. The run-up is the same, only lower and faster, and after twenty-odd seconds it all starts again, as if they meant to finish it after lunch.
-![All the emeralds collected](s3d-emerald.png)
-The emerald still rings as it did in the very first game.
-## Knock knock | s3d-gene-gadget-zone-act-1 s3d-gene-gadget-zone-act-2
-![Gene Gadget, Robotnik's factory](s3d-gene-gadget-zone-act-1.png)
-Glass tanks, pipes, an electric floor. Gene Gadget hammers like a machine, with six hundred notes of bass alone in each act.
-![Gene Gadget, act 2](s3d-gene-gadget-zone-act-2.png)
-[A secret for the fist] When the game crashed, Burton sent you to a hidden level menu, as if it were a prize. That is why the secret opens when you thump the cartridge. Really it was a trick for Sega's testers: a game that never freezes cannot be sent back for freezing.
-## A tune with three jobs | s3d-panic-puppet-zone-act-1 s3d-panic-puppet-zone-act-2
+Out of the snow, straight into a volcano. The lifts here move only if you spin on them like a top. In the first act, the tune waits seven seconds while you work out how to wake the floor.
+![](s3d-volcano-valley-zone-act-2.png)
+And do not say nobody warned you. Tails and Knuckles stand waiting here with their bonus stages for the very last time. Walk away without all seven emeralds won from them, and the game withholds its real ending.
+## One slot for two friends | s3d-bonus-stage s3d-bonus-stage-prototype s3d-emerald
+![](s3d-bonus-stage.png)
+A bridge, rings to grab, bombs to dodge, much like Sonic 2. Senoue's cassette held two tunes for it, one for Tails and one for Knuckles. The cartridge only had room for one, and Tails kept the spare bed.
+![](s3d-emerald.png)
+Knuckles' tune did not stay sulking in the dark. It waited two years and surfaced on the Dreamcast in Sonic Adventure, playing inside the castle of an amusement park called Twinkle Park. It reached the Mega Drive too in the end, though we are saving that story for later.
+Tails' tune stayed home, though it needed another draft to become itself. Bonus Stage (Prototype) runs the same opening, only lower and faster, and after twenty-odd seconds starts all over again, as if someone left for lunch and never came back. Meanwhile, the emerald still rings exactly as it did in the very first game.
+## Six hundred notes of factory floor | s3d-gene-gadget-zone-act-1 s3d-gene-gadget-zone-act-2
+![Robotnik's factory](s3d-gene-gadget-zone-act-1.png)
+Gene Gadget sends Sonic into Robotnik's factory, all glass tanks, pipes, and an electric floor. The soundtrack dresses for the shift. It hammers away like a machine, packing six hundred notes of bass alone into each act.
+![](s3d-gene-gadget-zone-act-2.png)
+[A secret for the fist] When the game crashed, Burton sent you to a hidden level menu, as if it were a prize. That is why thumping the cartridge opens the secret. Really it was a trick for Sega's testers, because a game that never freezes cannot be sent back for freezing.
+## Straight through the doctor's nose | s3d-panic-puppet-zone-act-1 s3d-panic-puppet-zone-act-2
 ![Panic Puppet](s3d-panic-puppet-zone-act-1.png)
-You have heard Panic Puppet already: it plays in the introduction. On the cassette it was meant for the special stage. Later it went off to the Dreamcast, where people race little cars to it.
-![Panic Puppet: the way in is the nose](s3d-panic-puppet-zone-act-2.png)
-In the second act Sonic climbs into the doctor's statue through the nose. The music keeps a straight face.
-## The one that got away | s3d-boss s3d-robotnik
-![Robotnik](s3d-robotnik.png)
-There was to be another boss tune here, but Burton did not like it. Senoue remembered. In 2010 it became the boss music of Sonic 4.
-## Sunday, five in the afternoon | s3d-the-final-fight
-![The last fight](s3d-the-final-fight.png)
-Few have seen the eighth zone. Ten hits, six rings on the whole field, and a current through the floor. The Final Fight gathers its courage for seven seconds without drums.
-It is by Masaru Setsumaru, who also helped to make the sound program. His signature lies in the cartridge with a date: Sunday, 1 September 1996, two minutes past five in the afternoon. Somebody spent his day off with you.
-## The man who came back
-Twenty years later Burton opened a channel called GameHut and began to tell how it had all been done: where the film was hidden, and why the cartridge likes to be thumped. He put the cassette there as well, one tune at a time, once Sega had said yes.
-[The game, once more] And at the end of 2017 he did what every author dreams of. He sat down with his own old game and put it right. In the Director's Cut Sonic stopped skidding like a cow on ice, passwords appeared, and races against the clock, and even a level editor. Collect every emerald, and you can turn gold, which nobody had managed here before. He made it at home and gave it away.
-## Knuckles comes home | s3d-bonus-stage-knuckles
-![Knuckles, Sonic and Tails](s3d-bonus-stage-knuckles.png)
-Knuckles' tune was recorded at Sega for one listener: Burton had to say whether it would do. It stayed with him for more than twenty years. In the autumn of 2019 the forests nearby were burning again, and he put the recording online while there still was one.
-It is a studio sketch, with a piano and a bass. In the game it never got to sing in the console's own voice. We decided to put that right.
-The melody and the bass were copied from the recording note for note. For manners we went to the neighbours on the cartridge. In Green Grove two voices carry the main theme, so we gave Knuckles a partner. The bells came from there too, and so did the chords that snap on the left and on the right. The title screen lent its echo, and Bonus Stage its drums.
-[What never was] There is no such track in the game. It is our guess at how it would have sounded, had there been room for two.
-## Hand-me-downs | s3d-invincibility s3d-1-up s3d-act-complete s3d-continue s3d-game-over
-The end of an act is taken from Sonic 3 and played a little slower. The extra life comes from there too. But the invincibility is new, half a minute of it, and nobody has ever heard it out: the power goes first.
-## Curtain | s3d-ending s3d-credits
+You have already heard Panic Puppet once, because it plays during the introduction. On the cassette it was meant for the special stage. Later it went off to the Dreamcast too, where people race little cars to it.
+![Robotnik's fortress](s3d-panic-puppet-zone-act-2.png)
+In the second act, Sonic climbs into Robotnik's statue straight through the nose. Through the entire ascent, the music keeps a completely straight face, refusing to crack a smile even once.
+## The tune left in the drawer | s3d-boss s3d-robotnik
+![](s3d-robotnik.png)
+Boss and Robotnik hold the line during every scrap, though there was meant to be another boss tune here too. Burton did not like it and left it out. Senoue remembered where he kept it. In 2010 it stepped right back out as the boss music of Sonic 4, proving that around here nothing gets thrown away for good.
+## A Sunday afternoon in the code | s3d-the-final-fight
+![](s3d-the-final-fight.png)
+Few players ever reach the eighth zone, which explains the welcome. Ten hits to win the fight, six rings across the whole field to keep Sonic alive, and a current through the floor. The Final Fight gathers its courage for seven seconds without a single drum before jumping in.
+It was written by Masaru Setsumaru, who also helped build the sound program. His signature hides inside the cartridge with a date: Sunday, 1 September 1996, two minutes past five in the afternoon. Somebody gave up his day off to sit with us here.
+## The programmer came back
+Twenty years later, Burton opened a channel called GameHut and started explaining how it had all been done. He revealed where the cartoon was hidden, and why thumping the cartridge paid off. Once Sega said yes, he shared the cassette there too, one tune at a time.
+[The game, once more] At the end of 2017 Burton did what every author dreams of, sitting down with his old game to put it right. He made this Director's Cut at home and gave it away. Sonic stopped skidding like a cow on ice, passwords and races against the clock arrived alongside a level editor, and collecting every emerald finally let you turn gold.
+## A voice borrowed from the neighbours | s3d-bonus-stage-knuckles
+![](s3d-bonus-stage-knuckles.png)
+Knuckles' missing tune was recorded at Sega for a single listener, so Burton could say whether it would do. He kept it for more than twenty years. In the autumn of 2019, the forests nearby were burning again, and he put the recording online while there still was one.
+It was only a studio sketch, piano and bass, never allowed to sing in the console's own voice. We decided to put that right. The melody and bass were copied note for note, and for manners we knocked on the neighbours inside the cartridge. Because Green Grove carries its main theme on two voices, we gave Knuckles a partner, along with Green Grove's bells and the chords that snap on the left and right. The title screen lent its echo, and Bonus Stage gave its drums.
+[What never was] No such track exists in the game. It is our guess at how it would have sounded, had there been room for two.
+## Thirty seconds nobody gets to hear | s3d-invincibility s3d-1-up s3d-act-complete s3d-continue s3d-game-over
+Even the tiny jingles carry their own quirks. Finish an act and the tune borrows from Sonic 3, only played a little slower; grab an extra life and that comes from Sonic 3 as well. The invincibility track is brand new, half a minute long. Nobody has ever heard it finish in the game, because the power politely runs out first.
+## Another round after the names are gone | s3d-ending s3d-credits
 ![Flicky Island](s3d-ending.png)
-The credits are by Seirou Okamoto, his only piece in the game. The drums arrive only at the fifteenth second, and there is no end at all: the names have gone, and the music starts another round.
-![The credits](s3d-credits.png)
-For the Saturn the game was redone in seven weeks with quite different music. This one stayed here, and Senoue fetched it out later, tune by tune.
+The credits belong to Seirou Okamoto, his only piece in the game. True to the cartridge's unhurried habit, the drums hold off until the fifteenth second. When the names finish scrolling by, the music refuses to shut the door. There is no ending at all; it simply starts another round.
+![](s3d-credits.png)
+For the Saturn, the game was redone in seven weeks with quite different music. This version stayed behind on the Mega Drive, and Senoue fetched it out later, tune by tune. Leave the credits running for a moment, long after the names have vanished, and you will hear why nobody here is in any hurry to finish.

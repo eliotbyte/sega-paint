@@ -1,15 +1,15 @@
 # Cocoa for Four Songs
-> No clock needed. The music knows when to stir.
+> Forget the kitchen timer, because these four tracks know exactly when to stir.
 % name Kitchen
-## You will need
-A mug of milk, two teaspoons of cocoa, two of sugar, a pinch of salt, and marshmallows, as many as nobody sees.
-## One. Light the fire | s3d-volcano-valley-zone-act-1
-Put the milk on a low heat. In the first seconds nothing happens in the song, and nothing in the saucepan either. Go round once, just over a minute, and there is steam.
-## Two. Stir | rs-dancing-leaves
-Cocoa, sugar and salt go into the mug with a spoonful of the warm milk. Rub them together until the drummer begins to swing. If there are lumps, the song goes round again, and so do you.
-## Three. Pour | rs-ice-scream
-Pour the milk in slowly. Now the marshmallows. They bob about just as this tune does.
+## What you will need
+Grab a mug of milk, two teaspoons of cocoa, two of sugar, a tiny pinch of salt, and as many marshmallows as you can sneak in while nobody is looking.
+## 1. Put the milk on | s3d-volcano-valley-zone-act-1
+Set the saucepan on a low heat and start the track. For the first few seconds nothing happens in the song, and nothing happens in the pan either. Let it loop once, just over a minute, and you should see the first wisps of steam.
+## 2. Mix the paste | rs-dancing-leaves
+Spoon the cocoa, sugar and salt into your mug along with one spoonful of the warm milk. Work them together until the drummer starts to swing. If you still spot any lumps, the track goes round again, and so do you.
+## 3. Pour it slowly | rs-ice-scream
 ![](*mug)
-## Four. Drink | s3d-green-grove-zone-act-2
-Four minutes and thirteen seconds before it repeats: exactly one mug. Do not hurry. Such things are not drunk in one go.
-[Burnt your tongue?] Go back to the winter tape, side A.
+Tip the rest of the hot milk in with a steady hand. Drop in the marshmallows and watch them bob about on top, keeping very good company with the tune.
+## 4. Sit down and sip | s3d-green-grove-zone-act-2
+You have four minutes and thirteen seconds before the music repeats, which turns out to be the exact lifespan of one good mug. Take your time. A drink like this should never be finished in one gulp.
+[Burnt your tongue] Flip back to Side A of the winter tape and cool off.

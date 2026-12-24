@@ -43,7 +43,7 @@ export function print(g, f, s, x, y, color, fit = 0) {
 // ---------- lines ----------
 // Where a Russian word may be broken (the usual rules for vowels and consonants; two letters stay on each side).
 const V = 'аеёиоуыэюя', C = 'бвгджзклмнпрстфхцчшщ', X = 'йьъ', L = 'а-яё';
-const BREAKS = [[`[${X}]`, `[${L}]{2}`], [`[${V}]`, `[${V}][${L}]`], [`[${V}][${C}]`, `[${C}][${V}]`], [`[${C}][${V}]`, `[${C}][${V}]`],
+const BREAKS = [[`[${X}]`, `[${C}]?[${V}]`], [`[${X}][${C}]`, `[${C}]+[${V}]`], [`[${V}]`, `[${V}][${L}]`], [`[${V}][${C}]`, `[${C}][${V}]`], [`[${C}][${V}]`, `[${C}][${V}]`],
   [`[${V}][${C}]`, `[${C}]{2}[${V}]`], [`[${V}][${C}]{2}`, `[${C}]{2}[${V}]`]].map(([a, b]) => new RegExp(`(${a})(?=${b})`, 'gi'));
 function breaksOf(word) {
   const at = new Set();
@@ -109,14 +109,45 @@ export function tone(g, color, n) {
 export function evenTone(g, color) {
   return pattern(g, color + 'even', color, 8, (x, y) => (x + y) % 2 === 0 && (x + 3 * y) % 8 !== 6);
 }
-export function shade(g, x, y, w, h, color, n) { if (n > 0) { g.fillStyle = tone(g, color, n); g.fillRect(x, y, w, h); } }
-// From the first colour at the top to the last at the bottom, through all of them.
-export function gradient(g, x, y, w, h, colors) {
-  for (let j = 0; j < h; j++) {
-    const v = j / Math.max(1, h - 1) * (colors.length - 1), k = Math.min(colors.length - 2, Math.floor(v));
-    g.fillStyle = colors[k]; g.fillRect(x, y + j, w, 1);
-    shade(g, x, y + j, w, 1, colors[k + 1], (v - k) * 16);
+// Laid from a strip kept in memory, not as a pattern: filling with one could take a millisecond and more, even for a single row.
+const strips = new Map(), STW = 320, STH = 64;
+export function shade(g, x, y, w, h, color, n) {
+  n = Math.min(16, Math.round(n)); x = Math.round(x); y = Math.round(y); w = Math.round(w); h = Math.round(h);
+  if (n <= 0 || w <= 0 || h <= 0) return;
+  if (n === 16) { g.fillStyle = color; g.fillRect(x, y, w, h); return; }
+  const key = color + n;
+  let cv = strips.get(key);
+  if (!cv) {
+    cv = newCanvas(STW + 4, STH + 4);
+    const c = cv.getContext('2d', { willReadFrequently: true });
+    c.fillStyle = color;
+    for (let j = 0; j < STH + 4; j++) for (let i = 0; i < STW + 4; i++) if (BAYER[(j & 3) * 4 + (i & 3)] < n) c.fillRect(i, j, 1, 1);
+    strips.set(key, cv);
   }
+  const dx = x & 3, dy = y & 3;
+  for (let j = 0; j < h; j += STH) for (let i = 0; i < w; i += STW) { const sw = Math.min(STW, w - i), sh = Math.min(STH, h - j); g.drawImage(cv, dx, dy, sw, sh, x + i, y + j, sw, sh); }
+}
+// From the first colour at the top to the last at the bottom, through all of them. Worked out in memory and kept: row by row
+// with patterns a page took many times as long.
+const ramps = new Map();
+export function gradient(g, x, y, w, h, colors) {
+  x |= 0; y |= 0; w |= 0; h |= 0;
+  if (w <= 0 || h <= 0) return;
+  const key = [w, h, x & 3, y & 3, ...colors].join();
+  let cv = ramps.get(key);
+  if (!cv) {
+    const abgr = colors.map((c) => { const [r, q, b] = parseColor(c); return (0xff000000 | (b << 16) | (q << 8) | r) >>> 0; });
+    cv = newCanvas(w, h);
+    const c = cv.getContext('2d', { willReadFrequently: true }), im = c.createImageData(w, h), px = new Uint32Array(im.data.buffer);
+    for (let j = 0; j < h; j++) {
+      const v = j / Math.max(1, h - 1) * (colors.length - 1), k = Math.min(colors.length - 2, Math.floor(v)), n = Math.round((v - k) * 16), a = abgr[k], b = abgr[k + 1], row = ((y + j) & 3) * 4;
+      for (let i = 0; i < w; i++) px[j * w + i] = BAYER[row + ((x + i) & 3)] < n ? b : a;
+    }
+    c.putImageData(im, 0, 0);
+    ramps.set(key, cv);
+    if (ramps.size > 80) ramps.delete(ramps.keys().next().value);
+  }
+  g.drawImage(cv, x, y);
 }
 const levels = (css) => parseColor(css).map(lvOf);
 export const snapCss = (css) => md(...levels(css));
@@ -129,3 +160,39 @@ export function tint(css, paper) {
   return md(...out);
 }
 export { LV };
+
+// ---------- light and shadow over what is drawn ----------
+// Every colour multiplied by the light that falls on it, 0..16 of 16, and put back on the console's grid: what lies between two
+// of its colours is made of both in the Bayer pattern. It keeps the hue of a photograph as well as of plain paper.
+const STEPS = [0, 36, 73, 109, 146, 182, 219, 255];
+let dim = null;
+function dimmer() {
+  if (dim) return dim;
+  dim = new Uint8Array(17 * 16 * 256);
+  for (let k = 0; k <= 16; k++) for (let b = 0; b < 16; b++) for (let v = 0; v < 256; v++) dim[(k << 12) | (b << 8) | v] = STEPS[Math.min(7, Math.floor(Math.round(v / 36.43) * k / 16 + (BAYER[b] + 0.5) / 16))];
+  return dim;
+}
+// px: the pixels (Uint32Array, ABGR) of a picture w wide; light(x, y) for the pixels of the box x0..x1, y0..y1
+export function dimPixels(px, w, x0, y0, x1, y1, light) {
+  const T = dimmer();
+  for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) {
+    const k = light(x, y);
+    if (k < 16) px[y * w + x] = dimmed(T, px[y * w + x], k, x, y);
+  }
+}
+// The same a page at a time: a page is kept as the numbers of its colours, 0..511, and one look into a table of 17 lights,
+// 16 places of the pattern and 512 colours gives the pixel.
+let dim9 = null;
+export function dimTable() {
+  if (dim9) return dim9;
+  const T = dimmer();
+  dim9 = new Uint32Array(17 << 13);
+  for (let k = 0; k <= 16; k++) for (let b = 0; b < 16; b++) for (let c = 0; c < 512; c++) {
+    const q = (k << 12) | (b << 8), at = (n) => T[q | STEPS[(c >> n) & 7]];
+    dim9[(k << 13) | (b << 9) | c] = (0xff000000 | (at(6) << 16) | (at(3) << 8) | at(0)) >>> 0;
+  }
+  return dim9;
+}
+export const colourNumbers = (px) => { const L = new Uint8Array(256).map((_, v) => Math.round(v / 36.43)), out = new Uint16Array(px.length); for (let i = 0; i < px.length; i++) { const c = px[i]; out[i] = L[c & 255] | (L[(c >> 8) & 255] << 3) | (L[(c >> 16) & 255] << 6); } return out; };
+const dimmed = (T, c, k, x, y) => { const q = (Math.max(0, k | 0) << 12) | (((y & 3) * 4 + (x & 3)) << 8); return (c & 0xff000000) | (T[q | ((c >> 16) & 255)] << 16) | (T[q | ((c >> 8) & 255)] << 8) | T[q | (c & 255)]; };
+export const dimPixel = (c, k, x, y) => (k >= 16 ? c : dimmed(dimmer(), c, k, x, y));

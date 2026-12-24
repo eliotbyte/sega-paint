@@ -108,7 +108,6 @@ function plain(g, c) { // two lines and a coin
   c.mid(c.acc, 14); oval(g, c.cx, 11, (c.nw >> 1) + 6, 8, c.accent); c.num(WHITE, 15);
 }
 const TOPS = { snow: lights, night: lights, grove: vines, stars: starry, space: starry, comic: caption, comicnight: caption, gotham: bats, smog: bats, stage: curtain, backstage: curtain, street: sign, streetnight: sign, gift: ribbon, tape: cassette, kitchen: label, machine: dials, museum: brass, concert: truss, sea: waves, deep: waves };
-export const topHeight = (look) => ({ stage: 15, backstage: 15, street: 5, streetnight: 5 })[look] || 0; // what goes across the whole page, down to here, in the fold
 export function paintTop(g, look, w, full, no, out, accent, seed, dark) {
   const nw = widthOf('bold', no), room = w - 2 * (nw + 44);
   let t = widthOf('bold', full) > room ? full.split(': ').pop() : full; // too long: what follows the colon, "The Hyperstone Heist"

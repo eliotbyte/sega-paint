@@ -1,11 +1,65 @@
 {
  "cover": {
-    "lines": [
-      {"text": {"en": ["THE LOST TUNE"], "ru": ["ПОТЕРЯННАЯ МЕЛОДИЯ"]}, "face": "h2", "x": 150, "y": 377, "align": "mid", "color": [7, 6, 1], "to": "sonic-3d-blast/knuckles-comes-home"},
-      {"text": {"en": ["Knuckles comes home 30 years later"], "ru": ["Наклз вернулся домой через 30 лет"]}, "x": 150, "y": 391, "align": "mid", "color": [7, 7, 7], "to": "sonic-3d-blast/knuckles-comes-home"},
-      {"text": {"en": ["No. 1 · Christmas 2026"], "ru": ["№ 1 · Рождество 2026"]}, "x": 292, "y": 64, "align": "right", "color": [7, 7, 7]}
+  "lines": [
+   {
+    "text": {
+     "en": [
+      "THE LOST TUNE"
+     ],
+     "ru": [
+      "ПОТЕРЯННАЯ МЕЛОДИЯ"
+     ]
+    },
+    "face": "h2",
+    "x": 150,
+    "y": 377,
+    "align": "mid",
+    "color": [
+     7,
+     6,
+     1
+    ],
+    "to": "sonic-3d-blast/a-voice-borrowed-from-the-neighbours"
+   },
+   {
+    "text": {
+     "en": [
+      "Knuckles comes home 30 years later"
+     ],
+     "ru": [
+      "Наклз вернулся домой через 30 лет"
+     ]
+    },
+    "x": 150,
+    "y": 391,
+    "align": "mid",
+    "color": [
+     7,
+     7,
+     7
+    ],
+    "to": "sonic-3d-blast/a-voice-borrowed-from-the-neighbours"
+   },
+   {
+    "text": {
+     "en": [
+      "No. 1 · Christmas 2026"
+     ],
+     "ru": [
+      "№ 1 · Рождество 2026"
+     ]
+    },
+    "x": 292,
+    "y": 64,
+    "align": "right",
+    "color": [
+     7,
+     7,
+     7
     ]
-  },
+   }
+  ]
+ },
  "contents": {
   "paper": "snow",
   "paper2": "gift"
@@ -57,145 +111,14 @@
    "game": "dh"
   },
   {
-   "doors": [
-    [
-     "s3d-diamond-dust-zone-act-1",
-     "snowman"
-    ],
-    [
-     "rs-ring-rink",
-     "ristar-small"
-    ],
-    [
-     "s3-icecap-zone-act-1",
-     "sonic-run"
-    ],
-    [
-     "dh-nutcracker",
-     "headdy"
-    ],
-    [
-     "ecco-ice-zone",
-     "ecco-dive"
-    ],
-    [
-     "bm-final-boss",
-     "batman"
-    ],
-    [
-     "s3d-title",
-     "flicky-blue"
-    ],
-    [
-     "cz-episode-1-page-1-1",
-     "rat"
-    ],
-    [
-     "rs-shooting-ristar",
-     "flake"
-    ],
-    [
-     "title-screen",
-     "pad"
-    ],
-    [
-     "s3d-green-grove-zone-act-1",
-     "sonic"
-    ],
-    [
-     "dh-good-job-headdy",
-     "gift"
-    ],
-    [
-     "ecco-opening-theme",
-     "ecco-friend"
-    ],
-    [
-     "rs-dancing-leaves",
-     "tree"
-    ],
-    [
-     "bm-jokers-theme",
-     "joker"
-    ],
-    [
-     "s3d-invincibility",
-     "sonic-yay"
-    ],
-    [
-     "psycho-deep-fry",
-     "cassette"
-    ],
-    [
-     "cz-ending-theme",
-     "sketch"
-    ],
-    [
-     "dh-crosswalk-of-love",
-     "mug"
-    ],
-    [
-     "s3d-emerald",
-     "flicky-red"
-    ],
-    [
-     "rs-star-humming",
-     "mandarin"
-    ],
-    [
-     "s3d-act-complete",
-     "cane"
-    ],
-    [
-     "dh-its-good-if-it-ends-happily-isnt-it",
-     "gift-red"
-    ],
-    [
-     "s3d-bonus-stage-knuckles",
-     "knuckles-small"
-    ]
-   ],
-   "paper": "night"
-  },
-  {
-   "sheet": [
-    "sonic-yay",
-    "flicky",
-    "headdy",
-    "snowman",
-    "ecco-dive",
-    "rat",
-    "cassette",
-    "tree",
-    "knuckles-small",
-    "ristar-small",
-    "mandarin",
-    "mug",
-    "batman",
-    "flake",
-    "gift",
-    "cane",
-    "skater",
-    "flicky-pink",
-    "ecco-friend",
-    "pad",
-    "gift-red",
-    "insomnis",
-    "sonic",
-    "sonic-side"
-   ],
-   "paper": "museum"
+   "poster": "poster-dh-2"
   },
   {
    "page": "answers"
   },
   {
    "back": 1,
-   "fill": [
-    "gift",
-    "tree",
-    "gift-red"
-   ]
+   "fill": "ad-ristar"
   }
  ],
  "looks": {
@@ -229,7 +152,7 @@
     "flicky-green"
    ],
    "sections": {
-    "two-snowmen": {
+    "warm-tunes-in-a-cold-box": {
      "paper": "night",
      "head": "snow",
      "stickers": [
@@ -238,7 +161,7 @@
       "flake"
      ]
     },
-    "the-man-who-came-back": {
+    "the-programmer-came-back": {
      "paper": "night",
      "head": "snow",
      "stickers": [
@@ -246,7 +169,7 @@
       "tree"
      ]
     },
-    "knuckles-comes-home": {
+    "a-voice-borrowed-from-the-neighbours": {
      "paper": "night",
      "head": "snow",
      "stickers": [
@@ -299,22 +222,22 @@
     "riho"
    ],
    "sections": {
-    "the-hawk-cannot-sing": "stars",
-    "another-hand": {
+    "deliberately-off-key": "stars",
+    "a-guest-from-sonic-cd": {
      "paper": "space",
      "stickers": [
       "ristar-oh",
       "greedy"
      ]
     },
-    "it-struts": {
+    "odd-kings": {
      "paper": "space",
      "stickers": [
       "greedy",
       "ristar-oh"
      ]
     },
-    "do-not-let-go": {
+    "one-gesture-left": {
      "paper": "space",
      "stickers": [
       "greedy",
@@ -362,7 +285,7 @@
       "sketch"
      ]
     },
-    "win-first-or-rescue": "comicnight"
+    "pens-down": "comicnight"
    },
    "big": []
   },
@@ -400,17 +323,17 @@
     "joker"
    ],
    "sections": {
-    "wings": {
+    "wind-over-the-towers": {
      "paper": "gotham",
      "stickers": [
       "batman",
       "bat"
      ]
     },
-    "time-for-tea": "gotham",
-    "inside-the-hat": "gotham",
-    "tick-tock": "gotham",
-    "cold": {
+    "the-cupboard-door": "gotham",
+    "cards-among-the-stars": "gotham",
+    "then-the-walls-turn-red": "gotham",
+    "out-of-credits": {
      "paper": "night",
      "head": "snow",
      "stickers": [
@@ -418,7 +341,7 @@
       "robin"
      ]
     },
-    "good-night-gotham": {
+    "too-long-to-say-goodbye": {
      "paper": "night",
      "head": "snow",
      "stickers": [
@@ -441,6 +364,10 @@
   "skitchin": {
    "paper": "street",
    "head": "spray",
+   "spread": [
+    "ad-skitchin-1",
+    "ad-skitchin-2"
+   ],
    "stickers": [
     "skater",
     "pad",
@@ -451,7 +378,35 @@
     "pad"
    ],
    "sections": {
-    "beware-of-the-grandmother": {
+    "watch-the-mirror": {
+     "paper": "streetnight",
+     "stickers": [
+      "cassette",
+      "pad"
+     ]
+    },
+    "spare-tape": {
+     "paper": "streetnight",
+     "stickers": [
+      "cassette",
+      "pad"
+     ]
+    },
+    "house-rules": {
+     "paper": "streetnight",
+     "stickers": [
+      "cassette",
+      "pad"
+     ]
+    },
+    "broadcast-interrupted": {
+     "paper": "streetnight",
+     "stickers": [
+      "cassette",
+      "pad"
+     ]
+    },
+    "after-the-credits": {
      "paper": "streetnight",
      "stickers": [
       "cassette",
@@ -486,10 +441,10 @@
     "insomnis"
    ],
    "sections": {
-    "who-came-up-with-these-titles": "backstage",
-    "the-nutcracker": "backstage",
-    "the-director-is-angry": "backstage",
-    "applause": "stage"
+    "unsupervised-playlist": "backstage",
+    "any-seat-in-the-house": "backstage",
+    "watch-the-helper": "backstage",
+    "curtain-call": "stage"
    },
    "big": [
     "headdy-tall",

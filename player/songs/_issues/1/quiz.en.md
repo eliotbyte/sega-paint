@@ -1,17 +1,17 @@
 # Who Is Playing Behind the Door?
-> Eight tunes have taken their labels off. Everything you need has been in this issue already.
+> Eight tracks have peeled off their labels, and every clue you need is already hiding somewhere in this issue.
 % name Quiz
 % quiz yes
 ## Warming up | rs-break-silence dh-nutcracker psycho-deep-fry
-The first one starts in the dark, alone. Then somebody comes in by the wrong door.
-The second was written by a man who died before there were consoles. A dog dances to it. Which game?
-The third has a guitar that is not a guitar. Wait for the fourteenth second.
 ![](*rat)
+The first tune opens alone in the dark, until somebody walks in through the wrong door.
+The second was written by a man who died long before video game consoles existed, and a dog dances to it. Which game is it from?
+The third packs a guitar that is not actually a guitar. Listen closely for the fourteenth second.
 ## Harder | sniff bm-jokers-theme s3d-the-final-fight
-In the fourth somebody says nothing for more than a minute, and then will not stop. Which city is this?
-In the fifth it is somebody's birthday, and you would rather not have been invited.
-The sixth was finished on a Sunday, five in the afternoon. You have six rings.
 ![](*joker)
+In the fourth track, somebody stays completely quiet for more than a minute and then refuses to stop. Which city is this?
+The fifth sounds like somebody's birthday party, the kind you would rather not have been invited to.
+The sixth was finished on a Sunday at five in the afternoon. You have six rings.
 ## Very short | rs-game-over cz-game-over
-Somebody sighs. Somebody is crossed out. Neither lasts ten seconds, so prick up your ears.
-[How many?] Three: you read the captions. Five: you read the articles. Eight: we happen to have a job going.
+Somebody lets out a sigh. Somebody gets crossed out. Neither track lasts ten seconds, so keep your ears open.
+[How did you do] Three right means you read the picture captions. Five means you read the articles. Eight means we might happen to have a job going.

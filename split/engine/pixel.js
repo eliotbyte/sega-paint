@@ -186,8 +186,7 @@ export const artInfo = (kind, name) => ART.man?.[kind]?.[name] || {};
 
 async function loadImage(url) {
   const img = new Image();
-  img.src = url;
-  await img.decode();
+  await new Promise((done, no) => { img.onload = done; img.onerror = no; img.src = url; }); // not decode(): in a tab that is not looked at it waits for ever
   const cv = newCanvas(img.width, img.height), c = cv.getContext('2d', { willReadFrequently: true });
   c.drawImage(img, 0, 0);
   return { w: img.width, h: img.height, data: c.getImageData(0, 0, img.width, img.height).data };

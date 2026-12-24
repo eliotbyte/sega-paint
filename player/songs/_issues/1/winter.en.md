@@ -1,16 +1,16 @@
 # The Frostbite Tape
-> Nine tunes from the coldest corners of the console. Record them in this order, and wear a hat.
+> Nine tracks from the coldest corners of the console, ready to be recorded in this exact order while you keep your hat on.
 % name A winter tape
-## Side A. Hat on | s3-icecap-zone-act-1 rs-ring-rink em-terror-of-the-glacier-stage-5 ps4-dezolis-field-1
-![IceCap. The board is not included](s3/s3-icecap-zone-act-1.png)
-Begin with IceCap Zone, everybody knows it with their feet. The people who made that level went snowboarding to see what it was like. They found out: it hurts.
-Then Ring Rink, breath on a window pane. Then Terror of the Glacier, where for the first twenty-three seconds there is almost no bass, and so nothing to stand on. Mind the edge.
-![Dezolis. The snow is somebody's fault](ps4/ps4-dezolis-field-1.png)
-Dezolis Field 1 closes the side. It walks through the snow with its collar up and does not complain.
-## Side B. Hat off | ecco-ice-zone cz-episode-2-page-1-1 vm-arctic-ridge s3d-diamond-dust-zone-act-2 dh-nutcracker
-![Arctic Ridge, no hurry](vm/vm-arctic-ridge.png)
-Turn the tape over with your teeth, your hands are in your mittens. Ice Zone is made of glass. The Himalayas of Comix Zone are made of guitars, and it gets warmer at once.
-Arctic Ridge comes in one instrument at a time, like guests who take a long while over their boots. Diamond Dust stamps its feet at the door.
-![Dynamite Headdy. A dog dances to Tchaikovsky](*headdy)
-And to finish, the Nutcracker. Every winter tape has to have it. In ours a mechanical dog tries to bite you to it, but the tune is the right one.
-[Trick] There is always a bit of empty tape left at the end. Record the kettle on it. In twenty years it will be the best thing there.
+## Side A | s3-icecap-zone-act-1 rs-ring-rink em-terror-of-the-glacier-stage-5 ps4-dezolis-field-1
+![IceCap](s3/s3-icecap-zone-act-1.png)
+Press record and start with IceCap Zone, a tune everybody knows by heart and mostly with their feet. The people who built this level actually went snowboarding to see what it felt like. They quickly learned that falling hurts.
+![Dezolis](ps4/ps4-dezolis-field-1.png)
+Next comes Ring Rink, which feels like warm breath on a frosty window pane. After that, ease onto Terror of the Glacier. For the first twenty-three seconds there is almost no bass, leaving you with very little solid ground under your boots, so watch the edge.
+Dezolis Field 1 finishes the first side nicely. It simply turns up its collar, walks steadily through the snow, and never complains about the weather.
+## Side B | ecco-ice-zone cz-episode-2-page-1-1 vm-arctic-ridge s3d-diamond-dust-zone-act-2 dh-nutcracker
+![Arctic Ridge](vm/vm-arctic-ridge.png)
+Flip the cassette with your teeth, since your hands are busy in mittens. Ice Zone sounds as though it were carved straight out of glass. Then come the Himalayas of Comix Zone, built out of guitars, and the whole room warms up at once.
+![](*headdy)
+Arctic Ridge slips in one instrument at a time, like dinner guests taking forever to undo their boots in the hallway. Diamond Dust does the opposite and stamps the snow off its feet right at the door.
+To close the tape, we had to include the Nutcracker. Every proper winter mix requires it. In our version a mechanical dog tries to bite you in time with the music, which is a bit rude, but the melody is the right one.
+[Tape trick] You always end up with a short stretch of blank tape at the end of a side. Record the sound of the kettle boiling on it. In twenty years it will be your favourite part.

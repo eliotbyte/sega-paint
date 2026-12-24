@@ -77,7 +77,6 @@ const closeDialog = () => { dlg = null; };
 function tell(msg) { dlg = { text: msg, ok: 'CLOSE', info: true }; }
 const api = {
   refs: () => S.refs, prefix: gamePrefix, lang: getLang, setLang, busy: () => !!dlg, settings: () => { dlg = 'settings'; },
-  close: () => { location.href = import.meta.resolve('editor/') + '#menu'; },
   volume: () => ({ v: S.volume / 3, silent: S.silent }), setVolume: (v) => setVolume(v * 3), mute: toggleMute,
   state: () => (S.song ? { dir: S.doc.dir, playing: S.playing, pos: listenOn() ? playedSeconds() : displayPos() / RATE, len: playedLength() / RATE } : { dir: null, playing: false, pos: 0, len: 0 }),
   links: true, play, toggle: () => { if (S.song) togglePlay(); }, open: switchTo, rustle,
@@ -96,7 +95,7 @@ function draw() {
   drawMagazine();
   if (dlg === 'settings') drawSettings(getLang(), VERSION, closeDialog); else if (dlg) drawMessage(dlg, closeDialog);
   if (dlg) drawDialogTip();
-  endFrame(); drawPointer(); nextFrame(draw, S.playing || moving());
+  endFrame(); drawPointer(); nextFrame(draw, moving());
 }
 
 async function init() {

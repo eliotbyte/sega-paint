@@ -1,16 +1,11 @@
 // What the magazine itself says, in its languages.
-const books = (n) => `${n} ${n === 1 ? 'tune' : 'tunes'} here`;
 export const WORDS = {
-  en: { issue: 'In this issue', more: 'And also', close: 'To the main menu', prev: 'Previous song', next: 'Next song', play: 'Play / pause · Space', home: 'Contents', shelf: 'All issues', set: 'Settings', lang: 'Language', link: 'Copy the link', copied: 'Link copied!', linkHere: 'Copy a link to this story', snow: 'Snow', back: 'Back', on1: 'On',
-    load: 'PRINTING...', seek: 'Click to move in the song', listen: 'Listen', sub: 'A magazine about the music of the Mega Drive', how: 'How to read', vol: 'Volume', on: 'Click to turn the sound off', off: 'Click to turn the sound on', tunes: books,
-    help: 'Click the right page to turn on, the left one to go back; the wheel, the arrows and a finger do it too. Press a song, and the story has its music. Press a heading, and you have a link to it for a friend.',
-    tune: (n) => `Tune ${n}`, secret: 'And what is it?', soon: 'soon', shelfHead: 'The shelf', shelfSub: 'One issue at a time. The rest are still at the printer\'s.', no: (n) => `No. ${n}`,
-    doors: 'Twenty-four doors', doorsSub: 'Behind each there is a tune. You need not wait until tomorrow.', door: (n) => `Open door ${n}`, sheet: 'The sticker sheet', sheetSub: 'Take one, turn to any page, stick it there. Esc puts it back.', take: 'Take the sticker', stick: 'Stick it here', peel: 'Peel it off',
-    backText: ['No paper was hurt.', 'Price: one evening.', 'Keep away from cats: they will sit on it.'], poster: 'Poster', page: 'page', playing: 'Now playing', silence: 'Press a song' },
-  ru: { issue: 'В этом номере', more: 'А ещё', close: 'В главное меню', prev: 'Предыдущая песня', next: 'Следующая песня', play: 'Играть / пауза · Space', home: 'Содержание', shelf: 'Все номера', set: 'Настройки', lang: 'Язык', link: 'Скопировать ссылку', copied: 'Ссылка скопирована!', linkHere: 'Скопировать ссылку на эту историю', snow: 'Снег', back: 'Назад', on1: 'Дальше',
-    load: 'ПЕЧАТАЕТСЯ...', seek: 'Нажмите, чтобы перейти в другое место песни', listen: 'Послушать', sub: 'Журнал о музыке Mega Drive', how: 'Как это читать', vol: 'Громкость', on: 'Нажмите, чтобы выключить звук', off: 'Нажмите, чтобы включить звук', tunes: (n) => `Мелодий здесь: ${n}`,
-    help: 'Щёлкните по правой странице, чтобы листать дальше, по левой, чтобы вернуться; колёсико, стрелки и палец делают то же. Нажмите на песню, и у истории будет музыка. Нажмите на заголовок, и у вас ссылка на него для друга.',
-    tune: (n) => `Мелодия ${n}`, secret: 'И что же это?', soon: 'скоро', shelfHead: 'Полка', shelfSub: 'Номера выходят по одному. Остальные пока в типографии.', no: (n) => `№ ${n}`,
-    doors: 'Двадцать четыре дверцы', doorsSub: 'За каждой мелодия. Ждать до завтра не обязательно.', door: (n) => `Открыть дверцу ${n}`, sheet: 'Лист с наклейками', sheetSub: 'Возьмите любую, откройте любую страницу и приклейте. Esc вернёт на место.', take: 'Взять наклейку', stick: 'Приклеить сюда', peel: 'Отклеить',
-    backText: ['Бумага при печати не пострадала.', 'Цена: один вечер.', 'Беречь от кошек: сядут.'], poster: 'Плакат', page: 'стр.', playing: 'Сейчас играет', silence: 'Нажмите на песню' },
+  en: { issue: 'In this issue', more: 'And also', close: 'To the main menu', prev: 'Previous song', next: 'Next song', play: 'Play / pause', home: 'Contents', shelf: 'All issues', set: 'Settings', vol: 'Volume',
+    load: 'PRINTING...', tunes: (n) => `${n} ${n === 1 ? 'tune' : 'tunes'} here`, tune: (n) => `Tune ${n}`, soon: 'soon', no: (n) => `No. ${n}`,
+    shelfHead: 'The shelf',
+    poster: 'Poster' },
+  ru: { issue: 'В этом номере', more: 'А ещё', close: 'В главное меню', prev: 'Предыдущая песня', next: 'Следующая песня', play: 'Играть / пауза', home: 'Содержание', shelf: 'Все номера', set: 'Настройки', vol: 'Громкость',
+    load: 'ПЕЧАТАЕТСЯ...', tunes: (n) => `Мелодий здесь: ${n}`, tune: (n) => `Мелодия ${n}`, soon: 'скоро', no: (n) => `№ ${n}`,
+    shelfHead: 'Полка',
+    poster: 'Плакат' },
 };

@@ -1,21 +1,21 @@
 # The Snow Museum
-> Six exhibits. Coats are not to be handed in at the cloakroom.
+> Six small exhibits from the frozen shelf, and you are very welcome to keep your coat on.
 % name Little facts
-## One. A fur collar
+## 1. A fur collar
 ![The box of Batman & Robin](../_issues/1/pic/box-snow.png)
-On the box of The Adventures of Batman & Robin it is snowing. The Joker has put on a purple coat with white fur, and from a distance he could be taken for Santa. Do not sit on his knee.
-## Two. A bowl of soup | rs-ice-scream
-![Ristar, planet Freon](rs/rs-ice-scream.png)
-Throw snowballs with the little alien in Ristar, and when the boss has you in trouble he comes running with something hot. It is the only fight on the console that was won by lunch.
-## Three. Penguin feed | ps4-dezolis-town-1
+Step up to the first display case, where the box for The Adventures of Batman & Robin shows a steady snowfall. The Joker has dressed himself in a purple coat trimmed with white fur, and from a distance you could almost mistake him for Santa. Do not sit on his knee.
+## 2. A bowl of soup | rs-ice-scream
+![Planet Freon](rs/rs-ice-scream.png)
+Next door is planet Freon from Ristar, where a little alien wants nothing but a snowball fight. Play along, and when the boss has you in real trouble, he hurries over with a bowl of something piping hot. It remains the only boss fight on the console won by lunch.
+## 3. Penguin feed | ps4-dezolis-town-1
 ![Dezolis](ps4/ps4-dezolis-town-1.png)
-It is sold in the town of Zosa, in Phantasy Star IV. You may buy it. You will not get it home. The penguins have done this before.
-## Four. The snowman question | s3d-diamond-dust-zone-act-1
+Over in the town of Zosa in Phantasy Star IV, the local shop sells penguin feed. You are free to buy it, of course. You just will not make it home with any left, because the penguins have clearly run this racket before.
+## 4. The snowman question | s3d-diamond-dust-zone-act-1
 ![Diamond Dust](s3d/s3d-diamond-dust-zone-act-1.png)
-In one there is a bird, in the other there is a bomb. From outside they look much alike. Life is sometimes like that as well.
-## Five. A mountain that did not happen
-![From a snow sequel to Skitchin'](skitchin/lost.png)
-Skitchin' was to have had a snow sequel. One picture is left of it: a hut, a lift, fir trees. The lift has been standing still for thirty years.
-## Six. A plywood sun | dh-opening-theme
-![Dynamite Headdy](dh/dh-opening-theme.png)
-In Dynamite Headdy the sun hangs on a rope. In winter, when it gets dark at four, one would like to know who is holding the other end.
+Take a close look at these two snowmen from Diamond Dust. One of them hides a bird, and the other hides a bomb. From the outside they look remarkably similar, which is occasionally how life goes too.
+## 5. A mountain that never happened
+![Face Plant](skitchin/lost.png)
+Electronic Arts was also building Face Plant, a game where you race down a mountain on skis or a snowboard and settle arguments with your fists. In December 1993 the magazine Sega Zone gave it several pages. The game then moved to newer consoles, changed its name to Shredfest, and never came out there either. The lift has been standing still for thirty years.
+![Shredfest](../_issues/1/pic/shredfest.png)
+## 6. A plywood sun | dh-opening-theme
+And at the exit, look up at Dynamite Headdy. The sun hangs right there on a length of rope. In the middle of winter, when it gets dark at four in the afternoon, you really would like to know who is holding the other end.
